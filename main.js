@@ -131,7 +131,7 @@
     opts.forEach((o) => o.classList.toggle('is-active', o.dataset.cycle === cycle));
     amounts.forEach((a) => {
       const target = year ? a.dataset.year : a.dataset.month;
-      if (target != null) animateNumber(a, parseInt(a.textContent, 10) || 0, parseInt(target, 10));
+      if (target != null) animateNumber(a, parseFloat(a.textContent) || 0, parseFloat(target), '', target.includes('.') ? 2 : 0);
     });
     billed.forEach((b) => { b.textContent = year ? b.dataset.year : b.dataset.month; });
     cycleCtas.forEach((cta) => {
@@ -154,13 +154,15 @@
   }
 
   /* ─── 6. Contadores animados (stats + precios) ─── */
-  function animateNumber(el, from, to, suffix) {
+  function animateNumber(el, from, to, suffix, decimals) {
     const dur = 600, start = performance.now();
     const sfx = suffix != null ? suffix : '';
+    const dec = decimals || 0;
     function step(now) {
       const p = Math.min((now - start) / dur, 1);
       const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(from + (to - from) * eased) + sfx;
+      const val = from + (to - from) * eased;
+      el.textContent = (dec > 0 ? val.toFixed(dec) : Math.round(val)) + sfx;
       if (p < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);

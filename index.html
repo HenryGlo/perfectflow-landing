@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0" />
   <title>PerfectFlow — ERP + Automatización para PYMEs</title>
-  <meta name="description" content="PerfectFlow conecta CRM, ventas, finanzas e inventario con más de 200 servicios como Twilio, Mailjet y Stripe. Todos los módulos incluidos desde $100/mes: eliges la capacidad, no las funciones." />
+  <meta name="description" content="PerfectFlow conecta CRM, ventas, finanzas e inventario con más de 200 servicios como Twilio, Mailjet y Stripe. Todos los módulos incluidos desde $99.99/mes: eliges la capacidad, no las funciones." />
 
   <meta property="og:title" content="PerfectFlow — Un ERP que se conecta con todo" />
   <meta property="og:description" content="Automatiza, vende y crece. Más de 200 integraciones. Todos los módulos en todos los planes: eliges cuántos usuarios y automatizaciones necesitas." />
@@ -35,6 +35,10 @@
       </nav>
 
       <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-switch__btn is-active" data-lang-btn="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
         <a href="#precios" class="nav__link">Precios</a>
         <a href="#contacto" class="btn btn--primary btn--sm">Solicitar demo</a>
       </div>
@@ -499,20 +503,20 @@
         <div class="price-toggle reveal">
           <span class="price-toggle__opt is-active" data-cycle="month">Mensual</span>
           <button class="price-toggle__switch" id="priceSwitch" aria-label="Cambiar facturación"><span></span></button>
-          <span class="price-toggle__opt" data-cycle="year">Anual <em>-20%</em></span>
+          <span class="price-toggle__opt" data-cycle="year">Anual <em>2 meses gratis</em></span>
         </div>
 
         <div class="pricing">
           <article class="plan reveal">
             <h3 class="plan__name">Esencial</h3>
             <p class="plan__tagline">Para arrancar y poner orden</p>
-            <div class="plan__price"><span class="plan__currency">$</span><span class="plan__amount" data-month="100" data-year="80">100</span><span class="plan__period">/mes</span></div>
-            <p class="plan__billed" data-month="Facturación mensual · sin permanencia" data-year="Facturado anual · ahorras 20%">Facturación mensual · sin permanencia</p>
+            <div class="plan__price"><span class="plan__currency">$</span><span class="plan__amount" data-month="99.99" data-year="83.33">99.99</span><span class="plan__period">/mes</span></div>
+            <p class="plan__billed" data-month="Facturación mensual · sin permanencia" data-year="Facturado anual ($999.99/año) · 2 meses gratis">Facturación mensual · sin permanencia</p>
             <p class="plan__note">Lo justo para sacar tu operación de Excel y WhatsApp.</p>
-            <a href="https://buy.stripe.com/bJe7sL5qJ7brczJ5v9bwk04" target="_blank" rel="noopener" class="btn btn--ghost btn--block"
+            <a href="https://buy.stripe.com/cNi00j5qJ3Zf7fp9Lpbwk09" target="_blank" rel="noopener" class="btn btn--ghost btn--block"
                data-cycle-cta
-               data-href-month="https://buy.stripe.com/bJe7sL5qJ7brczJ5v9bwk04" data-label-month="Contratar ahora"
-               data-href-year="#contacto" data-label-year="Contactar con ventas">Contratar ahora</a>
+               data-href-month="https://buy.stripe.com/cNi00j5qJ3Zf7fp9Lpbwk09" data-label-month="Contratar ahora"
+               data-href-year="https://buy.stripe.com/eVqaEX9GZ1R7dDN9Lpbwk0d" data-label-year="Contratar ahora">Contratar ahora</a>
             <ul class="plan__features">
               <li><span class="check">✓</span> <strong>2 usuarios</strong></li>
               <li><span class="check">✓</span> <span><strong>10 automatizaciones</strong> activas</span></li>
@@ -527,10 +531,13 @@
             <span class="plan__badge">El que elige la mayoría</span>
             <h3 class="plan__name">Profesional</h3>
             <p class="plan__tagline">Para equipos que ya venden en serio</p>
-            <div class="plan__price"><span class="plan__currency">$</span><span class="plan__amount" data-month="200" data-year="160">200</span><span class="plan__period">/mes</span></div>
-            <p class="plan__billed" data-month="Facturación mensual · sin permanencia" data-year="Facturado anual · ahorras 20%">Facturación mensual · sin permanencia</p>
+            <div class="plan__price"><span class="plan__currency">$</span><span class="plan__amount" data-month="199.99" data-year="166.67">199.99</span><span class="plan__period">/mes</span></div>
+            <p class="plan__billed" data-month="Facturación mensual · sin permanencia" data-year="Facturado anual ($1,999.99/año) · 2 meses gratis">Facturación mensual · sin permanencia</p>
             <p class="plan__note">El doble de precio, diez veces la capacidad. Aquí el sistema empieza a trabajar por ti.</p>
-            <a href="#contacto" class="btn btn--primary btn--block">Contactar con ventas</a>
+            <a href="https://buy.stripe.com/28EbJ1f1j0N38jt4r5bwk0a" target="_blank" rel="noopener" class="btn btn--primary btn--block"
+               data-cycle-cta
+               data-href-month="https://buy.stripe.com/28EbJ1f1j0N38jt4r5bwk0a" data-label-month="Contratar ahora"
+               data-href-year="https://buy.stripe.com/5kQ7sL5qJdzP43d1eTbwk0c" data-label-year="Contratar ahora">Contratar ahora</a>
             <ul class="plan__features">
               <li><span class="check">✓</span> <strong>20 usuarios</strong></li>
               <li><span class="check">✓</span> <span><strong>100 automatizaciones</strong> activas</span></li>
@@ -545,10 +552,13 @@
           <article class="plan reveal">
             <h3 class="plan__name">Enterprise</h3>
             <p class="plan__tagline">Para operaciones grandes</p>
-            <div class="plan__price"><span class="plan__currency">$</span><span class="plan__amount" data-month="650" data-year="520">650</span><span class="plan__period">/mes</span></div>
-            <p class="plan__billed" data-month="Facturación mensual · sin permanencia" data-year="Facturado anual · ahorras 20%">Facturación mensual · sin permanencia</p>
+            <div class="plan__price"><span class="plan__currency">$</span><span class="plan__amount" data-month="449.99" data-year="375">449.99</span><span class="plan__period">/mes</span></div>
+            <p class="plan__billed" data-month="Facturación mensual · sin permanencia" data-year="Facturado anual ($4,499.99/año) · 2 meses gratis">Facturación mensual · sin permanencia</p>
             <p class="plan__note">Sin techos: toda la empresa dentro y todo automatizado.</p>
-            <a href="#contacto" class="btn btn--ghost btn--block">Contactar con ventas</a>
+            <a href="https://buy.stripe.com/cNi5kD3iB8fvczJg9Nbwk0b" target="_blank" rel="noopener" class="btn btn--ghost btn--block"
+               data-cycle-cta
+               data-href-month="https://buy.stripe.com/cNi5kD3iB8fvczJg9Nbwk0b" data-label-month="Contratar ahora"
+               data-href-year="https://buy.stripe.com/5kQ7sL6uNanD0R1g9Nbwk0e" data-label-year="Contratar ahora">Contratar ahora</a>
             <ul class="plan__features">
               <li><span class="check">✓</span> <strong>Usuarios ilimitados</strong></li>
               <li><span class="check">✓</span> <strong>Automatizaciones ilimitadas</strong></li>
@@ -707,5 +717,6 @@
   </div>
 
   <script src="main.js"></script>
+  <script src="i18n.js"></script>
 </body>
 </html>

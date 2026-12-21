@@ -104,6 +104,16 @@ strong { color: var(--ink); font-weight: 600; }
 .nav__link:hover { color: var(--ink); }
 .nav__link--mobile, .nav__cta--mobile { display: none; }
 .header__actions { display: flex; align-items: center; gap: 12px; }
+.lang-switch {
+  display: inline-flex; align-items: center; padding: 3px;
+  background: var(--surface, #F4F5F8); border: 1px solid var(--border); border-radius: 999px;
+}
+.lang-switch__btn {
+  border: 0; background: transparent; color: var(--body); cursor: pointer;
+  font: 600 .78rem/1 var(--font, inherit); padding: 6px 10px; border-radius: 999px;
+  transition: background .2s, color .2s;
+}
+.lang-switch__btn.is-active { background: var(--ink); color: #fff; }
 
 .nav-toggle { display: none; flex-direction: column; gap: 5px; background: none; border: 0; cursor: pointer; padding: 6px; }
 .nav-toggle span { width: 24px; height: 2px; background: var(--ink); border-radius: 2px; transition: .3s; }
