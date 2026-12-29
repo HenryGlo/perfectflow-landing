@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comunicaciones, plantillas y secuencias — Documentación de PerfectFlow</title>
+  <meta name="description" content="Cómo diseñar y publicar plantillas de correo con tu marca, crear Reglas automáticas y probarlas en Modo Shadow, enviar Broadcasts, notificaciones Push, Secuencias y gestionar Bajas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link active" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Canales y Crecimiento</span><span>›</span><span>Comunicaciones, plantillas y secuencias</span>
+      </div>
+      <h1>Comunicaciones, plantillas y secuencias</h1>
+      <p class="docs-lead"><strong>Comunicaciones</strong> es tu central de mensajería automática y manual integrada al CRM: diseña correos con tu propia marca, automatiza recordatorios por evento o fecha, manda campañas masivas y audita cada mensaje entregado en la bitácora.</p>
+      <section class="docs-section" id="plantillas-correo">
+      <h2>Cómo crear, editar y PUBLICAR plantillas de correo con tu marca</h2>
+      
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Configura tu marca en <span class="ui-path">Comunicaciones › Plantillas › Editar marca</span></div>
+        <div class="doc-step-body">Define tu logo, colores, tipografía, correo de respuesta (<code>Reply-To</code>) y pie legal. Todo se aplica automáticamente a todas tus plantillas marcadas como <strong>A clientes · tu marca</strong>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Pulsa <span class="ui-btn">Nueva</span> (editor visual) o <span class="ui-btn">Importar HTML</span></div>
+        <div class="doc-step-body">Arma el correo por bloques editando directo sobre la vista previa o pega tu HTML propio. Elige <strong>Tipo</strong>: <em>Transaccional</em> (confirmaciones de reserva/pago) o <em>Comercial</em> (promociones y campañas).</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Inserta variables dinámicas y envíate una prueba</div>
+        <div class="doc-step-body">Usa variables como <code>{{contacto.primer_nombre}}</code>, <code>{{cita.fecha}}</code>, <code>{{paquete.nombre}}</code>, <code>{{descuento.codigo}}</code> o <code>{{gift_card.codigo}}</code>. Pulsa <strong>Enviarme una prueba</strong> para verificar cómo llega a tu bandeja.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Guarda y pulsa siempre <span class="ui-btn">Publicar</span></div>
+        <div class="doc-step-body"><strong>Regla de oro:</strong> pulsar <em>Guardar</em> solo guarda un borrador para seguir trabajando. Mientras no pulses <strong>Publicar</strong>, tus reglas automáticas seguirán enviando la versión publicada anterior.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/communications/templates</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Editor y galería de plantillas de correo en PerfectFlow">
+      <img src="../screenshots/26-comunicaciones-plantillas.png" alt="Editor y galería de plantillas de correo en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Comunicaciones › Plantillas: personaliza tu marca global, alterna entre correos a clientes y al equipo, y controla qué plantillas están Publicadas vs Borrador.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="reglas-automaticas">
+      <h2>Cómo crear Reglas automáticas y probarlas sin riesgo (Modo Shadow)</h2>
+      
+            <p>Las reglas viven en <span class="ui-path">Automatización › Comunicaciones › Reglas</span> y se leen como una frase clara: <em>«Cuando [evento] → enviar [plantilla] a [destinatario]»</em>.</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Pulsa <span class="ui-btn">Nueva regla</span> y elige el modelo y evento disparador</div>
+        <div class="doc-step-body">Selecciona sobre qué opera (Reserva, Paquete, Gift Card, Alumno, Prospecto…) y cuándo se dispara: <strong>Al crearse</strong>, <strong>Al actualizarse</strong>, <strong>Al cambiar de estado</strong> (ej. cuando mueves una tarjeta en Kanban), <strong>En una fecha</strong> (ej. 3 días antes de vencer un paquete o 2 horas antes de la cita) o <strong>Botón manual</strong> (crea un botón directo dentro de la ficha).</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Agrega filtros opcionales, canal y destinatarios</div>
+        <div class="doc-step-body">Limita la regla si quieres a ciertos estados o campos, elige a quién llega (el contacto del registro, un rol del equipo o correos fijos) y conecta tu plantilla de <strong>Correo</strong>, <strong>WhatsApp</strong> y/o <strong>Notificación push</strong>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Valida en Modo prueba (Shadow) antes de pasar a Activa</div>
+        <div class="doc-step-body">Deja la regla en <strong>Modo prueba (Shadow)</strong> primero: PerfectFlow registra en la bitácora exactamente a quién le habría salido y a qué hora, sin enviar mensajes reales todavía. Cuando confirmes que dispara perfecto, cámbiala a <strong>Activa</strong>.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/communications/rules</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Reglas automáticas de Comunicaciones en PerfectFlow">
+      <img src="../screenshots/25-comunicaciones-reglas.png" alt="Reglas automáticas de Comunicaciones en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Comunicaciones › Reglas automáticas: vista clara de disparadores activos, en prueba o pausados para reservas, paquetes, gift cards y modelos personalizados.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="broadcasts-secuencias-bitacora">
+      <h2>Envíos masivos (Broadcasts), Push, Secuencias, Bitácora y Bajas</h2>
+      
+            <ul>
+              <li><strong>Envíos masivos (<span class="ui-path">Comunicaciones › Envíos</span>):</strong> selecciona una audiencia segmentada (ej. todos los alumnos activos o quienes aún no entran a la app), elige Correo o WhatsApp, selecciona tu plantilla y envía ahora o prográmalo.</li>
+              <li><strong>Notificaciones Push (<span class="ui-path">Comunicaciones › Notificaciones push</span>):</strong> manda avisos instantáneos al teléfono de quienes instalaron la App móvil (cupos liberados, cambios de horario o lanzamientos).</li>
+              <li><strong>Secuencias (<span class="ui-path">Automatización › Secuencias</span>):</strong> encadena varios pasos con esperas entre ellos (ej. Día 0 bienvenida → Día 2 caso de éxito → Día 5 invitación a reservar).</li>
+              <li><strong>Bitácora de mensajes (<span class="ui-path">Comunicaciones › Mensajes</span>):</strong> si un cliente dice que no le llegó un correo, busca su nombre aquí para ver al instante si <em>Salió</em>, estuvo en <em>Modo prueba</em>, <em>Rebotó</em> o <em>Falló</em> con el motivo exacto.</li>
+              <li><strong>Bajas / Lista de supresión (<span class="ui-path">Comunicaciones › Bajas</span>):</strong> todos los correos externos incluyen enlace obligatorio de baja. Si alguien se da de baja, PerfectFlow bloquea futuros envíos y muestra un aviso en su ficha; si te pide volver a recibir correos, puedes pulsar <strong>Reactivar</strong> en esa lista.</li>
+            </ul>
+            <div class="doc-faqs">
+    <details class="doc-faq">
+      <summary>Edité una plantilla y guardé, pero a mis clientes les sigue llegando el texto viejo. ¿Por qué?</summary>
+      <div class="doc-faq-body">Porque <strong>Guardar</strong> guarda un borrador sin publicarlo. Abre la plantilla en <strong>Comunicaciones › Plantillas</strong> y pulsa el botón principal <strong>Publicar</strong> arriba a la derecha.</div>
+    </details><details class="doc-faq">
+      <summary>¿Cómo evito enviar mensajes automáticos de madrugada?</summary>
+      <div class="doc-faq-body">Entra a <strong>Comunicaciones › Configuración</strong> y define tus <strong>Horas de silencio</strong> (por ejemplo de 21:00 a 08:00). Los avisos programados esperan automáticamente a tu horario permitido.</div>
+    </details>
+  </div>
+          
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../inventario/">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← Inventario y consumo</span>
+      </a>
+    <a class="docs-pager-link docs-pager-link--next" href="../redes-sociales/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">Redes sociales e Inbox →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#plantillas-correo">Cómo crear, editar y PUBLICAR plantillas de correo con tu marca</a></li><li><a class="docs-toc-link" href="#reglas-automaticas">Cómo crear Reglas automáticas y probarlas sin riesgo (Modo Shadow)</a></li><li><a class="docs-toc-link" href="#broadcasts-secuencias-bitacora">Envíos masivos (Broadcasts), Push, Secuencias, Bitácora y Bajas</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LandingHub (Sitio web, formularios, OTP y campañas) — Documentación de PerfectFlow</title>
+  <meta name="description" content="Cómo editar tu landing page en vivo o subir tu propio HTML, conectar formularios al CRM en 1 clic, configurar GA4/Meta Pixel/GTM, proteger páginas por código OTP, crear campañas por días y conectar dominio propio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link active" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Canales y Crecimiento</span><span>›</span><span>LandingHub (Sitio web, formularios, OTP y campañas)</span>
+      </div>
+      <h1>LandingHub (Sitio web, formularios, OTP y campañas)</h1>
+      <p class="docs-lead"><strong>LandingHub</strong> aloja y conecta tu sitio web directamente con tu CRM: edita textos e imágenes haciendo clic en vivo, sube tu propio HTML, convierte cualquier formulario en registros automáticos con deduplicación, instala píxeles y protege páginas privadas por código OTP.</p>
+      <section class="docs-section" id="vista-landinghub">
+      <h2>El editor visual y HTML de LandingHub</h2>
+      
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/landing_hub/editor</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Editor visual y HTML de LandingHub en PerfectFlow">
+      <img src="../screenshots/28-landinghub.png" alt="Editor visual y HTML de LandingHub en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Editor real de LandingHub: edición directa sobre la página, vista Desktop y Móvil, historial de versiones, conexión de formularios, integraciones y dominio.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="editar-subir-html">
+      <h2>Cómo editar tu sitio web, subir tu propio HTML y publicar con Historial</h2>
+      <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Abre <span class="ui-path">CRM › LandingHub › Editor</span></div>
+        <div class="doc-step-body">Haz clic directo sobre cualquier título o párrafo del lienzo para editarlo (se guarda como borrador automático) o haz clic sobre cualquier foto para subir una nueva o elegirla de tu galería.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Inserta secciones nuevas o sube un HTML completo</div>
+        <div class="doc-step-body">Pasa el cursor sobre cualquier bloque para moverlo, duplicarlo, editar su código o pulsar <strong>+ Agregar sección aquí</strong>. Para crear sub-rutas (ej. <code>promo</code> o <code>eventos/verano</code>) pulsa <strong>Nueva página</strong> desde plantilla o subiendo tu propio archivo <code>.html</code>. Si ya tienes un diseño completo, usa <strong>Reemplazar HTML</strong>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Revisa en Desktop y Móvil y pulsa Publicar cambios</div>
+        <div class="doc-step-body">Ningún borrador sale al público hasta que pulsas <strong>Publicar cambios</strong>. Cada publicación guarda una copia en <strong>Historial</strong> para volver atrás en 1 clic si algo no te convenció.</div>
+        
+      </div>
+    </li>
+  </ol>
+    </section>
+<section class="docs-section" id="formularios-medidores-otp-campanas">
+      <h2>Conectar formularios al CRM, píxeles, Accesos OTP, Campañas y Dominio</h2>
+      <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Conectar cualquier formulario al CRM en 1 clic</div>
+        <div class="doc-step-body">Baja hasta cualquier formulario dentro del <strong>Editor</strong> y pulsa <strong>Conectar este formulario con PerfectFlow</strong>. El sistema detecta los campos, te deja elegir a qué modelo del CRM enviarlos (ej. <em>Prospectos</em>) con etiqueta opcional y deduplicación por correo (si la persona ya existe, completa solo los campos vacíos sin sobrescribir).</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Instalar medidores sin código (<span class="ui-path">LandingHub › Integraciones</span>)</div>
+        <div class="doc-step-body">Pega tus IDs de <strong>Google Analytics 4 (GA4)</strong>, <strong>PostHog</strong>, <strong>Meta Pixel</strong>, <strong>TikTok Pixel</strong>, <strong>Google Tag Manager (GTM)</strong> o scripts personalizados de <code>&lt;head&gt;</code> y <code>&lt;body&gt;</code>. Solo se ejecutan en el sitio publicado para no ensuciar tus métricas mientras editas.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Proteger portales privados con código OTP (<span class="ui-path">LandingHub › Accesos</span>)</div>
+        <div class="doc-step-body">Elige qué modelo del CRM autoriza la entrada (opcionalmente filtrado por estado o etiqueta), marca las páginas privadas y genera la pantalla de acceso OTP: el usuario escribe su correo, PerfectFlow verifica contra tu CRM, le envía un código de 6 dígitos y abre su sesión segura sin herramientas externas.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Crear campañas/retos por días y conectar dominio propio</div>
+        <div class="doc-step-body">En <span class="ui-path">LandingHub › Campañas</span> administra retos de varios días o calendarios de regalos con desbloqueo diario y archivos descargables. En <span class="ui-path">LandingHub › Dominio</span> escribe tu dominio (ej. <code>tunegocio.com</code>) y apunta el registro <code>A</code> o <code>CNAME</code> indicado para servir tu web con SSL automático (mientras tanto siempre funciona en <code>/web</code>).</div>
+        
+      </div>
+    </li>
+  </ol>
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../redes-sociales/">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← Redes sociales e Inbox</span>
+      </a>
+    <a class="docs-pager-link docs-pager-link--next" href="../app-movil/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">App móvil (Equipo y Clientes) →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#vista-landinghub">El editor visual y HTML de LandingHub</a></li><li><a class="docs-toc-link" href="#editar-subir-html">Cómo editar tu sitio web, subir tu propio HTML y publicar con Historial</a></li><li><a class="docs-toc-link" href="#formularios-medidores-otp-campanas">Conectar formularios al CRM, píxeles, Accesos OTP, Campañas y Dominio</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>

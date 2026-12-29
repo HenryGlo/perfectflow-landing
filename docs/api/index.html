@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API de PerfectFlow e Integraciones — Documentación de PerfectFlow</title>
+  <meta name="description" content="Catálogo de integraciones nativas y vía Activepieces, autenticación con API Key y referencia completa de endpoints /api/v1/automation con ejemplos curl copiables." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link active" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Automatización y API</span><span>›</span><span>API de PerfectFlow e Integraciones</span>
+      </div>
+      <h1>API de PerfectFlow e Integraciones</h1>
+      <p class="docs-lead">Conecta PerfectFlow con tus herramientas actuales usando nuestras <strong>integraciones nativas</strong>, más de <strong>200 conectores en Activepieces</strong> o directamente mediante nuestra <strong>API REST</strong> (<code>/api/v1/automation/...</code>) para leer, crear y actualizar cualquier recurso.</p>
+      <section class="docs-section" id="catalogo-integraciones">
+      <h2>Catálogo de integraciones disponibles</h2>
+      
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/connections</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Panel de Conexiones e Integraciones en PerfectFlow">
+      <img src="../screenshots/33-integraciones.png" alt="Panel de Conexiones e Integraciones en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Pantalla real de Conexiones e Integraciones dentro de PerfectFlow.</figcaption>
+  </figure>
+            <div class="doc-table-wrap"><table class="doc-table">
+    <thead><tr><th>Categoría</th><th>Herramientas compatibles</th><th>Cómo se conecta</th></tr></thead>
+    <tbody><tr><td><strong>Pagos y cobros</strong></td><td>Stripe, PagueloFacil, PayPal, Stan Store (webhook), Zelle, Yappy, transferencia bancaria</td><td>Nativo en Configuración › Cobros</td></tr><tr><td><strong>Mensajería y correo</strong></td><td>Gmail (OAuth), Mailjet, WhatsApp Business (Meta), Twilio WhatsApp/SMS</td><td>Nativo en Comunicaciones / Redes sociales</td></tr><tr><td><strong>Web y analítica</strong></td><td>Google Analytics 4 (GA4), PostHog, Meta Pixel, TikTok Pixel, Google Tag Manager</td><td>Nativo en LandingHub › Integraciones</td></tr><tr><td><strong>Productividad y 200+ apps</strong></td><td>Google Sheets, Google Calendar, Slack, Notion, HubSpot, Airtable, Telegram, OpenAI, Webhooks</td><td>Motor de Workflows (Activepieces) en 1 clic</td></tr></tbody>
+  </table></div>
+          
+    </section>
+<section class="docs-section" id="autenticacion-api">
+      <h2>Autenticación y reglas generales de la API</h2>
+      
+            <p>Todas las llamadas a la API de automatización van sobre HTTPS a tu subdominio de PerfectFlow:</p>
+            <ul>
+              <li><strong>Base URL:</strong> <code>https://tu-negocio.perfectflow.cloud/api/v1/automation</code></li>
+              <li><strong>Autenticación:</strong> envía tu clave en la cabecera <code>Authorization: Bearer TU_API_KEY</code> (generada para tu espacio).</li>
+              <li><strong>Formato:</strong> <code>Content-Type: application/json</code> y <code>Accept: application/json</code>.</li>
+              <li><strong>Ruta de tus modelos dinámicos:</strong> cada entidad que creas en <em>Modelo de datos</em> tiene su propia ruta visible en el campo <strong>Ruta en la API</strong> (ej. <code>prospectos</code>, <code>alumnos</code>, <code>propuestas</code>), accesible tanto por <code>/records/:type</code> como por su slug directo.</li>
+            </ul>
+          
+    </section>
+<section class="docs-section" id="endpoints-api">
+      <h2>Referencia de endpoints con ejemplos reales (curl y JSON)</h2>
+      
+            <p>Selecciona un caso de uso para ver la petición exacta lista para copiar o pegar en el paso <strong>HTTP Request</strong> de Activepieces:</p>
+            <div data-tabs>
+              <div class="tabs-bar" role="tablist">
+                <button type="button" class="tab-btn active" data-tab-btn="list" aria-selected="true">Listar registros</button>
+                <button type="button" class="tab-btn" data-tab-btn="create" aria-selected="false">Crear registro</button>
+                <button type="button" class="tab-btn" data-tab-btn="update" aria-selected="false">Actualizar / Etapa</button>
+                <button type="button" class="tab-btn" data-tab-btn="blocks" aria-selected="false">Bloqueos de agenda</button>
+                <button type="button" class="tab-btn" data-tab-btn="payments" aria-selected="false">Pago manual y link</button>
+                <button type="button" class="tab-btn" data-tab-btn="whatsapp" aria-selected="false">Enviar WhatsApp</button>
+              </div>
+
+              <div class="tab-panel active" data-tab-panel="list">
+                <p>Consulta registros de cualquier modelo dinámico (reemplaza <code>prospectos</code> por el código o slug de tu modelo):</p>
+                <div class="code-block-wrap">
+                  <button type="button" class="copy-btn">Copiar</button>
+<pre><code>curl -X GET "https://tu-negocio.perfectflow.cloud/api/v1/automation/records/prospectos?state_code=nuevo&amp;per_page=25" \
+  -H "Authorization: Bearer TU_API_KEY" \
+  -H "Accept: application/json"</code></pre>
+                </div>
+              </div>
+
+              <div class="tab-panel" data-tab-panel="create">
+                <p>Crea un nuevo registro enviando datos base (<code>full_name</code>, <code>email</code>, <code>phone</code>) y cualquier campo personalizado en <code>custom_fields</code>:</p>
+                <div class="code-block-wrap">
+                  <button type="button" class="copy-btn">Copiar</button>
+<pre><code>curl -X POST "https://tu-negocio.perfectflow.cloud/api/v1/automation/records/prospectos" \
+  -H "Authorization: Bearer TU_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "full_name": "Valeria Gómez",
+    "email": "valeria@ejemplo.com",
+    "phone": "+507 6000-1234",
+    "state_code": "nuevo",
+    "custom_fields": {
+      "origen": "Instagram",
+      "objetivo": "Programa Premium"
+    }
+  }'</code></pre>
+                </div>
+              </div>
+
+              <div class="tab-panel" data-tab-panel="update">
+                <p>Actualiza campos de un registro existente con <code>PATCH</code>, o mueve su etapa respetando transiciones con <code>POST /transitions</code>:</p>
+                <div class="code-block-wrap">
+                  <button type="button" class="copy-btn">Copiar</button>
+<pre><code># Actualizar campos de un registro
+curl -X PATCH "https://tu-negocio.perfectflow.cloud/api/v1/automation/records/prospectos/42" \
+  -H "Authorization: Bearer TU_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "state_code": "llamada_agendada",
+    "custom_fields": { "notas": "Confirmó asistencia por WhatsApp" }
+  }'
+
+# O ejecutar una transición de estado
+curl -X POST "https://tu-negocio.perfectflow.cloud/api/v1/automation/transitions" \
+  -H "Authorization: Bearer TU_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "entity_id": 42, "to_state": "propuesta_enviada" }'</code></pre>
+                </div>
+              </div>
+
+              <div class="tab-panel" data-tab-panel="blocks">
+                <p>Bloquea franjas puntuales o sincroniza en lote los eventos ocupados desde Google Calendar de una closer/instructora:</p>
+                <div class="code-block-wrap">
+                  <button type="button" class="copy-btn">Copiar</button>
+<pre><code>curl -X PUT "https://tu-negocio.perfectflow.cloud/api/v1/automation/schedule_blocks/sync" \
+  -H "Authorization: Bearer TU_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "user_email": "closer@tunegocio.com",
+    "source": "google_calendar",
+    "blocks": [
+      {
+        "external_id": "gcal_evt_9821",
+        "name": "Reunión externa",
+        "date": "2026-12-29",
+        "start_time": "14:00",
+        "end_time": "15:30"
+      }
+    ]
+  }'</code></pre>
+                </div>
+              </div>
+
+              <div class="tab-panel" data-tab-panel="payments">
+                <p>Pide el enlace público de pago de un registro o declara un pago manual desde un flujo externo:</p>
+                <div class="code-block-wrap">
+                  <button type="button" class="copy-btn">Copiar</button>
+<pre><code># Obtener enlace público de pago de un registro
+curl -X GET "https://tu-negocio.perfectflow.cloud/api/v1/automation/manual_payments/link?entity_id=42" \
+  -H "Authorization: Bearer TU_API_KEY"
+
+# Registrar un pago manual reportado
+curl -X POST "https://tu-negocio.perfectflow.cloud/api/v1/automation/manual_payments" \
+  -H "Authorization: Bearer TU_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "entity_id": 42,
+    "amount": 250.00,
+    "currency": "USD",
+    "method": "zelle",
+    "reference": "ZELLE-88412"
+  }'</code></pre>
+                </div>
+              </div>
+
+              <div class="tab-panel" data-tab-panel="whatsapp">
+                <p>Envía un aviso de WhatsApp (o SMS) desde Activepieces usando el canal configurado en tu espacio:</p>
+                <div class="code-block-wrap">
+                  <button type="button" class="copy-btn">Copiar</button>
+<pre><code>curl -X POST "https://tu-negocio.perfectflow.cloud/api/v1/automation/messages/whatsapp" \
+  -H "Authorization: Bearer TU_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "to": "+50760001234",
+    "body": "Hola Valeria, tu sesión de mañana a las 10:00 a. m. está confirmada."
+  }'</code></pre>
+                </div>
+              </div>
+            </div>
+            <h3>Resumen de todos los endpoints disponibles</h3>
+            <div class="doc-table-wrap"><table class="doc-table">
+    <thead><tr><th>Método y ruta</th><th>Qué hace</th></tr></thead>
+    <tbody><tr><td><code>GET /records/:type</code></td><td>Lista y filtra registros de un modelo dinámico.</td></tr><tr><td><code>POST /records/:type</code></td><td>Crea un nuevo registro en cualquier modelo dinámico.</td></tr><tr><td><code>GET /records/:type/:id</code></td><td>Devuelve el detalle completo de un registro y sus campos.</td></tr><tr><td><code>PATCH /records/:type/:id</code></td><td>Actualiza campos base, personalizados o estado de un registro.</td></tr><tr><td><code>POST /transitions</code></td><td>Ejecuta una transición de estado validada sobre un registro.</td></tr><tr><td><code>GET /users?email=...</code></td><td>Resuelve un usuario del equipo por correo para asignarlo a relaciones o bloqueos.</td></tr><tr><td><code>GET/POST/PUT /schedule_blocks(/sync)</code></td><td>Consulta, crea, sincroniza o elimina bloqueos horarios desde calendarios externos.</td></tr><tr><td><code>POST /manual_payments</code> &amp; <code>GET /manual_payments/link</code></td><td>Declara pagos manuales y obtiene enlaces públicos de cobro por registro.</td></tr><tr><td><code>POST /messages/whatsapp</code> &amp; <code>/messages/sms</code></td><td>Envía avisos por WhatsApp o SMS desde flujos de automatización.</td></tr><tr><td><code>POST /social/posts</code></td><td>Crea o programa publicaciones en redes sociales desde un workflow.</td></tr><tr><td><code>GET /campaigns/:id</code> &amp; <code>POST /campaigns/:id/send</code></td><td>Consulta y dispara envíos de campañas desde automatizaciones.</td></tr></tbody>
+  </table></div>
+          
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../automatizaciones/">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← Workflows con Activepieces</span>
+      </a>
+    <div></div>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#catalogo-integraciones">Catálogo de integraciones disponibles</a></li><li><a class="docs-toc-link" href="#autenticacion-api">Autenticación y reglas generales de la API</a></li><li><a class="docs-toc-link" href="#endpoints-api">Referencia de endpoints con ejemplos reales (curl y JSON)</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>

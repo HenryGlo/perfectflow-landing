@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explorar datos, Tabla, Kanban e Inicio — Documentación de PerfectFlow</title>
+  <meta name="description" content="Cómo configurar una vista Kanban paso a paso, usar Explorar datos como hoja de cálculo, guardar filtros, importar/exportar CSV y personalizar el Inicio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link active" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Base del CRM</span><span>›</span><span>Explorar datos, Tabla, Kanban e Inicio</span>
+      </div>
+      <h1>Explorar datos, Tabla, Kanban e Inicio</h1>
+      <p class="docs-lead">Tus datos en PerfectFlow se adaptan a cómo trabajas cada día: úsalos como <strong>Tablero Kanban</strong> para mover prospectos o alumnos por etapas, como <strong>Tabla / Explorar datos</strong> para filtrar y editar rápido, o en tu <strong>Inicio</strong> con gráficas y KPIs exportables.</p>
+      <section class="docs-section" id="configurar-kanban">
+      <h2>Cómo configurar una vista Kanban paso a paso</h2>
+      
+            <p>Un tablero Kanban te muestra una columna por cada etapa de tu proceso y te permite <strong>arrastrar y soltar tarjetas</strong> para cambiar su estado (y disparar automáticamente reglas de correo, WhatsApp o Activepieces). Así se activa en menos de 2 minutos:</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Crea las columnas (Estados) en <span class="ui-path">Sistema › Modelo de datos › [Tu modelo] › Estados</span></div>
+        <div class="doc-step-body">Cada columna del Kanban es un <strong>Estado</strong> del modelo. Pulsa <span class="ui-btn">+ Nuevo estado</span>, escribe el nombre (ej. <em>Activo</em>, <em>En pausa</em>, <em>Baja</em> — o para ventas: <em>Nuevo lead</em>, <em>Contactado</em>, <em>Agendado</em>, <em>Cerrado</em>), elige su color y el orden.</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> Sin estados definidos, el botón Tablero no aparece porque el sistema no tendría columnas donde agrupar las tarjetas.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Activa el interruptor «Mostrar como tablero Kanban»</div>
+        <div class="doc-step-body">En la cabecera de tu modelo pulsa <strong>Editar</strong> (o entra a <span class="ui-path">Modelo de datos › [Tu modelo] › Editar</span>) y enciende <strong>Mostrar como tablero Kanban</strong>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Elige los «Campos de la tarjeta» y guarda</div>
+        <div class="doc-step-body">Justo debajo del interruptor verás la lista <strong>Campos de la tarjeta</strong>. Marca los datos clave que quieres ver en cada tarjeta sin tener que abrirla (ej. <em>Membresía</em>, <em>Objetivo</em>, <em>Nivel</em>, <em>Instagram</em> o <em>Monto estimado</em>). Si no marcas ninguno, la tarjeta hereda las columnas visibles de la tabla. Pulsa <strong>Guardar cambios</strong>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Abre tu lista en <span class="ui-path">Datos › [Tu modelo]</span> y alterna entre Tablero y Tabla</div>
+        <div class="doc-step-body">Ahora verás el selector <strong>Tablero | Tabla</strong> arriba a la derecha. Arrastra cualquier tarjeta a otra columna para actualizar su etapa al instante, usa la barra de búsqueda o <strong>Filtros</strong> para acotar el tablero y ordena las tarjetas por fecha o campo.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/data_models/3/edit</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Activar tablero Kanban y campos visibles de tarjeta en PerfectFlow">
+      <img src="../screenshots/04-modelo-editar-kanban.png" alt="Activar tablero Kanban y campos visibles de tarjeta en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Configuración real del modelo: interruptor «Mostrar como tablero Kanban» y selección de los Campos de la tarjeta.</figcaption>
+  </figure>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/types/alumno?view=kanban</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Tablero Kanban funcionando en PerfectFlow CRM">
+      <img src="../screenshots/08-vista-kanban.png" alt="Tablero Kanban funcionando en PerfectFlow CRM" loading="lazy" />
+    </button>
+    <figcaption>Vista Tablero Kanban real con columnas por estado, contadores en tiempo real, campos seleccionados en cada tarjeta y botón para alternar a Tabla.</figcaption>
+  </figure>
+            <figure class="doc-video">
+    <div class="doc-video-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">Recorrido interactivo · Kanban, búsqueda, Tabla y Ficha 360°</span>
+      <span class="doc-video-pill">Video en vivo</span>
+    </div>
+    <video autoplay loop muted playsinline controls preload="metadata" poster="../screenshots/08-vista-kanban.png">
+      <source src="../videos/kanban-flow.mp4" type="video/mp4" />
+    </video>
+    <figcaption>Demostración real en video: filtra en el tablero Kanban, alterna a la vista Tabla y abre la Ficha 360° con secciones y acciones rápidas.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="explorar-datos">
+      <h2>Explorar datos, filtros, vistas guardadas e importar/exportar CSV</h2>
+      
+            <p>Cuando necesitas analizar grandes listas, cruzar columnas o limpiar datos en masa, tienes dos caminos: la vista <strong>Tabla</strong> dentro de cada modelo y la pantalla <span class="ui-path">CRM › Explorar datos</span> (vista estilo hoja de cálculo para saltar entre todas tus tablas desde un mismo lugar).</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Filtra y combina condiciones</div>
+        <div class="doc-step-body">Pulsa <strong>Filtros</strong> en la barra superior de la tabla para filtrar por estado, fecha, campos personalizados o relaciones (por ejemplo: <em>Membresía = Mensual</em> y <em>Estado = Activo</em>). Haz clic en cualquier encabezado de columna para ordenar ascendente o descendente.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Personaliza columnas y guarda tu vista</div>
+        <div class="doc-step-body">Usa el selector de columnas para mostrar u ocultar campos y abre <strong>Vistas</strong> para guardar esa combinación de filtros y columnas (ej. <em>«Leads sin contactar esta semana»</em>) y volver a ella en 1 clic.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Importa desde Excel/CSV o exporta respetando tus filtros</div>
+        <div class="doc-step-body">Pulsa <strong>Importar CSV</strong> para cargar listas masivas mapeando cada columna del archivo a tus campos. Para descargar, usa el botón de exportación CSV: PerfectFlow exporta exactamente los registros filtrados y en el orden que estás viendo.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Acciones masivas con deshacer</div>
+        <div class="doc-step-body">Selecciona varias filas con las casillas de la izquierda para cambiar estado, etiquetar o eliminar en lote. Si te equivocas, la barra superior te ofrece <strong>Deshacer</strong> de inmediato.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/explorer</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Pantalla Explorar datos en PerfectFlow">
+      <img src="../screenshots/07-explorar-datos.png" alt="Pantalla Explorar datos en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Explorar datos: vista unificada estilo hoja de cálculo para cambiar entre modelos, buscar, filtrar columnas y trabajar rápido.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="ficha-registro">
+      <h2>La ficha completa de cada registro</h2>
+      
+            <p>Al hacer clic sobre cualquier persona o registro (desde Kanban, Tabla, Explorar datos o el buscador global de la barra superior) se abre su <strong>ficha 360°</strong>:</p>
+            <ul>
+              <li><strong>Datos principales agrupados por Secciones:</strong> campos base y personalizados ordenados en tarjetas limpias según los grupos definidos en <a href="../modelos-dinamicos/#secciones-vista-360">Secciones de la Vista 360°</a>.</li>
+              <li><strong>Acciones rápidas al frente:</strong> botones en 1 clic para abrir Instagram, escribir por WhatsApp, enviar correo, abrir un enlace o disparar un workflow configurados en <a href="../modelos-dinamicos/#acciones-rapidas-360">Acciones del modelo</a>.</li>
+              <li><strong>Relaciones conectadas:</strong> las clases, propuestas, citas o registros vinculados aparecen directamente en la ficha.</li>
+              <li><strong>Historial de reservas, paquetes activos y pagos:</strong> en perfiles de clientes ves cuántos créditos le quedan, cuándo vencen, su Plan de pagos y cuotas, y sus reseñas.</li>
+              <li><strong>Botones de comunicación manual y archivos adjuntos:</strong> si configuraste botones manuales en Comunicaciones o activaste Adjuntos en el modelo, aparecen listos para usar dentro de la ficha.</li>
+            </ul>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/types/alumno/7</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Ficha detallada de un registro en PerfectFlow">
+      <img src="../screenshots/09-ficha-registro.png" alt="Ficha detallada de un registro en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Ficha real de un registro: estado actual, datos de contacto, campos personalizados, relaciones y pestañas de historial conectado.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="personalizar-inicio">
+      <h2>Cómo personalizar tu Inicio (Dashboard)</h2>
+      
+            <p>Tu pantalla <span class="ui-path">CRM › Inicio</span> reúne los KPIs, gráficas y tablas más importantes del negocio:</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Filtra por rango de fechas</div>
+        <div class="doc-step-body">Usa la barra superior de fechas (<strong>Este mes</strong>, <strong>Mes anterior</strong> o <strong>Personalizado</strong>) para recalcular todos los indicadores al instante.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Agrega, edita o reordena tarjetas</div>
+        <div class="doc-step-body">Pulsa <strong>Personalizar inicio</strong> (o entra desde <span class="ui-path">Configuración › Personalizar el panel</span>) para elegir qué KPIs, gráficas de barras/líneas o tablas aparecen y en qué orden.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Descarga cualquier tabla en Excel/CSV</div>
+        <div class="doc-step-body">Al pie de cada tabla de resumen tienes el botón <strong>Exportar Excel · CSV</strong> para compartir reportes con socios o contabilidad.</div>
+        
+      </div>
+    </li>
+  </ol>
+          
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../modelos-dinamicos/">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← Modelos, campos y relaciones</span>
+      </a>
+    <a class="docs-pager-link docs-pager-link--next" href="../roles-y-equipo/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">Equipo, roles y Panel por rol →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#configurar-kanban">Cómo configurar una vista Kanban paso a paso</a></li><li><a class="docs-toc-link" href="#explorar-datos">Explorar datos, filtros, vistas guardadas e importar/exportar CSV</a></li><li><a class="docs-toc-link" href="#ficha-registro">La ficha completa de cada registro</a></li><li><a class="docs-toc-link" href="#personalizar-inicio">Cómo personalizar tu Inicio (Dashboard)</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>

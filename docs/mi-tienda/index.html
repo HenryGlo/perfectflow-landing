@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi tienda, Paquetes y Descuentos — Documentación de PerfectFlow</title>
+  <meta name="description" content="Cómo activar Mi tienda y usar sus dos modalidades (Paquetes de sesiones con vigencia o Escaparate /store de programas y experiencias), vender paquetes manuales, upgrades, campañas 2x1 y Gift Cards." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link active" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Agenda y Ventas</span><span>›</span><span>Mi tienda, Paquetes y Descuentos</span>
+      </div>
+      <h1>Mi tienda, Paquetes y Descuentos</h1>
+      <p class="docs-lead"><strong>Mi tienda</strong> es tu punto de venta online integrado al CRM (accesible públicamente en <code>/store</code> y renombrable en el menú como <em>Mi tienda</em>, <em>Paquetes</em>, <em>Programas</em> o el nombre de tu negocio). Se adapta a <strong>dos modalidades principales</strong> según cómo vendes.</p>
+      <section class="docs-section" id="modalidades-tienda">
+      <h2>Las dos modalidades de Mi tienda</h2>
+      
+            <p>PerfectFlow adapta <strong>Mi tienda</strong> a dos formas muy distintas de operar:</p>
+            <div class="card-grid">
+              <div class="info-card">
+                <div class="info-card-head"><span class="info-card-title">Modalidad 1 · Paquetes y membresías de sesiones</span><span class="info-card-tag info-card-tag--self">Ej. Estudios y academias</span></div>
+                <p class="info-card-desc">Pensada para negocios de clases o sesiones recurrentes (pilates, yoga, terapias, entrenamientos). Cada plan incluye una cantidad exacta de <strong>sesiones/créditos</strong>, una <strong>vigencia en días</strong> (desde la compra o desde la primera reserva) y los servicios que cubre. Al reservar en <code>/book</code>, PerfectFlow descuenta 1 crédito y valida que la fecha de la clase no supere la fecha de vencimiento.</p>
+              </div>
+              <div class="info-card">
+                <div class="info-card-head"><span class="info-card-title">Modalidad 2 · Escaparate de programas, experiencias y productos</span><span class="info-card-tag info-card-tag--guided">Ej. Marcas, eventos y mentorías</span></div>
+                <p class="info-card-desc">Pensada para vender programas, ediciones, talleres, inscripciones o productos con <strong>identidad visual propia en <code>/store</code></strong>. Puedes compartir enlaces directos por categoría o por programa (<code>?plan=...</code>), cobrar con tarjeta o métodos locales (Zelle, Yappy, transferencia), activar opción de regalo y disparar automatizaciones al comprar.</p>
+              </div>
+            </div>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/packages/plans</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Catálogo de planes en Mi tienda de PerfectFlow">
+      <img src="../screenshots/17-mi-tienda-planes.png" alt="Catálogo de planes en Mi tienda de PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Catálogo real de Mi tienda (Paquetes): planes agrupados por modalidad con sesiones, vigencia, precio, ventas acumuladas y accesos rápidos para editar, ocultar o vender manualmente.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="crear-planes-tienda">
+      <h2>Cómo crear planes y publicar tu tienda /store</h2>
+      
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Entra a <span class="ui-path">CRM › Mi tienda (Paquetes) › Catálogo</span> y pulsa <span class="ui-btn">+ Nuevo paquete</span></div>
+        <div class="doc-step-body">Escribe el nombre comercial (ej. <em>Reformer 8 clases</em> o <em>Edición VIP</em>), el precio, la cantidad de sesiones/créditos, los días de vigencia y a qué servicio o modalidad aplica. Marca el plan como publicado para que aparezca en <code>/store</code>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Enciende tu enlace público en <span class="ui-path">Mi tienda › Configuración</span></div>
+        <div class="doc-step-body">Marca la casilla para publicar la tienda online, elige el método de pago por defecto, activa si quieres la opción <strong>En los regalos, preguntar de parte de quién</strong> y pulsa <strong>Guardar</strong>. Verás tu enlace principal y los <strong>enlaces directos por clase o por plan</strong> listos para copiar en Instagram o WhatsApp.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Elige cuándo empieza a correr el vencimiento</div>
+        <div class="doc-step-body">En la tarjeta <strong>Activación</strong> decides si la vigencia de un paquete empieza a contar <strong>el día de la compra</strong> o automáticamente <strong>a partir de la primera reserva</strong> que haga el cliente.</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> <strong>Validación inteligente al reservar:</strong> si el paquete vence el día 20 e intentan reservar una clase para el día 21, PerfectFlow impide usar ese paquete y muestra un aviso claro indicando la fecha exacta de vencimiento.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Activa Recordatorios de pago y numeración de compras</div>
+        <div class="doc-step-body">En la misma pantalla puedes encender <strong>Recordatorio de pago</strong> (cada cuántos días y hasta cuántas veces enviar un correo automático con botón de pago a compras pendientes) y elegir desde qué número inicia la numeración de recibos.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/packages/settings</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Configuración de Mi tienda en PerfectFlow">
+      <img src="../screenshots/18-mi-tienda-config.png" alt="Configuración de Mi tienda en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Configuración real de Mi tienda: enlace público /store, regla de activación en primera reserva, conexión con pasarela, recordatorios de pago y enlaces directos por plan.</figcaption>
+  </figure>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/store</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Tienda pública /store de PerfectFlow">
+      <img src="../screenshots/18b-tienda-publica.png" alt="Tienda pública /store de PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Vista real de la tienda pública /store tal como la ve el cliente para elegir un plan y pagar online o reportar un pago manual.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="ventas-manuales-upgrades">
+      <h2>Vender un paquete manual, dar cortesías y hacer Upgrades</h2>
+      <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Pulsa <span class="ui-btn">+ Vender paquete</span> desde cualquier pestaña de Mi tienda</div>
+        <div class="doc-step-body">Selecciona el cliente y el plan. Elige si se enviará con <strong>enlace de pago</strong>, si ya lo pagó por <strong>método manual</strong> (transferencia, Zelle, Yappy o efectivo) o si es un <strong>paquete de cortesía / regalo</strong>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Controla compras activas y pendientes en <span class="ui-path">Mi tienda › Vendidos</span></div>
+        <div class="doc-step-body">Ves todos los paquetes activos, próximos a vencer y <em>esperando pago</em>. Desde cada compra puedes aprobar un pago manual, reenviar el recordatorio de pago o consultar el historial de sesiones consumidas.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Haz un Upgrade o cambio de plan sin perder historial</div>
+        <div class="doc-step-body">Abre la compra activa de un cliente y pulsa <strong>Upgrade / Cambiar plan</strong> para subirlo a un paquete más grande calculando la diferencia de precio y conservando las sesiones que ya usó.</div>
+        
+      </div>
+    </li>
+  </ol>
+    </section>
+<section class="docs-section" id="descuentos-giftcards">
+      <h2>Campañas de descuento (%, monto fijo, 2x1) y Gift Cards</h2>
+      
+            <p>Desde <span class="ui-path">CRM › Descuentos</span> puedes lanzar promociones sin tocar tus precios base:</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Campañas de descuento (<span class="ui-path">Descuentos › Campañas › Nuevo descuento</span>)</div>
+        <div class="doc-step-body">Elige beneficio (<strong>porcentaje</strong>, <strong>monto fijo</strong> o <strong>2x1</strong>), alcance (toda la tienda, planes o servicios específicos), modo de activación (<strong>automático</strong>, <strong>código único</strong> como <code>BIENVENIDA15</code>, o <strong>códigos personales</strong> con prefijo), audiencia, cupo máximo de usos y si <strong>Se suma / No se suma</strong> con otros descuentos.</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> Usa el botón <strong>Vista previa de tienda</strong> arriba a la derecha para elegir un cliente real o probar un código y verificar el precio final exacto antes de publicar.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Gift Cards personales (<span class="ui-path">Descuentos › Gift cards › Nueva gift card</span>)</div>
+        <div class="doc-step-body">Selecciona el cliente destinatario, monto fijo o porcentaje (hasta el 100%), fecha de vencimiento opcional, <strong>De parte de</strong> y dedicatoria. Cada Gift Card es de <strong>un solo uso</strong> y exclusiva para esa persona.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Activa el correo automático de Gift Cards</div>
+        <div class="doc-step-body">Haz clic en el banner superior <strong>Configurar correo en Comunicaciones</strong> para disparar un correo bonito al crearse una Gift Card usando las variables <code>{{gift_card.codigo}}</code>, <code>{{gift_card.valor}}</code>, <code>{{gift_card.de_parte_de}}</code> y <code>{{gift_card.mensaje}}</code>.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/discounts</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Panel de Descuentos y Gift Cards en PerfectFlow">
+      <img src="../screenshots/19-descuentos.png" alt="Panel de Descuentos y Gift Cards en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Módulo real de Descuentos: campañas activas, usos, reglas de acumulación, Vista previa de tienda y pestaña dedicada de Gift Cards.</figcaption>
+  </figure>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/discounts/gift_cards</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Panel de Gift Cards en PerfectFlow">
+      <img src="../screenshots/19b-gift-cards.png" alt="Panel de Gift Cards en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Submódulo real de Gift Cards: emisión de tarjetas regalo personales con código único, vigencia, dedicatoria y aviso del correo automático.</figcaption>
+  </figure>
+          
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../mi-disponibilidad/">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← Mi disponibilidad</span>
+      </a>
+    <a class="docs-pager-link docs-pager-link--next" href="../pagos/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">Cobros, cuotas y pagos manuales →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#modalidades-tienda">Las dos modalidades de Mi tienda</a></li><li><a class="docs-toc-link" href="#crear-planes-tienda">Cómo crear planes y publicar tu tienda /store</a></li><li><a class="docs-toc-link" href="#ventas-manuales-upgrades">Vender un paquete manual, dar cortesías y hacer Upgrades</a></li><li><a class="docs-toc-link" href="#descuentos-giftcards">Campañas de descuento (%, monto fijo, 2x1) y Gift Cards</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>

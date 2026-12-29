@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservas online y Calendario — Documentación de PerfectFlow</title>
+  <meta name="description" content="Instrucciones completas paso a paso: cómo crear una reserva o servicio, configurar horarios, cupos, preguntas extra, vista Lista vs Calendario en /book, lista de espera y gestionar el Calendario." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link active" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Agenda y Ventas</span><span>›</span><span>Reservas online y Calendario</span>
+      </div>
+      <h1>Reservas online y Calendario</h1>
+      <p class="docs-lead">PerfectFlow incluye un sistema completo de <strong>Reservas online</strong> (enlace público <code>/book</code>) conectado directamente con tu Calendario interno, tus modelos de datos, tus paquetes y tus automatizaciones.</p>
+      <section class="docs-section" id="crear-servicio">
+      <h2>Cómo crear y configurar un servicio o tipo de reserva paso a paso</h2>
+      
+            <p>Todo lo que tus clientes pueden agendar (una <em>Clase de Reformer</em>, una <em>Sesión privada</em>, una <em>Llamada de diagnóstico</em> o una <em>Consulta inicial</em>) se administra desde <span class="ui-path">Configuración › Servicios y clases</span>:</p>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/settings/services</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Servicios y clases configurables para reserva online">
+      <img src="../screenshots/14-servicios-lista.png" alt="Servicios y clases configurables para reserva online" loading="lazy" />
+    </button>
+    <figcaption>Listado de Servicios, clases y paquetes: desde aquí creas servicios nuevos, activas su reserva online y entras al editor detallado.</figcaption>
+  </figure>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Crea un servicio nuevo (o duplica uno existente) en <span class="ui-path">Configuración › Servicios y clases</span></div>
+        <div class="doc-step-body">Pulsa agregar servicio (o abre uno ya creado para editarlo). El editor se divide en dos columnas: a la izquierda tienes <strong>5 pestañas</strong> y a la derecha una <strong>Vista previa en vivo</strong> de cómo lo verá tu cliente al reservar.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Pestaña 1 · <span class="ui-path">Qué se ofrece</span>: identidad, precio, duración y publicación</div>
+        <div class="doc-step-body">Define el nombre público, descripción, foto de portada, duración en minutos, cupo máximo por turno, precio y si se cobra suelto, <strong>solo con paquete</strong> (descuenta 1 sesión sin cobrar en el link) o ambos. Enciende la publicación para que aparezca en <code>/book</code>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Pestaña 2 · <span class="ui-path">Datos que se piden</span>: formulario de reserva inteligente</div>
+        <div class="doc-step-body">Elige qué campos del cliente se piden al agendar (teléfono, notas, objetivo o cualquier campo personalizado que creaste en Modelo de datos) y cuáles son obligatorios.</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> <strong>Clientes recurrentes sin fricción:</strong> quienes ya están registrados en tu CRM y ya respondieron esos campos solo confirman su correo y reservan en segundos, sin volver a llenar las mismas preguntas.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Pestaña 3 · <span class="ui-path">Disponibilidad</span>: duración, cupos, anticipación y horarios semanales</div>
+        <div class="doc-step-body">Enciende <strong>Se ofrece en el enlace público</strong> y configura: <strong>Duración de la sesión</strong> (minutos), <strong>Se puede reservar hasta</strong> (días adelante), <strong>Anticipación mínima</strong> (horas antes para que nadie reserve 10 minutos antes), <strong>Cupo por horario</strong> (1 para citas individuales o ej. 5 para clase grupal), <strong>Máximo de citas por día</strong> y <strong>Personas por reserva</strong> (ej. 2 para una clase Dúo). Abajo marca los días activos, pulsa <strong>+ Agregar franja</strong> por cada rango horario y verifica al pie los <em>Próximos horarios que verá quien reserve</em>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Pestaña 4 · <span class="ui-path">Bloqueos</span> y Pestaña 5 · <span class="ui-path">Paquetes</span></div>
+        <div class="doc-step-body">En <strong>Bloqueos</strong> puedes cerrar fechas puntuales o franjas fijas (ej. almuerzo o feriado) solo para este servicio. En <strong>Paquetes</strong> verificas qué planes de Mi tienda pagan esta clase con créditos y puedes crear un plan nuevo en un clic. Al terminar, pulsa <strong>Guardar cambios</strong>.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/settings/services/4</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Editor de servicio con vista previa en vivo en PerfectFlow">
+      <img src="../screenshots/14-servicio-editor.png" alt="Editor de servicio con vista previa en vivo en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Editor real de un servicio con sus 5 pestañas a la izquierda (Qué se ofrece, Datos que se piden, Disponibilidad, Bloqueos, Paquetes) y Vista previa en vivo a la derecha.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="reglas-generales-reservas">
+      <h2>Todas las reglas que puedes configurar (cupos, dúos, cierres, topes y políticas)</h2>
+      
+            <p>PerfectFlow te deja afinar exactamente cómo operan tus reservas en dos niveles: <strong>reglas específicas de cada servicio</strong> y <strong>reglas globales de todo tu enlace <code>/book</code></strong>.</p>
+            <h3>A · Reglas por servicio (<span class="ui-path">Configuración › Servicios y clases › [Tu servicio]</span>)</h3>
+            <div class="doc-table-wrap"><table class="doc-table">
+    <thead><tr><th>Ajuste</th><th>Cómo funciona</th><th>Ejemplo real</th></tr></thead>
+    <tbody><tr><td><strong>Cupo por horario</strong></td><td>Cuántas personas pueden reservar un mismo turno. Vacío o <code>1</code> = cita individual; mayor a 1 = clase o sesión grupal.</td><td>Una clase grupal de Pilates con <strong>5 cupos</strong> máximos por hora; una consulta 1:1 con <strong>1 cupo</strong>.</td></tr><tr><td><strong>Personas por reserva (Dúos)</strong></td><td>Cuántos lugares ocupa una sola reserva. Con 2 o más, el formulario pide los datos del titular y de sus invitados (con opción <em>Los invitados son opcionales</em>).</td><td>Una clase <strong>Dúo</strong> (2 personas por reserva) donde ambos quedan registrados en la misma cita.</td></tr><tr><td><strong>Máximo de citas por día</strong></td><td>Tope diario total para ese servicio; al alcanzarse, el día se cierra automáticamente en <code>/book</code>.</td><td>Máximo <strong>4 llamadas de diagnóstico</strong> al día aunque queden franjas libres.</td></tr><tr><td><strong>Duración, inicio y ventana de días</strong></td><td>Define duración en minutos, <em>Se puede reservar desde</em> (fecha de arranque) y <em>Se puede reservar hasta</em> (días hacia adelante).</td><td>Sesiones de <strong>50 min</strong> visibles hasta <strong>14 días adelante</strong> para evitar agendas abiertas con meses vacíos.</td></tr><tr><td><strong>Anticipación mínima</strong></td><td>Cuántas horas antes de empezar deja de ofrecerse un turno.</td><td><strong>2 horas antes</strong> para que nadie reserve 10 minutos antes de iniciar.</td></tr><tr><td><strong>Cierre de reservas (por hora)</strong></td><td>Reglas del tipo <em>«Los horarios que empiezan hasta las HH:MM cierran X días antes a las HH:MM»</em> (+ Agregar regla).</td><td>Las clases de <strong>07:30 a. m.</strong> cierran <strong>1 día antes a las 22:00</strong> para confirmar asistencia la noche previa.</td></tr><tr><td><strong>Modalidad de cobro y venta sin fecha</strong></td><td>Elige si <em>Requiere pagar antes de agendar</em>, solo con paquete, pago completo o en partes, o <em>Se vende sin fecha</em> (enlace directo de pago + enlace de acuerdo legal obligatorio).</td><td>Un programa se vende con <strong>pago en 2 partes</strong> o <strong>sin fecha</strong> y acuerdo PDF con registro de aceptación.</td></tr></tbody>
+  </table></div>
+            <h3>B · Reglas globales del enlace (<span class="ui-path">Configuración › Reserva online</span>)</h3>
+            <div class="doc-table-wrap"><table class="doc-table">
+    <thead><tr><th>Sección / Regla</th><th>Qué controla en tu enlace público</th></tr></thead>
+    <tbody><tr><td><strong>Cancelar, cambiar y lista de espera</strong></td><td><strong>Horas límite</strong> para cancelar o reprogramar sin perder la sesión del paquete (1 a 168 h) y <strong>a cuántas personas</strong> de la lista de espera se avisa en orden de llegada cuando se libera un cupo.</td></tr><tr><td><strong>Una reserva abierta por persona</strong></td><td>Impide que alguien con una reserva a medio pagar cree otra sin antes pagar o cancelar la pendiente (si ya pagó una parte, le ofrece pagar el resto, cambiar fecha o reservar otra).</td></tr><tr><td><strong>Una persona del equipo en un solo lugar</strong></td><td>Evita que un mismo miembro del equipo quede reservado al mismo tiempo en dos servicios distintos y avisa si tienes sesiones próximas sin responsable asignado.</td></tr><tr><td><strong>Un enlace por cada tipo de servicio</strong></td><td>Separa tu agenda en enlaces propios cuando ofreces líneas muy distintas (por ejemplo, talleres por un lado y citas 1:1 por otro).</td></tr><tr><td><strong>Reservar sobre la hora</strong></td><td>Cuando faltan menos horas que tu plazo de cancelación: puedes <strong>Advertir y pedir confirmación</strong> (<em>«Sí, podré asistir»</em> con texto editable), <strong>No dejar cancelar sobre la hora</strong> (desaparece el botón de cancelar y pide escribirte) y <strong>Ofrecer WhatsApp para lo que ya cerró</strong> en los turnos de hoy.</td></tr><tr><td><strong>Políticas y aceptación obligatoria</strong></td><td>Muestra una casilla obligatoria de aceptación de términos/políticas con enlace propio antes de confirmar la reserva.</td></tr><tr><td><strong>Si no tiene paquete y Mensaje al terminar</strong></td><td>Botón <em>Adquiere tu paquete</em> + botón de WhatsApp para quien aún no tiene saldo, y textos personalizados de éxito para reserva confirmada y paquete pagado.</td></tr><tr><td><strong>Marca y perfil del local («El estudio»)</strong></td><td>Portada, galería (hasta 5 fotos), colores de página/texto/fondo, tipografía, títulos propios, dirección, estacionamiento, mapa (latitud/longitud), horarios del local, comodidades y reglas <em>Antes de tu clase</em>.</td></tr></tbody>
+  </table></div>
+          
+    </section>
+<section class="docs-section" id="asignar-responsable-equipo">
+      <h2>Cómo asignar quién atiende cada reserva y configurar su disponibilidad</h2>
+      
+            <p>En PerfectFlow los nombres de tu equipo son <strong>100% dinámicos</strong>: pueden ser <em>instructores</em>, <em>closers</em>, <em>doctores</em>, <em>asesores</em>, <em>estilistas</em>, <em>coaches</em> o el rol que hayas creado en tu CRM. Según cómo opera tu negocio, eliges <strong>una de estas dos formas dinámicas de asignación</strong>:</p>
+            <div class="card-grid">
+              <div class="info-card">
+                <div class="info-card-head"><span class="info-card-title">Opción A · Un responsable fijo por servicio</span></div>
+                <p class="info-card-desc">Una persona específica de tu equipo (ej. un asesor comercial, un closer, un psicólogo o un consultor) atiende todas las reservas de ese servicio y controla su propio cupo diario, descansos, vacaciones y Google Calendar.</p>
+              </div>
+              <div class="info-card">
+                <div class="info-card-head"><span class="info-card-title">Opción B · Varias personas rotando por bloque horario</span></div>
+                <p class="info-card-desc">Un mismo servicio lo atiende una persona distinta según el día y la hora (ej. un estudio con varias instructoras, una clínica con distintos especialistas o un salón con varios estilistas), con reemplazos puntuales por fecha.</p>
+              </div>
+            </div>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Opción A · Asignar un responsable fijo al servicio (<span class="ui-path">Servicio › Disponibilidad › Responsable / Closer</span>)</div>
+        <div class="doc-step-body">Abre el servicio en <strong>Configuración › Servicios y clases</strong>, entra a la pestaña <strong>Disponibilidad</strong>, selecciona a cualquier usuario de tu equipo en el desplegable <strong>Responsable / Closer</strong> y pulsa <strong>Guardar cambios</strong>. Desde ese momento, PerfectFlow cruza las horas del servicio con los horarios, tope diario, descansos y Google Calendar de esa persona.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Opción B · Asignar distintas personas por horario (<span class="ui-path">Servicio › Clases por horario</span>)</div>
+        <div class="doc-step-body">Dentro del editor del servicio pulsa <strong>Clases por horario</strong> arriba. En la parrilla semanal eliges para cada día y hora quién atiende ese bloque (tomando automáticamente las personas del modelo/rol que configuraste en tu CRM). Si una fecha puntual la cubre otra persona, cambias solo ese día sin alterar tu horario semanal.</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> En la página pública <code>/book</code> cada horario muestra automáticamente el nombre de quien lo atiende (con el título de tu negocio: «Terapeuta», «Instructor», «Asesor»…), y esa persona ve únicamente sus sesiones asignadas en su calendario y App móvil.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Cómo cada miembro del equipo gestiona su propia agenda en <span class="ui-path">Sistema › Mi disponibilidad</span></div>
+        <div class="doc-step-body">Apenas un usuario queda asignado a un servicio o tiene citas asociadas, le aparece automáticamente <strong>Mi disponibilidad</strong> en su menú lateral. Desde allí puede pintar sus franjas semanales, personalizar o pausar cada tipo de cita por separado, fijar su <strong>Máximo total de citas por día</strong>, configurar su <strong>Descanso después de cada cita</strong> y bloquear horas o vacaciones con <strong>+ Nuevo bloqueo</strong>. <a href="../mi-disponibilidad/">Ver guía completa de Mi disponibilidad →</a></div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/my-availability</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Pantalla de Mi disponibilidad en PerfectFlow">
+      <img src="../screenshots/16-mi-disponibilidad.png" alt="Pantalla de Mi disponibilidad en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Espacio Mi disponibilidad del miembro del equipo asignado: horario base, tope diario, descanso entre citas, reglas por tipo de cita, bloqueos manuales y sincronización con Google Calendar.</figcaption>
+  </figure>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/settings/services/4/timetable</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Parrilla semanal Clases por horario en PerfectFlow">
+      <img src="../screenshots/14c-clases-por-horario.png" alt="Parrilla semanal Clases por horario en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Parrilla semanal de Clases por horario: asigna qué clase y qué persona del equipo atiende cada bloque de la semana o realiza cambios puntuales por fecha.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="configurar-pagina-book">
+      <h2>Cómo configurar tu página pública /book (Lista semanal vs Calendario)</h2>
+      
+            <p>Las reglas globales de tu página pública de reservas viven en <span class="ui-path">Configuración › Reserva online</span>:</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Activa tu enlace público y cópialo para Instagram o tu web</div>
+        <div class="doc-step-body">Arriba tienes el interruptor general de <strong>Reserva online</strong> y tu URL lista (<code>https://tu-negocio.perfectflow.cloud/es/book</code>).</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Elige la Vista de la página: Lista semanal o Calendario</div>
+        <div class="doc-step-body"><ul><li><strong>Lista semanal:</strong> muestra los horarios del día uno debajo del otro con cupos disponibles (ideal para estudios de Pilates, yoga, clases grupales o eventos).</li><li><strong>Calendario:</strong> muestra un selector mensual y los horarios libres del día elegido (ideal para citas 1:1, consultorías y llamadas de ventas estilo Calendly).</li></ul></div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Configura cancelaciones, reprogramación y lista de espera</div>
+        <div class="doc-step-body">Define con cuántas <strong>horas de anticipación</strong> puede cancelar o cambiar de hora un cliente desde su correo o App móvil sin perder su crédito del paquete. Activa la <strong>Lista de espera</strong> para que, cuando una clase se llene, los interesados se anoten y reciban aviso automático si se libera un cupo.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Personaliza colores, portada y guarda</div>
+        <div class="doc-step-body">Ajusta el branding para que <code>/book</code> coincida con tu marca. Tus clientes también pueden alternar entre modo claro y oscuro desde la propia página de reservas.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/settings/online-booking</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Configuración global de Reserva online en PerfectFlow">
+      <img src="../screenshots/13-reservas-config.png" alt="Configuración global de Reserva online en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Configuración › Reserva online: enlace público, selector de vista Lista semanal vs Calendario, políticas de cancelación y lista de espera.</figcaption>
+  </figure>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/book</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Página pública de reservas /book de PerfectFlow">
+      <img src="../screenshots/14b-reservas-publico.png" alt="Página pública de reservas /book de PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Así ven tus clientes la página pública real de reservas /book, lista para agendar desde el celular o computadora.</figcaption>
+  </figure>
+            <figure class="doc-video">
+    <div class="doc-video-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">Recorrido interactivo · Experiencia real de reserva en /book</span>
+      <span class="doc-video-pill">Video en vivo</span>
+    </div>
+    <video autoplay loop muted playsinline controls preload="metadata" poster="../screenshots/14b-reservas-publico.png">
+      <source src="../videos/reservas-book-v2.mp4" type="video/mp4" />
+    </video>
+    <figcaption>Demostración real en video: el cliente navega días de la semana, filtra por clase, pulsa Reservar y completa su reserva en el panel lateral.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="operar-calendario">
+      <h2>Cómo gestionar el día a día en el Calendario</h2>
+      
+            <p>En <span class="ui-path">CRM › Calendario</span> tu equipo controla toda la operación diaria:</p>
+            <ul>
+              <li><strong>Vistas día, semana y mes:</strong> filtra por servicio o responsable para revisar tu agenda al instante.</li>
+              <li><strong>Inscribir manualmente:</strong> haz clic en cualquier sesión para agregar a un cliente. Si tiene paquete activo, PerfectFlow descuenta automáticamente 1 sesión de su saldo.</li>
+              <li><strong>Marcar asistencia:</strong> registra quién asistió o faltó directamente desde el detalle de la clase.</li>
+              <li><strong>Marcar un bloque como Lleno sin inventar reservas:</strong> cierra los cupos online de un horario puntual y activa la lista de espera con un clic.</li>
+              <li><strong>Reprogramar o cancelar con aviso automático:</strong> al mover o cancelar una cita, tus reglas en Comunicaciones avisan automáticamente al cliente del nuevo horario (y si está dentro del margen permitido, devuelven su crédito).</li>
+            </ul>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/appointments</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Calendario operativo de citas en PerfectFlow">
+      <img src="../screenshots/15-calendario-crm.png" alt="Calendario operativo de citas en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Calendario interno del CRM: visualiza sesiones, cupos ocupados, agrega participantes y controla asistencia desde un solo lugar.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="faq-reservas">
+      <h2>Preguntas frecuentes sobre reservas</h2>
+      <div class="doc-faqs">
+    <details class="doc-faq">
+      <summary>¿Por qué un servicio que creé no aparece en mi link /book?</summary>
+      <div class="doc-faq-body">Verifica en <strong>Configuración › Servicios y clases</strong> dos cosas: 1) que tenga encendido <em>Publicado para reserva online</em> en la pestaña <em>Qué se ofrece</em>, y 2) que tenga al menos un bloque horario libre en <em>Disponibilidad</em> dentro de la ventana de reserva.</div>
+    </details><details class="doc-faq">
+      <summary>¿Qué pasa si un alumno intenta reservar para una fecha posterior al vencimiento de su paquete?</summary>
+      <div class="doc-faq-body">PerfectFlow valida el saldo contra la <strong>fecha real de la clase que intenta reservar</strong> (no solo la fecha de hoy). Si su paquete vence el día 15 e intenta reservar para el día 18, el sistema bloquea la reserva con paquete y le muestra un aviso específico con la fecha exacta de vencimiento.</div>
+    </details><details class="doc-faq">
+      <summary>¿Si un cliente cancela a tiempo, recupera su sesión automáticamente?</summary>
+      <div class="doc-faq-body">Sí. Si cancela antes del margen de horas definido en <strong>Configuración › Reserva online</strong>, la sesión regresa automáticamente a su paquete activo.</div>
+    </details>
+  </div>
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../roles-y-equipo/">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← Equipo, roles y Panel por rol</span>
+      </a>
+    <a class="docs-pager-link docs-pager-link--next" href="../mi-disponibilidad/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">Mi disponibilidad →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#crear-servicio">Cómo crear y configurar un servicio o tipo de reserva paso a paso</a></li><li><a class="docs-toc-link" href="#reglas-generales-reservas">Todas las reglas que puedes configurar (cupos, dúos, cierres, topes y políticas)</a></li><li><a class="docs-toc-link" href="#asignar-responsable-equipo">Cómo asignar quién atiende cada reserva y configurar su disponibilidad</a></li><li><a class="docs-toc-link" href="#configurar-pagina-book">Cómo configurar tu página pública /book (Lista semanal vs Calendario)</a></li><li><a class="docs-toc-link" href="#operar-calendario">Cómo gestionar el día a día en el Calendario</a></li><li><a class="docs-toc-link" href="#faq-reservas">Preguntas frecuentes sobre reservas</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>

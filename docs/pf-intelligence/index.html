@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PF Intelligence, ADN del negocio y Reseñas — Documentación de PerfectFlow</title>
+  <meta name="description" content="Cómo entrenar a PerfectFlow Intelligence con el ADN de tu negocio (tono, políticas y FAQs), elegir entre Solo sugerir o respuesta automática, usar el Centro de ayuda y moderar Reseñas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link active" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Canales y Crecimiento</span><span>›</span><span>PF Intelligence, ADN del negocio y Reseñas</span>
+      </div>
+      <h1>PF Intelligence, ADN del negocio y Reseñas</h1>
+      <p class="docs-lead"><strong>PerfectFlow Intelligence</strong> es la capa de IA nativa de tu CRM: aprende la identidad, políticas y preguntas frecuentes de tu marca en <strong>ADN del negocio</strong> para redactar respuestas precisas en tus canales y guiar a tu equipo en tiempo real.</p>
+      <section class="docs-section" id="vista-ia">
+      <h2>Panel de PerfectFlow Intelligence</h2>
+      
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/intelligence</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Panel de PerfectFlow Intelligence">
+      <img src="../screenshots/30-pf-intelligence.png" alt="Panel de PerfectFlow Intelligence" loading="lazy" />
+    </button>
+    <figcaption>Panel real de PerfectFlow Intelligence: controla el comportamiento de la IA en tus canales conectados y revisa su actividad.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="configurar-adn">
+      <h2>Cómo configurar el ADN del negocio (Business DNA)</h2>
+      <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Abre <span class="ui-path">ADN del negocio</span> en la parte superior del menú lateral</div>
+        <div class="doc-step-body">Completa la descripción de tu marca, dirección, horarios de atención, el <strong>tono de voz</strong> (cercano, elegante, directo, formal) y las reglas que la IA debe respetar siempre.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Carga tus Preguntas Frecuentes (FAQs)</div>
+        <div class="doc-step-body">Agrega las dudas repetitivas de tus clientes (precios, estacionamiento, qué traer a la primera clase, políticas de cancelación, métodos de pago). Puedes encender o apagar cada FAQ en cualquier momento.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Elige entre «Solo sugerir» o respuesta automática</div>
+        <div class="doc-step-body">En tus canales conectados (Instagram/WhatsApp) decide si PF Intelligence redacta borradores para que tu equipo los revise y envíe con 1 clic (<strong>Solo sugerir</strong>) o responde automáticamente al instante.</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> El botón flotante <strong>¿Tienes una duda? Habla con PF Intelligence</strong> y la pantalla <strong>Ayuda</strong> son estrictamente de <strong>solo lectura</strong>: leen tu configuración en vivo para guiarte paso a paso, pero nunca modifican ni borran datos de tu CRM.</div>
+      </div>
+    </li>
+  </ol><figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/settings/business-dna</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Configuración de ADN del negocio en PerfectFlow">
+      <img src="../screenshots/31-adn-negocio.png" alt="Configuración de ADN del negocio en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>ADN del negocio: define identidad, tono, políticas y FAQs que PerfectFlow Intelligence utiliza al instante en sus respuestas.</figcaption>
+  </figure>
+    </section>
+<section class="docs-section" id="resenas">
+      <h2>Cómo pedir, ver y moderar Reseñas en estrellas</h2>
+      <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Abre <span class="ui-path">CRM › Reseñas</span></div>
+        <div class="doc-step-body">Ves cada servicio o registro reseñable con su calificación promedio en estrellas y el conteo de reseñas visibles y ocultas.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Modera comentarios en 1 clic</div>
+        <div class="doc-step-body">Haz clic en cualquier registro para leer los comentarios y pulsar <strong>Ocultar</strong> o <strong>Mostrar</strong>. Al ocultar una reseña deja de aparecer en tu página pública y se excluye de inmediato del promedio.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Automatiza el pedido de reseña</div>
+        <div class="doc-step-body">En <span class="ui-path">Comunicaciones › Reglas</span> activa una regla para enviar automáticamente el enlace personal de reseña al completarse una cita o servicio.</div>
+        
+      </div>
+    </li>
+  </ol>
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../app-movil/">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← App móvil (Equipo y Clientes)</span>
+      </a>
+    <a class="docs-pager-link docs-pager-link--next" href="../automatizaciones/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">Workflows con Activepieces →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#vista-ia">Panel de PerfectFlow Intelligence</a></li><li><a class="docs-toc-link" href="#configurar-adn">Cómo configurar el ADN del negocio (Business DNA)</a></li><li><a class="docs-toc-link" href="#resenas">Cómo pedir, ver y moderar Reseñas en estrellas</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>

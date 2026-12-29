@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi disponibilidad (Equipo y responsables) — Documentación de PerfectFlow</title>
+  <meta name="description" content="Cómo cualquier miembro del equipo asignado a reservas configura su horario base, reglas independientes por tipo de cita, cupo máximo por día, descansos entre llamadas, bloqueos de vacaciones y sincronización con Google Calendar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link active" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Agenda y Ventas</span><span>›</span><span>Mi disponibilidad (Equipo y responsables)</span>
+      </div>
+      <h1>Mi disponibilidad (Equipo y responsables)</h1>
+      <p class="docs-lead"><strong>Mi disponibilidad</strong> es el espacio personal estilo Calendly dentro de PerfectFlow para cualquier miembro de tu equipo asignado a citas o clases (asesores, closers, instructores, especialistas, coaches…): controla sus horarios por tipo de cita, cupo diario, bloqueos de vacaciones y sincronización con Google Calendar.</p>
+      <section class="docs-section" id="cuando-aparece">
+      <h2>Dónde vive Mi disponibilidad y cuándo aparece</h2>
+      
+            <p>La sección vive en <span class="ui-path">Sistema › Mi disponibilidad</span> (y también en el menú de tu avatar). <strong>Solo aparece automáticamente cuando tu usuario está asignado como responsable/closer de al menos un servicio o tiene citas asociadas</strong>, manteniendo limpio el menú para el resto del equipo.</p>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/my-availability</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Módulo Mi disponibilidad en PerfectFlow">
+      <img src="../screenshots/16-mi-disponibilidad.png" alt="Módulo Mi disponibilidad en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Pantalla real de Mi disponibilidad: selector de Horario base y cada tipo de cita a la izquierda, calendario semanal interactivo, tope diario, descanso entre citas y creación de bloqueos.</figcaption>
+  </figure>
+            <figure class="doc-video">
+    <div class="doc-video-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">Recorrido interactivo · Mi disponibilidad y bloqueos</span>
+      <span class="doc-video-pill">Video en vivo</span>
+    </div>
+    <video autoplay loop muted playsinline controls preload="metadata" poster="../screenshots/16-mi-disponibilidad.png">
+      <source src="../videos/mi-disponibilidad-flow.mp4" type="video/mp4" />
+    </video>
+    <figcaption>Demostración real en video: alterna entre Pintar disponibilidad y Bloquear horario y abre el modal + Nuevo bloqueo para cerrar horas o vacaciones.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="configurar-disponibilidad">
+      <h2>Cómo configurar tu horario, tope diario y reglas por tipo de cita</h2>
+      <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Define tu Horario base y tu tope diario global</div>
+        <div class="doc-step-body">En la columna izquierda selecciona <strong>Horario base</strong>. Configura tu <strong>Máximo total de citas por día</strong> (ej. máximo 4 llamadas diarias en total sin importar de qué tipo sean) y tu <strong>Descanso después de cada cita</strong> (ej. 15 o 30 minutos de buffer para que nunca te queden llamadas pegadas).</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Pinta tus franjas disponibles directamente sobre el calendario semanal</div>
+        <div class="doc-step-body">Con la herramienta <strong>Pintar disponibilidad</strong> activa, haz clic y arrastra sobre los días y horas en los que atiendes (ej. lunes a viernes de 9:00 a 13:00 y de 15:00 a 18:00). Puedes hacer clic en cualquier bloque para ajustarlo o quitarlo.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Personaliza o pausa cada tipo de cita por separado</div>
+        <div class="doc-step-body">Si manejas varios tipos de servicios o llamadas, elige cualquiera en la lista izquierda y selecciona uno de los 3 modos: <ul><li><strong>Heredar horario base:</strong> usa exactamente tus horas generales.</li><li><strong>Personalizar:</strong> pinta franjas exclusivas para esa cita, define su propio tope diario (ej. máximo 2 llamadas de diagnóstico al día) y su propio descanso.</li><li><strong>Pausar:</strong> deja de ofrecer turnos de ese servicio temporalmente sin borrar tu configuración.</li></ul></div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Pulsa <span class="ui-btn">Guardar</span></div>
+        <div class="doc-step-body">Tu nueva disponibilidad se refleja al instante en tu página pública de reservas <code>/book</code>.</div>
+        
+      </div>
+    </li>
+  </ol>
+    </section>
+<section class="docs-section" id="crear-bloqueos">
+      <h2>Cómo bloquear horas puntuales, días cerrados o vacaciones</h2>
+      
+            <p>¿Tienes una cita médica mañana a las 3:00 p. m., necesitas cerrar hoy y mañana, o te vas de vacaciones la próxima semana? Tienes <strong>3 formas directas</strong> de bloquear tu agenda sin mover las citas que ya estaban agendadas:</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Opción 1 · Botón <span class="ui-btn">+ Nuevo bloqueo</span> (ideal para días completos o vacaciones)</div>
+        <div class="doc-step-body">Pulsa <strong>+ Nuevo bloqueo</strong> arriba del calendario. Elige si el bloqueo es de <strong>Día completo</strong>, un <strong>Rango de fechas / Vacaciones</strong> (hasta 90 días) o una <strong>Franja horaria específica</strong> (hora inicio y hora fin), agrega una nota opcional (ej. <em>Vacaciones</em> o <em>Evento privado</em>) y guarda.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Opción 2 · Modo «Bloquear horario» directo en el calendario</div>
+        <div class="doc-step-body">Cambia el selector superior de herramienta a <strong>Bloquear horario</strong> y arrastra directamente sobre las horas que quieres cerrar en la semana visible. Navega entre semanas con las flechas superiores para bloquear fechas futuras.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Opción 3 · Botón «+ Bloquear» en el encabezado de cada día</div>
+        <div class="doc-step-body">Haz clic en <strong>+ Bloquear</strong> sobre cualquier columna del día para cerrarlo en un clic. Cualquier bloqueo manual que crees muestra una <strong>×</strong> para eliminarlo cuando quieras.</div>
+        
+      </div>
+    </li>
+  </ol>
+          
+    </section>
+<section class="docs-section" id="cruce-google-calendar">
+      <h2>Cómo se combinan las 3 capas (Servicio + Mi disponibilidad + Google Calendar)</h2>
+      
+            <p>Para garantizar que <strong>nunca se crucen dos llamadas</strong>, PerfectFlow evalúa cada turno antes de mostrarlo en <code>/book</code> cruzando estas tres capas en tiempo real:</p>
+            <div class="doc-table-wrap"><table class="doc-table">
+    <thead><tr><th>Capa</th><th>Qué controla</th><th>Efecto en /book</th></tr></thead>
+    <tbody><tr><td><strong>1. Horario del Servicio</strong></td><td>Franjas generales en las que el negocio ofrece ese servicio.</td><td>Si el servicio solo existe de 14:00 a 17:00, nunca se ofrece fuera de ese rango.</td></tr><tr><td><strong>2. Mi disponibilidad</strong></td><td>Tus franjas (base o personalizadas), tu tope diario global, tu tope por cita, tu buffer y tus bloqueos manuales.</td><td>Cierra el día al alcanzar tu tope diario y deja libre el descanso después de cada reserva.</td></tr><tr><td><strong>3. Google Calendar</strong></td><td>Eventos ocupados sincronizados automáticamente vía Activepieces (<code>/api/v1/automation/schedule_blocks/sync</code>).</td><td>Aparecen sombreados en tu calendario y bloquean al instante cualquier hora solapada, sin borrar tu horario base ni mover citas ya confirmadas.</td></tr></tbody>
+  </table></div>
+            <p>¿Quieres ver cómo conectar tu Google Calendar paso a paso? Consulta el <a href="../automatizaciones/#tutorial-gcal">Tutorial de sincronización con Google Calendar en Activepieces →</a>.</p>
+          
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../reservas/">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← Reservas online y Calendario</span>
+      </a>
+    <a class="docs-pager-link docs-pager-link--next" href="../mi-tienda/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">Mi tienda, Paquetes y Descuentos →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#cuando-aparece">Dónde vive Mi disponibilidad y cuándo aparece</a></li><li><a class="docs-toc-link" href="#configurar-disponibilidad">Cómo configurar tu horario, tope diario y reglas por tipo de cita</a></li><li><a class="docs-toc-link" href="#crear-bloqueos">Cómo bloquear horas puntuales, días cerrados o vacaciones</a></li><li><a class="docs-toc-link" href="#cruce-google-calendar">Cómo se combinan las 3 capas (Servicio + Mi disponibilidad + Google Calendar)</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>

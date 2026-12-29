@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual operativo de PerfectFlow — Documentación de PerfectFlow</title>
+  <meta name="description" content="Qué es PerfectFlow, por qué existe, cómo se adapta a distintos tipos de negocio paso a paso y mapa completo de los 16 módulos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="./docs.css" />
+</head>
+<body data-docs-base="./">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="./">
+        <img src="../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link active" href="./">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="./modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="./reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="./comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="./automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="./api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="./">Documentación</a>
+        
+      </div>
+      <h1>Manual operativo de PerfectFlow</h1>
+      <p class="docs-lead"><strong>PerfectFlow es un motor de construcción de CRM</strong> diseñado para organizar todo tu negocio en una sola fuente de verdad y <strong>automatizar todo lo que se pueda</strong>: WhatsApp, Instagram, conversaciones, formularios web, reservas online, paquetes, cobros y seguimiento comercial.</p>
+      <section class="docs-section" id="que-es">
+      <h2>Qué es PerfectFlow y por qué existe</h2>
+      
+            <p>La mayoría de los negocios pierden ventas y horas cada semana saltando entre formularios web, hojas de cálculo, calendarios desconectados, comprobantes por WhatsApp y herramientas de cobro que no se hablan entre sí. Cuando un cliente pregunta por Instagram, agenda una llamada o paga por transferencia, alguien del equipo tiene que copiar datos a mano en tres lugares distintos.</p>
+            <p><strong>PerfectFlow reemplaza ese rompecabezas por un CRM construido a la medida de tu operación.</strong> En lugar de obligarte a encajar en un CRM rígido con nombres fijos que no tienen nada que ver con tu negocio, PerfectFlow te permite definir tus propios <strong>Modelos de datos</strong> (Alumnos, Prospectos, Pacientes, Propuestas, Clases, Eventos…), conectarlos entre sí mediante relaciones, abrirles vistas en <strong>Tabla o Kanban</strong>, publicar tus reservas y tienda online, y conectar un motor de automatizaciones (Activepieces) con más de 200 apps.</p>
+            <div class="callout callout--info"><strong>Cómo usar este manual:</strong> cada módulo tiene su propia guía completa con instrucciones paso a paso, los nombres exactos de botones y pantallas, capturas reales del CRM y preguntas frecuentes.</div>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Pantalla de Inicio de PerfectFlow CRM">
+      <img src="./screenshots/01-dashboard.png" alt="Pantalla de Inicio de PerfectFlow CRM" loading="lazy" />
+    </button>
+    <figcaption>Inicio real de PerfectFlow: métricas clave del negocio, navegación modular a la izquierda y acceso rápido al buscador y a PF Intelligence.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="como-se-adapta">
+      <h2>Cómo se adapta a distintos tipos de negocio</h2>
+      
+            <p>La mayor ventaja de un <strong>motor de construcción de CRM</strong> es que no te impone una única forma de trabajar: cambias los nombres de las tablas, eliges si vendes paquetes de sesiones o programas en cuotas, decides qué ve cada rol y conectas las automatizaciones que necesita tu operación.</p>
+            <p>Explora estos <strong>5 casos reales completos</strong> para ver exactamente qué modelos, vistas, cobros y automatizaciones se arman en cada tipo de negocio:</p>
+            <div data-tabs>
+              <div class="tabs-bar" role="tablist">
+                <button type="button" class="tab-btn active" data-tab-btn="pilates" aria-selected="true">Estudio de Pilates / Academia</button>
+                <button type="button" class="tab-btn" data-tab-btn="closers" aria-selected="false">Equipo Comercial / Closers</button>
+                <button type="button" class="tab-btn" data-tab-btn="agencia" aria-selected="false">Agencia / Consultora B2B</button>
+                <button type="button" class="tab-btn" data-tab-btn="clinica" aria-selected="false">Clínica / Bienestar</button>
+                <button type="button" class="tab-btn" data-tab-btn="creadores" aria-selected="false">Eventos y Programas</button>
+              </div>
+
+              <div class="tab-panel active" data-tab-panel="pilates">
+                <div class="blueprint-card">
+    <div class="blueprint-head">
+      <h3 class="blueprint-title">Estudio de Pilates, Yoga, Danza o Academia de clases</h3>
+      <p class="blueprint-pain"><strong>El problema que resuelve:</strong> Alumnas escribiendo por WhatsApp para saber si hay cupo, paquetes vencidos que siguen agendando clases, instructores viendo datos administrativos que no les corresponden y comprobantes de Yappy o transferencia perdidos en el chat.</p>
+    </div>
+    <div class="blueprint-grid">
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">1 · Modelos de datos y relaciones</div>
+        <p>Creas tus propias tablas conectadas con relaciones 1:N y N:M, con campos personalizados como <em>Objetivo</em> (desplegable), <em>Nivel</em>, <em>Lesiones/Notas</em> y <em>Membresía</em>.</p>
+        <div class="blueprint-chips"><span class="blueprint-chip">Alumnos</span><span class="blueprint-chip">Clases</span><span class="blueprint-chip">Instructores</span><span class="blueprint-chip">Eventos</span></div>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">2 · Vistas, Kanban y Roles</div>
+        <p><strong>Alumnos</strong> en vista Tabla o Kanban por estado (<em>Activo</em>, <em>En pausa</em>, <em>Baja</em>). El rol <strong>Instructora</strong> tiene su propio Panel en web y App móvil: solo ve sus clases del día y la ficha de las alumnas inscritas, sin acceso al listado global ni a facturación.</p>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">3 · Agenda, Mi tienda y Cobros</div>
+        <p>Página pública <code>/book</code> en modo <strong>Lista semanal</strong> con cupos en vivo y lista de espera. <strong>Mi tienda</strong> en modalidad <em>Paquetes de sesiones</em> (4, 8, 12 clases) con validación por fecha de clase (si vence el día X, no permite reservar X+1) + cobro con tarjeta o Yappy/transferencia.</p>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">4 · Automatizaciones que corren solas</div>
+        <p>Confirmación y recordatorio automático por correo/WhatsApp antes de cada clase, aviso 3 días antes de vencer un paquete, pedido de reseña al completar sesiones y notificación automática cuando se libera un cupo en lista de espera.</p>
+      </div>
+    </div>
+    <div class="blueprint-journey">
+      <div class="blueprint-journey-title">Recorrido real de punta a punta</div>
+      <div class="blueprint-flow">
+        <div class="blueprint-stage"><strong>1. Compra en /store</strong>La alumna compra su Pack 8 Clases con tarjeta o sube comprobante de Yappy.</div><div class="blueprint-stage"><strong>2. Reserva en /book o App</strong>Elige horario en la lista semanal; PerfectFlow valida vigencia y descuenta 1 crédito.</div><div class="blueprint-stage"><strong>3. Clase e Instructora</strong>La instructora abre la App, ve solo su clase, lee notas/lesiones y marca asistencia.</div><div class="blueprint-stage"><strong>4. Renovación automática</strong>Al quedar 1 sesión o 3 días de vigencia, sale un recordatorio con enlace directo para renovar.</div>
+      </div>
+    </div>
+  </div>
+              </div>
+
+              <div class="tab-panel" data-tab-panel="closers">
+                <div class="blueprint-card">
+    <div class="blueprint-head">
+      <h3 class="blueprint-title">Equipo comercial, Closers y Mentorías / Coaching High-Ticket</h3>
+      <p class="blueprint-pain"><strong>El problema que resuelve:</strong> Prospectos de anuncios o Instagram sin seguimiento ordenado, llamadas que se cruzan con el Google Calendar personal de la closer, links de pago dispersos y ventas en 3–6 cuotas imposibles de rastrear.</p>
+    </div>
+    <div class="blueprint-grid">
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">1 · Modelos de datos y relaciones</div>
+        <p>Un embudo comercial hecho a medida conectando cada prospecto con su closer, setter, llamadas realizadas y programa vendido.</p>
+        <div class="blueprint-chips"><span class="blueprint-chip">Prospectos</span><span class="blueprint-chip">Llamadas / Diagnósticos</span><span class="blueprint-chip">Programas</span><span class="blueprint-chip">Clientes</span></div>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">2 · Vistas, Kanban y Roles</div>
+        <p><strong>Prospectos</strong> en <strong>Tablero Kanban</strong> (<em>Nuevo</em> → <em>Contactado</em> → <em>Llamada agendada</em> → <em>Propuesta</em> → <em>Cerrado</em>) mostrando closer, origen y presupuesto en cada tarjeta. Cada closer tiene su vista filtrada.</p>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">3 · Agenda, Mi tienda y Cobros</div>
+        <p>Página <code>/book</code> en modo <strong>Calendario</strong> + <strong>Mi disponibilidad</strong> con tope máximo diario (ej. 3 llamadas/día), descanso entre llamadas y bloqueos manuales. En cada venta cerrada se carga su <strong>Plan de pagos y cuotas</strong> en EUR/USD (reserva + hasta 6 cuotas) y <strong>Mi tienda</strong> en modalidad <em>Escaparate</em>.</p>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">4 · Automatizaciones que corren solas</div>
+        <p>Formulario de LandingHub conectado al CRM sin duplicados; sincronización automática en Activepieces de <strong>Google Calendar → bloqueos en PerfectFlow</strong>; fila nueva en <strong>Google Sheets</strong> por cada lead/cierre; y recordatorios automáticos antes de cada llamada y cuota.</p>
+      </div>
+    </div>
+    <div class="blueprint-journey">
+      <div class="blueprint-journey-title">Recorrido real de punta a punta</div>
+      <div class="blueprint-flow">
+        <div class="blueprint-stage"><strong>1. Captación en LandingHub</strong>El lead llena el formulario web y entra directo a la columna «Nuevo» del Kanban.</div><div class="blueprint-stage"><strong>2. Agenda sin cruces</strong>Reserva en /book solo en horas realmente libres (cruzando Google Calendar y tope diario).</div><div class="blueprint-stage"><strong>3. Cierre en cuotas</strong>La closer mueve la tarjeta a «Cerrado» y crea su Plan de pagos (reserva + cuotas).</div><div class="blueprint-stage"><strong>4. Cobranza y reportes</strong>Cada cuota reportada se verifica en Cobros y se actualiza automáticamente en Google Sheets.</div>
+      </div>
+    </div>
+  </div>
+              </div>
+
+              <div class="tab-panel" data-tab-panel="agencia">
+                <div class="blueprint-card">
+    <div class="blueprint-head">
+      <h3 class="blueprint-title">Agencia, Consultora o Empresa de Servicios B2B</h3>
+      <p class="blueprint-pain"><strong>El problema que resuelve:</strong> Cotizaciones sueltas en Word/PDF, clientes preguntando por WhatsApp en qué etapa va su proyecto, cobros mensuales que toca recordar manualmente y seguimiento perdido entre correo, Slack y hojas de cálculo.</p>
+    </div>
+    <div class="blueprint-grid">
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">1 · Modelos de datos y relaciones</div>
+        <p>Estructura relacional completa con numeración automática (<code>COT-2026-0001</code>), archivos adjuntos en cada ficha y documentos PDF generables en 1 clic.</p>
+        <div class="blueprint-chips"><span class="blueprint-chip">Empresas</span><span class="blueprint-chip">Contactos</span><span class="blueprint-chip">Cotizaciones</span><span class="blueprint-chip">Proyectos</span></div>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">2 · Vistas, Kanban y Roles</div>
+        <p><strong>Cotizaciones</strong> y <strong>Proyectos</strong> en <strong>Tablero Kanban</strong> con transiciones controladas, más <strong>Explorar datos</strong> y vistas guardadas para dirección. Opcionalmente se activa <strong>Consulta pública</strong> para que el cliente consulte el estatus con su código.</p>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">3 · Agenda, Mi tienda y Cobros</div>
+        <p><strong>Cobro recurrente</strong> activado en el modelo de Clientes/Contratos (al verificarse un pago avanza sola la próxima fecha y al vencerse cambia de etapa) + <strong>Módulo de Finanzas</strong> para cuentas por cobrar, gastos recurrentes y conciliación bancaria.</p>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">4 · Automatizaciones que corren solas</div>
+        <p>Plantillas de correo con tu marca enviadas desde tu propio Gmail; botón manual en ficha para enviar cotización; flujos en Activepieces que crean alertas en Slack, actualizan un Google Sheet financiero y disparan seguimiento automático a los 3 días si no responden.</p>
+      </div>
+    </div>
+    <div class="blueprint-journey">
+      <div class="blueprint-journey-title">Recorrido real de punta a punta</div>
+      <div class="blueprint-flow">
+        <div class="blueprint-stage"><strong>1. Solicitud y calificación</strong>Llega desde la web o correo, se crea la Empresa/Contacto y se asigna responsable.</div><div class="blueprint-stage"><strong>2. Cotización en 1 clic</strong>Generas el documento PDF desde la ficha y lo envías con plantilla de tu marca.</div><div class="blueprint-stage"><strong>3. Ejecución en Kanban</strong>Al aprobarse pasa a Proyectos con entregas, adjuntos e historial de cambios.</div><div class="blueprint-stage"><strong>4. Facturación recurrente</strong>Cada mes se recuerda el cobro, se verifica el pago y avanza la siguiente fecha sola.</div>
+      </div>
+    </div>
+  </div>
+              </div>
+
+              <div class="tab-panel" data-tab-panel="clinica">
+                <div class="blueprint-card">
+    <div class="blueprint-head">
+      <h3 class="blueprint-title">Clínica, Centro Estético, Terapias o Salud y Bienestar</h3>
+      <p class="blueprint-pain"><strong>El problema que resuelve:</strong> Pacientes con historial repartido en fichas de papel, citas perdidas por falta de recordatorios, varios especialistas con horarios distintos y consumo de insumos físicos sin control de inventario.</p>
+    </div>
+    <div class="blueprint-grid">
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">1 · Modelos de datos y relaciones</div>
+        <p>Expediente conectado con datos de contacto (deduplicación por correo/teléfono), archivos adjuntos para estudios/fotos y relaciones hacia cada especialista.</p>
+        <div class="blueprint-chips"><span class="blueprint-chip">Pacientes</span><span class="blueprint-chip">Especialistas</span><span class="blueprint-chip">Tratamientos</span><span class="blueprint-chip">Evoluciones</span></div>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">2 · Vistas, Kanban y Roles</div>
+        <p>Recepción usa el <strong>Calendario</strong> y la tabla de Pacientes; cada especialista tiene un <strong>Rol restringido</strong> con su propio <strong>Mi disponibilidad</strong> por tipo de tratamiento y ve únicamente sus pacientes asignados.</p>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">3 · Agenda, Mi tienda y Cobros</div>
+        <p><code>/book</code> en vista Calendario con preguntas previas configuradas en <em>Datos que se piden</em> (solo la primera vez). Bonos o sesiones múltiples en <strong>Mi tienda</strong> + <strong>Inventario</strong> con <em>Reglas de consumo</em> que descuentan insumos al completar un tratamiento.</p>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">4 · Automatizaciones que corren solas</div>
+        <p>Recordatorio automático 24 h y 2 h antes de la cita por WhatsApp/correo para reducir ausencias; PF Intelligence entrenado con el <em>ADN del negocio</em> respondiendo dudas de ubicación, preparación y precios en Instagram y WhatsApp.</p>
+      </div>
+    </div>
+    <div class="blueprint-journey">
+      <div class="blueprint-journey-title">Recorrido real de punta a punta</div>
+      <div class="blueprint-flow">
+        <div class="blueprint-stage"><strong>1. Duda en Instagram/WhatsApp</strong>PF Intelligence responde horarios y precios con tu tono y comparte /book.</div><div class="blueprint-stage"><strong>2. Reserva y ficha previa</strong>El paciente agenda y completa sus datos solo la primera vez.</div><div class="blueprint-stage"><strong>3. Atención e inventario</strong>El especialista registra evolución/adjuntos y se descuentan los insumos usados.</div><div class="blueprint-stage"><strong>4. Seguimiento y reseña</strong>Al finalizar se envía cuidado post-sesión y enlace automático de reseña.</div>
+      </div>
+    </div>
+  </div>
+              </div>
+
+              <div class="tab-panel" data-tab-panel="creadores">
+                <div class="blueprint-card">
+    <div class="blueprint-head">
+      <h3 class="blueprint-title">Eventos, Ediciones, Retos, Comunidades y Creadores</h3>
+      <p class="blueprint-pain"><strong>El problema que resuelve:</strong> Landings desconectadas del CRM, páginas privadas con contraseñas compartidas que todo el mundo filtra, inscripciones en una app, emails en otra y ventas de ediciones o entradas sin trazabilidad.</p>
+    </div>
+    <div class="blueprint-grid">
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">1 · Modelos de datos y relaciones</div>
+        <p>Base centralizada de audiencia, participantes por edición y compras conectadas a sus etiquetas e historial de interacción.</p>
+        <div class="blueprint-chips"><span class="blueprint-chip">Comunidad / Miembros</span><span class="blueprint-chip">Ediciones / Eventos</span><span class="blueprint-chip">Inscripciones</span><span class="blueprint-chip">Sponsors</span></div>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">2 · Vistas, Kanban y Roles</div>
+        <p>Segmentación por etiquetas y estados en <strong>Explorar datos</strong>, gráficas de registros y ventas en el <strong>Inicio</strong>, y exportación limpia a CSV en cualquier momento.</p>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">3 · Agenda, Mi tienda y Cobros</div>
+        <p><strong>Mi tienda</strong> en modalidad <em>Escaparate</em> en <code>/store</code> con marca propia, enlaces directos por edición, campañas de descuento <em>Early Bird</em> o <code>2x1</code>, y <strong>Gift Cards</strong> con dedicatoria y correo automático.</p>
+      </div>
+      <div class="blueprint-cell">
+        <div class="blueprint-cell-label">4 · Automatizaciones que corren solas</div>
+        <p><strong>LandingHub</strong> alojando la web con dominio propio, <strong>Accesos privados por código OTP</strong> (solo entran correos autorizados en tu CRM), <strong>Campañas/Retos por días</strong> con desbloqueo progresivo y Broadcasts segmentados por correo y WhatsApp.</p>
+      </div>
+    </div>
+    <div class="blueprint-journey">
+      <div class="blueprint-journey-title">Recorrido real de punta a punta</div>
+      <div class="blueprint-flow">
+        <div class="blueprint-stage"><strong>1. Registro en LandingHub</strong>El usuario se inscribe en la landing o reto con píxeles GA4/Meta activos.</div><div class="blueprint-stage"><strong>2. Compra en /store</strong>Adquiere su cupo o edición con descuento promocional o pago en cuotas.</div><div class="blueprint-stage"><strong>3. Acceso privado OTP</strong>Ingresa al portal de miembros con código de 6 dígitos validado contra tu CRM.</div><div class="blueprint-stage"><strong>4. Secuencias y comunidad</strong>Recibe desbloqueos diarios, recordatorios del evento y ofertas de la próxima edición.</div>
+      </div>
+    </div>
+  </div>
+              </div>
+            </div>
+          
+    </section>
+<section class="docs-section" id="mapa-modulos">
+      <h2>Mapa completo de los 16 módulos</h2>
+      
+            <p>Cada tarjeta te lleva al manual detallado de ese módulo con instrucciones paso a paso, capturas reales del CRM y preguntas frecuentes:</p>
+            <div class="card-grid">
+              <a class="info-card" href="./modelos-dinamicos/"><div class="info-card-head"><span class="info-card-title">1. Modelos dinámicos</span></div><p class="info-card-desc">Crea entidades, campos de 12+ tipos, estados, transiciones y relaciones entre modelos sin programar.</p></a>
+              <a class="info-card" href="./vistas-y-datos/"><div class="info-card-head"><span class="info-card-title">2. Explorar datos, Tabla y Kanban</span></div><p class="info-card-desc">Configura tableros Kanban paso a paso, filtros, vistas guardadas, importar/exportar CSV y gráficas del Inicio.</p></a>
+              <a class="info-card" href="./roles-y-equipo/"><div class="info-card-head"><span class="info-card-title">3. Equipo, roles y Panel por rol</span></div><p class="info-card-desc">Invita por correo o WhatsApp, restringe permisos, oculta listados y diseña el panel inicial de cada puesto.</p></a>
+              <a class="info-card" href="./reservas/"><div class="info-card-head"><span class="info-card-title">4. Reservas online y Calendario</span></div><p class="info-card-desc">Crea servicios, horarios, cupos, preguntas extra, enlace /book (Lista o Calendario), cancelaciones y lista de espera.</p></a>
+              <a class="info-card" href="./mi-disponibilidad/"><div class="info-card-head"><span class="info-card-title">5. Mi disponibilidad</span></div><p class="info-card-desc">Horario por tipo de cita, cupo diario, descansos, bloqueos de vacaciones y cruce con Google Calendar.</p></a>
+              <a class="info-card" href="./mi-tienda/"><div class="info-card-head"><span class="info-card-title">6. Mi tienda, Paquetes y Descuentos</span></div><p class="info-card-desc">Paquetes de sesiones con vigencia o escaparate /store de programas, ventas manuales, cortesías, 2x1 y Gift Cards.</p></a>
+              <a class="info-card" href="./pagos/"><div class="info-card-head"><span class="info-card-title">7. Cobros, cuotas y pagos manuales</span></div><p class="info-card-desc">Conecta Stripe/PagueloFacil/PayPal, aprueba comprobantes de Zelle/Yappy, arma Planes de cuotas e Impuestos.</p></a>
+              <a class="info-card" href="./finanzas/"><div class="info-card-head"><span class="info-card-title">8. Módulo de Finanzas</span></div><p class="info-card-desc">Panel financiero, cobranza, cuentas por cobrar, gastos recurrentes, bancos y conciliación.</p></a>
+              <a class="info-card" href="./inventario/"><div class="info-card-head"><span class="info-card-title">9. Inventario y consumo</span></div><p class="info-card-desc">Productos, bodegas, ajustes de stock, reglas de consumo automático y catálogo público /catalog.</p></a>
+              <a class="info-card" href="./comunicaciones/"><div class="info-card-head"><span class="info-card-title">10. Comunicaciones y plantillas</span></div><p class="info-card-desc">Plantillas con tu marca, Reglas automáticas, Modo prueba (Shadow), Broadcasts, Push, Secuencias y Bajas.</p></a>
+              <a class="info-card" href="./redes-sociales/"><div class="info-card-head"><span class="info-card-title">11. Redes sociales e Inbox</span></div><p class="info-card-desc">Conecta Instagram y WhatsApp Business, responde desde la bandeja vinculada al CRM y programa posts.</p></a>
+              <a class="info-card" href="./landinghub/"><div class="info-card-head"><span class="info-card-title">12. LandingHub y formularios</span></div><p class="info-card-desc">Edita tu web en vivo o sube HTML, conecta formularios en 1 clic, píxeles, accesos OTP, campañas y dominio.</p></a>
+              <a class="info-card" href="./app-movil/"><div class="info-card-head"><span class="info-card-title">13. App móvil (Equipo y Clientes)</span></div><p class="info-card-desc">Control de acceso automático, métricas Invitados/Activados/Activos y experiencia diferenciada por rol.</p></a>
+              <a class="info-card" href="./pf-intelligence/"><div class="info-card-head"><span class="info-card-title">14. PF Intelligence y Reseñas</span></div><p class="info-card-desc">Entrena el ADN del negocio (tono, políticas y FAQs), usa IA en chats y modera reseñas en estrellas.</p></a>
+              <a class="info-card" href="./automatizaciones/"><div class="info-card-head"><span class="info-card-title">15. Workflows con Activepieces</span></div><p class="info-card-desc">Tutoriales paso a paso: conectar Google Sheets, sincronizar Google Calendar y automatizar WhatsApp/Gmail.</p></a>
+              <a class="info-card" href="./api/"><div class="info-card-head"><span class="info-card-title">16. API e Integraciones</span></div><p class="info-card-desc">Integraciones nativas, autenticación con API Key y referencia completa de endpoints /api/v1/automation.</p></a>
+            </div>
+          
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <div></div>
+    <a class="docs-pager-link docs-pager-link--next" href="./modelos-dinamicos/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">Modelos, campos y relaciones →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#que-es">Qué es PerfectFlow y por qué existe</a></li><li><a class="docs-toc-link" href="#como-se-adapta">Cómo se adapta a distintos tipos de negocio</a></li><li><a class="docs-toc-link" href="#mapa-modulos">Mapa completo de los 16 módulos</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="./search-index.js"></script>
+  <script src="./docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modelos de datos, campos y relaciones — Documentación de PerfectFlow</title>
+  <meta name="description" content="Guía paso a paso para crear un nuevo modelo de datos en PerfectFlow, configurar campos, estados, transiciones y asociar relaciones entre modelos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link active" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Base del CRM</span><span>›</span><span>Modelos de datos, campos y relaciones</span>
+      </div>
+      <h1>Modelos de datos, campos y relaciones</h1>
+      <p class="docs-lead">El corazón de PerfectFlow es su motor de <strong>Modelos de datos</strong>. En lugar de obligarte a usar tablas fijas, puedes crear las entidades exactas de tu negocio (Prospectos, Alumnos, Pacientes, Clases, Propuestas, Contratos…) y conectarlas entre sí en minutos.</p>
+      <section class="docs-section" id="vista-general">
+      <h2>Vista general del constructor de modelos</h2>
+      
+            <p>Para abrir el constructor, entra a <span class="ui-path">Sistema › Modelo de datos</span> en el menú lateral. Verás el <strong>Lienzo</strong> interactivo (donde puedes visualizar todas tus entidades y sus líneas de conexión) y el botón <strong>Tabla</strong> arriba a la derecha si prefieres verlas en lista.</p>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/data_models</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Constructor visual de Modelo de datos en PerfectFlow">
+      <img src="../screenshots/02-modelos-lista.png" alt="Constructor visual de Modelo de datos en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Pantalla de Modelo de datos: cambia entre Lienzo visual (arrastra el + de un modelo a otro para relacionarlos) y vista Tabla.</figcaption>
+  </figure>
+            <figure class="doc-video">
+    <div class="doc-video-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">Recorrido interactivo · Lienzo, Campos y Relaciones</span>
+      <span class="doc-video-pill">Video en vivo</span>
+    </div>
+    <video autoplay loop muted playsinline controls preload="metadata" poster="../screenshots/02-modelos-lista.png">
+      <source src="../videos/modelos-flow.mp4" type="video/mp4" />
+    </video>
+    <figcaption>Demostración real en video: explora el Lienzo visual, abre un modelo, crea un campo con vista previa en vivo y abre el modal Nueva conexión.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="crear-modelo">
+      <h2>Cómo crear un nuevo modelo desde cero</h2>
+      
+            <p>Supongamos que quieres crear una nueva tabla llamada <strong>Prospectos</strong> (o <strong>Pacientes</strong>, o <strong>Propuestas</strong>) para llevar su seguimiento en el CRM:</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Entra a <span class="ui-path">Sistema › Modelo de datos</span> y pulsa <span class="ui-btn">+ Nueva entidad</span></div>
+        <div class="doc-step-body">Si estás en la vista Lienzo o Tabla, haz clic en el botón principal para crear una nueva entidad en tu espacio.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Completa la sección Identidad</div>
+        <div class="doc-step-body">Escribe el <strong>Nombre</strong> en singular (ej. <code>Prospecto</code> o <code>Propuesta</code>). El <strong>Código técnico</strong> y la <strong>Ruta en la API</strong> (<code>/api/v1/automation/prospectos</code>) se arman solos a partir del nombre; déjalos automáticos salvo que necesites un slug específico. Añade una <strong>Descripción</strong> corta para tu equipo.</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> El código técnico no se puede cambiar después de crear la entidad, porque las automatizaciones y la API lo usan como identificador estable.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Elige Apariencia y posición en el menú</div>
+        <div class="doc-step-body">Selecciona un <strong>Ícono</strong> visual, un <strong>Color</strong> de acento y la <strong>Posición en el sidebar</strong>. Mantén encendido el interruptor <strong>Entidad activa</strong> para que aparezca de inmediato bajo la sección <strong>Datos</strong> del menú izquierdo.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Activa los Datos de contacto solo si este modelo representa personas</div>
+        <div class="doc-step-body">El campo <strong>Nombre</strong> siempre viene activo. Enciende <strong>Correo</strong> y <strong>Teléfono</strong> si el modelo representa personas o clientes: PerfectFlow los usa automáticamente para <strong>detectar duplicados</strong> y saber a quién enviar correos o WhatsApp. Si el modelo es un objeto (ej. un Pago o un Equipo), déjalos apagados.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Activa opciones extra según lo que necesites y pulsa Crear entidad</div>
+        <div class="doc-step-body">Puedes encender <strong>Mostrar como tablero Kanban</strong> (necesitarás agregar Estados en el siguiente paso), <strong>Permitir archivos adjuntos</strong> (para subir fotos, estudios o comprobantes en la ficha), <strong>Guardar historial de cambios</strong> (auditoría de quién editó qué), y si tienes Finanzas activo, <strong>Recibe pagos manuales</strong> o <strong>Cobro recurrente</strong>.</div>
+        
+      </div>
+    </li>
+  </ol>
+          
+    </section>
+<section class="docs-section" id="crear-campos">
+      <h2>Cómo agregar y configurar campos personalizados</h2>
+      
+            <p>Una vez creada la entidad, haz clic en ella para abrir su editor. Arriba verás 8 pestañas: <strong>Campos</strong>, <strong>Estados</strong>, <strong>Transiciones</strong>, <strong>Relaciones</strong>, <strong>Validaciones</strong>, <strong>Consulta pública</strong>, <strong>Acciones</strong> y <strong>Documento</strong>.</p>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/data_models/3</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Editor de campos y pestañas de un modelo en PerfectFlow">
+      <img src="../screenshots/03-modelo-campos.png" alt="Editor de campos y pestañas de un modelo en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Ficha del modelo Alumno con sus métricas (Campos, Estados, Transiciones, Relaciones) y las 8 pestañas de configuración.</figcaption>
+  </figure>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">En la pestaña <span class="ui-path">Campos</span>, pulsa <span class="ui-btn">+ Nuevo campo</span></div>
+        <div class="doc-step-body">Se abre una ventana con dos columnas: a la izquierda configuras el campo y a la derecha ves la <strong>vista previa en vivo</strong> de cómo aparecerá en el formulario.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Escribe el nombre del dato y elige su tipo</div>
+        <div class="doc-step-body">Por ejemplo: <code>Objetivo</code> o <code>Usuario de Instagram</code>. Selecciona el tipo adecuado (texto corto, texto largo, lista desplegable, fecha, número, sí/no, etc.). En <strong>Más tipos</strong> encuentras número entero, país con países prioritarios, número automático (ej. <code>N-{n:4}</code> o <code>{yyyy}-{n:4}</code>) y texto con formato.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Si eliges «Lista de opciones» (desplegable), carga tus opciones</div>
+        <div class="doc-step-body">Escribe una opción por renglón y pulsa <strong>+ Agregar opción</strong> tantas veces como necesites (ej. <em>Instagram</em>, <em>Referido</em>, <em>Google</em>, <em>Walk-in</em>). Quien llene la ficha elegirá una opción exacta sin errores de escritura.</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> Si editas un campo que ya tiene registros llenos, PerfectFlow te avisa antes de cambiar su tipo para proteger los datos existentes. Quitar una opción de un desplegable no borra el valor en registros antiguos.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Define si es obligatorio, su sección y guarda</div>
+        <div class="doc-step-body">Activa <strong>¿Es obligatorio?</strong> si no debe poderse guardar un registro sin ese dato. Si quieres agrupar campos en bloques ordenados dentro de la ficha, asígnale una <strong>Sección</strong>. Pulsa guardar y el campo queda disponible al instante en fichas, filtros, CSV y plantillas de correo.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">Modal + Nuevo campo en Modelo de datos</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Modal de creación de campo personalizado en PerfectFlow">
+      <img src="../screenshots/05-modal-nuevo-campo.png" alt="Modal de creación de campo personalizado en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Modal real para crear un campo: selección visual de tipo con ejemplos, opciones de desplegable, interruptor de obligatoriedad y vista previa instantánea.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="secciones-vista-360">
+      <h2>Cómo agrupar campos en Secciones para ordenar la Vista 360°</h2>
+      
+            <p>Cuando un modelo crece a 10, 15 o 25 campos, verlos todos en una lista larga dificulta el trabajo diario. Para que la <strong>Vista 360° del registro</strong> (tanto en web como en la App móvil) se vea limpia y escaneable, puedes agrupar tus campos en <strong>Secciones con nombre, ícono y orden</strong>.</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Crea tus secciones en <span class="ui-path">Sistema › Modelo de datos › [Tu modelo] › Organización de la ficha</span></div>
+        <div class="doc-step-body">Despliega <strong>+ Agregar sección</strong>, escribe un nombre claro (por ejemplo: <em>Datos de contacto</em>, <em>Salud y objetivos</em>, <em>Redes sociales</em> o <em>Facturación</em>), elige un <strong>Ícono</strong> y su <strong>Orden</strong> numérico (10, 20, 30…).</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Incluye los campos base que quieras dentro de cada sección</div>
+        <div class="doc-step-body">Si tu modelo tiene activos <strong>Correo</strong>, <strong>Teléfono</strong> o <strong>Dirección</strong>, márcalos directamente dentro de la sección donde prefieras mostrarlos (por ejemplo en <em>Datos de contacto</em>) y pulsa guardar.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Asocia cada campo personalizado a su sección en <span class="ui-path">Pestaña Campos</span></div>
+        <div class="doc-step-body">Al crear un campo nuevo o pulsar <strong>Editar</strong> en uno existente, baja al bloque <strong>Organización y visibilidad</strong>, elige el grupo en el selector <strong>Sección</strong> y guarda.</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> Si más adelante eliminas una sección, <strong>ningún campo ni dato guardado se borra</strong>: esos campos simplemente quedan sin grupo hasta que los muevas a otra sección.</div>
+      </div>
+    </li>
+  </ol>
+          
+    </section>
+<section class="docs-section" id="acciones-rapidas-360">
+      <h2>Cómo crear Acciones rápidas en la Vista 360° (Instagram, Correo, WhatsApp, Workflows)</h2>
+      
+            <p>Las <strong>Acciones</strong> agregan botones directos dentro de la <strong>Vista 360°</strong> de cada registro para actuar en 1 clic sin copiar y pegar datos: abrir el perfil de Instagram del cliente, iniciar un chat de WhatsApp, enviarle un correo, llamar por teléfono o disparar una automatización.</p>
+            <div class="doc-table-wrap"><table class="doc-table">
+    <thead><tr><th>Modo («Qué hace»)</th><th>Dónde aparece</th><th>Ejemplos prácticos</th></tr></thead>
+    <tbody><tr><td><strong>Abre un enlace</strong> (<code>Instagram</code>, <code>WhatsApp</code>, <code>Teléfono</code>, <code>Correo</code> o <code>Enlace web HTTPS</code>)</td><td>Al frente en la cabecera de la Vista 360° (CRM web <strong>y</strong> App móvil).</td><td>Botón <em>Abrir Instagram</em> tomando el campo <code>@instagram</code>, botón <em>WhatsApp</em> desde <code>phone</code> o <em>Enviar correo</em> desde <code>email</code>.</td></tr><tr><td><strong>Dispara un workflow</strong></td><td>Junto a <em>Editar</em> en la ficha del CRM.</td><td>Botón <em>Enviar propuesta</em> que emite el evento «acción ejecutada» hacia tus reglas o Activepieces.</td></tr><tr><td><strong>Llama un webhook</strong></td><td>Junto a <em>Editar</em> en la ficha del CRM.</td><td>Envía el registro completo en JSON + quién presionó el botón directo a un webhook de Activepieces o app externa.</td></tr><tr><td><strong>Corre un script</strong></td><td>Junto a <em>Editar</em> en la ficha del CRM.</td><td>Ejecuta un script de negocio configurado para tu espacio.</td></tr></tbody>
+  </table></div>
+            <h3>Ejemplo paso a paso: crear botones «Abrir Instagram» y «Enviar correo»</h3>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Entra a <span class="ui-path">Sistema › Modelo de datos › [Tu modelo] › Acciones</span> y pulsa <span class="ui-btn">+ Agregar acción</span></div>
+        <div class="doc-step-body">Escribe el <strong>Nombre del botón</strong> (ej. <em>Abrir Instagram</em> o <em>Enviar correo</em>), su <strong>Código</strong> (ej. <code>abrir_instagram</code>), un <strong>Icono</strong> (ej. <code>instagram</code>, <code>mail</code>, <code>message-circle</code>) y el <strong>Estilo</strong> (<em>Normal</em>, <em>Destacado</em> o <em>Peligro</em>).</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">En «Qué hace», elige «Abre un enlace»</div>
+        <div class="doc-step-body">Selecciona el <strong>Tipo de enlace</strong> (<code>Instagram</code>, <code>Correo</code>, <code>WhatsApp</code>, <code>Teléfono</code> o <code>Enlace web</code>), luego elige en <strong>Tomar el valor de este campo</strong> el dato del registro (por ejemplo tu campo personalizado <em>Usuario de Instagram</em> o el campo base <em>email</em> / <em>phone</em>) y define el <strong>Orden de la acción</strong>.</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> <strong>Validación inteligente:</strong> el botón solo se muestra cuando ese registro tiene un valor válido y el rol del usuario tiene permiso de ver ese campo. En <strong>Instagram</strong> funciona tanto con <code>@usuario</code> como con la URL completa del perfil; en <strong>Enlace web</strong> requiere <code>https://</code>.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Opcional: agrega Confirmación y reglas «Mostrar sólo si»</div>
+        <div class="doc-step-body">Para acciones sensibles (como disparar un webhook o enviar un correo automático), agrega un texto en <strong>Confirmación</strong> y hasta 3 condiciones en <strong>Mostrar sólo si</strong> (por ejemplo: <code>email present</code> y <code>state_code eq propuesta_enviada</code>) para que el botón aparezca únicamente cuando corresponde.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Deja marcada la casilla <span class="ui-path">Activa</span> y pulsa <span class="ui-btn">Crear acción</span></div>
+        <div class="doc-step-body">Abre cualquier registro de ese modelo: verás tus botones de acción rápida listos en la parte superior de la Vista 360° (y en la App móvil si son enlaces).</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/data_models/3 (Pestaña Acciones)</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Configuración de Acciones rápidas en PerfectFlow">
+      <img src="../screenshots/06b-acciones-rapidas.png" alt="Configuración de Acciones rápidas en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Pestaña real de Acciones del modelo: botones de acción rápida configurados (Abrir Instagram, WhatsApp y Enviar correo) listos para aparecer al frente en cada ficha 360°.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="crear-relaciones">
+      <h2>Cómo asociar una relación entre dos modelos</h2>
+      
+            <p>Las <strong>Relaciones</strong> convierten listas aisladas en un verdadero sistema conectado. Por ejemplo: vincular cada <code>Propuesta</code> con su <code>Cliente</code> y su <code>Closer</code> (Usuario), o vincular cada <code>Clase</code> con su <code>Instructor</code> y sus <code>Alumnos</code>.</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Abre el modelo origen, entra a la pestaña <span class="ui-path">Relaciones</span> y pulsa <span class="ui-btn">+ Agregar relación</span></div>
+        <div class="doc-step-body">También puedes crear relaciones arrastrando el signo <strong>+</strong> de un modelo hacia otro directamente en el <strong>Lienzo</strong>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Define Nombre y con qué se conecta</div>
+        <div class="doc-step-body">Escribe un <strong>Nombre</strong> claro (ej. <em>Cliente</em>, <em>Instructor principal</em> o <em>Proyectos asociados</em>). El <strong>Código</strong> se genera solo. En <strong>¿Con qué se conecta?</strong> elige si apunta a otra lista personalizada o a un objeto del sistema (como <em>Usuario</em> del equipo o <em>Cita</em>) y selecciona la lista destino.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Elige «¿Cuántos?» (Cardinalidad)</div>
+        <div class="doc-step-body"><ul><li><strong>Pertenece a (1):</strong> cada registro apunta a uno solo (ej. una Propuesta pertenece a 1 Cliente).</li><li><strong>Tiene muchos (1:N):</strong> un registro agrupa varios del destino (ej. un Cliente tiene muchas Propuestas).</li><li><strong>Muchos a muchos (N:M):</strong> múltiples registros de ambos lados pueden vincularse entre sí (ej. Alumnos ↔ Clases).</li></ul></div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Configura cómo se ve desde el otro lado</div>
+        <div class="doc-step-body">Escribe el nombre inverso (cómo se llamará la sección al abrir el registro destino, ej. <em>Propuestas de este cliente</em>) y elige cómo se muestra en la ficha del otro (tabla, tarjetas o resumen).</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Opcional: limita «Qué se puede elegir» (Filtros de destino)</div>
+        <div class="doc-step-body">Si la relación apunta a tu equipo (Usuarios), marca qué <strong>Roles</strong> aparecen en el selector (por ejemplo, que en <em>Closer</em> solo salgan usuarios con rol <em>Closer</em> o <em>Admin</em>). Si apunta a otra entidad, puedes filtrar por <strong>Estados</strong> permitidos (por ejemplo, solo Instructores en estado <em>Activo</em>).</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> Una vez creada la relación, también puedes usarla en el <strong>Título automático</strong> del modelo (en <em>Editar entidad</em>), por ejemplo: <code>{{ subject.cliente.full_name }} — {{ subject.servicio.full_name }}</code>.</div>
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">Modal Nueva conexión en Modelo de datos</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Modal de creación de relación entre modelos en PerfectFlow">
+      <img src="../screenshots/06-modal-nueva-relacion.png" alt="Modal de creación de relación entre modelos en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Modal real de nueva relación: lista destino, cardinalidad, cómo se ve desde el otro lado, obligatoriedad y filtros por rol o estado.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="estados-transiciones-extras">
+      <h2>Estados, Transiciones, Validaciones y Documentos</h2>
+      
+            <p>Además de Campos y Relaciones, cada modelo incluye herramientas avanzadas que puedes activar a medida que tu negocio crece:</p>
+            <div class="doc-table-wrap"><table class="doc-table">
+    <thead><tr><th>Pestaña</th><th>Para qué sirve</th><th>Ejemplo práctico</th></tr></thead>
+    <tbody><tr><td><strong>Estados</strong></td><td>Define las etapas por las que pasa un registro (con nombre, color y orden). Son las columnas del tablero Kanban.</td><td><code>Nuevo</code> → <code>Contactado</code> → <code>Llamada agendada</code> → <code>Propuesta enviada</code> → <code>Ganado</code> / <code>Perdido</code>.</td></tr><tr><td><strong>Transiciones</strong></td><td>Controla qué saltos entre estados están permitidos y qué paso ocurre automáticamente al vencer un pago.</td><td>Impedir pasar una Propuesta a <em>Cerrada</em> sin pasar antes por <em>Enviada</em>.</td></tr><tr><td><strong>Validaciones</strong></td><td>Reglas de consistencia antes de guardar un registro.</td><td>Exigir que si el estado es <em>Perdido</em>, el campo <em>Motivo</em> no esté vacío.</td></tr><tr><td><strong>Consulta pública</strong></td><td>Genera un buscador público sin login para que clientes consulten el estado de su trámite por código.</td><td>Que un cliente ingrese su número de orden y vea si está <em>En proceso</em> o <em>Lista para retiro</em>.</td></tr><tr><td><strong>Acciones</strong></td><td>Botones rápidos dentro de la ficha para ejecutar cambios de estado o disparar automatizaciones en 1 clic.</td><td>Botón «Enviar cotización» que cambia el estado y dispara un correo/WhatsApp.</td></tr><tr><td><strong>Documento</strong></td><td>Genera PDFs o fichas imprimibles usando los campos del registro.</td><td>Cotización, contrato o constancia de inscripción descargable desde la ficha.</td></tr></tbody>
+  </table></div>
+          
+    </section>
+<section class="docs-section" id="preguntas-modelos">
+      <h2>Preguntas frecuentes</h2>
+      <div class="doc-faqs">
+    <details class="doc-faq">
+      <summary>¿Si creo un modelo nuevo, dónde aparece en el menú lateral?</summary>
+      <div class="doc-faq-body">Aparece automáticamente bajo la sección <strong>Datos</strong> en cuanto está marcado como <strong>Entidad activa</strong>. Si quieres reordenarlo o moverlo a otra sección, entra a <strong>Configuración › Menú lateral</strong> o ajusta su <em>Posición en el sidebar</em>.</div>
+    </details><details class="doc-faq">
+      <summary>¿Puedo eliminar una entidad si me equivoqué?</summary>
+      <div class="doc-faq-body">Sí, desde la ficha del modelo con el botón <strong>Eliminar</strong>, siempre que no sea una entidad del sistema y no tenga registros guardados. Si ya tiene registros y solo quieres dejar de usarla, apaga <strong>Entidad activa</strong> para ocultarla sin perder historial.</div>
+    </details><details class="doc-faq">
+      <summary>¿Cómo detecta PerfectFlow registros duplicados?</summary>
+      <div class="doc-faq-body">Cuando activas <strong>Correo</strong> o <strong>Teléfono</strong> en <em>Datos de contacto</em> del modelo, los formularios de LandingHub, reservas e importaciones usan esas claves para identificar si la persona ya existe y completar su ficha en lugar de duplicarla.</div>
+    </details>
+  </div>
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← Inicio y visión general</span>
+      </a>
+    <a class="docs-pager-link docs-pager-link--next" href="../vistas-y-datos/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">Explorar datos, Tabla y Kanban →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#vista-general">Vista general del constructor de modelos</a></li><li><a class="docs-toc-link" href="#crear-modelo">Cómo crear un nuevo modelo desde cero</a></li><li><a class="docs-toc-link" href="#crear-campos">Cómo agregar y configurar campos personalizados</a></li><li><a class="docs-toc-link" href="#secciones-vista-360">Cómo agrupar campos en Secciones para ordenar la Vista 360°</a></li><li><a class="docs-toc-link" href="#acciones-rapidas-360">Cómo crear Acciones rápidas en la Vista 360° (Instagram, Correo, WhatsApp, Workflows)</a></li><li><a class="docs-toc-link" href="#crear-relaciones">Cómo asociar una relación entre dos modelos</a></li><li><a class="docs-toc-link" href="#estados-transiciones-extras">Estados, Transiciones, Validaciones y Documentos</a></li><li><a class="docs-toc-link" href="#preguntas-modelos">Preguntas frecuentes</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>

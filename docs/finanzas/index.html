@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Módulo de Finanzas — Documentación de PerfectFlow</title>
+  <meta name="description" content="Qué incluye el módulo de Finanzas en PerfectFlow, cómo consultar ingresos, egresos, cobranza, gastos recurrentes, cuentas bancarias y conciliación." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link active" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Agenda y Ventas</span><span>›</span><span>Módulo de Finanzas</span>
+      </div>
+      <h1>Módulo de Finanzas</h1>
+      <p class="docs-lead">El <strong>Módulo de Finanzas</strong> es un módulo opcional que se activa en la barra inferior izquierda (<code>CRM | Inventario | Finanzas</code>) para negocios que desean llevar tesorería, cobranza, gastos recurrentes y conciliación bancaria conectados directamente con las ventas del CRM.</p>
+      <section class="docs-section" id="vista-finanzas">
+      <h2>Cuándo activar Finanzas y vista general</h2>
+      
+            <p>Si tu negocio solo usa el CRM y cobros básicos, Finanzas se mantiene apagado para mantener el menú enfocado. Cuando lo enciendes, aparece en el selector inferior izquierdo y conecta automáticamente todas tus ventas con tu tesorería.</p>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/finance/dashboard</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Panel principal del Módulo de Finanzas en PerfectFlow">
+      <img src="../screenshots/22-finanzas-dashboard.png" alt="Panel principal del Módulo de Finanzas en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Panel principal real del Módulo de Finanzas: resumen de ingresos, egresos, flujo de caja y accesos rápidos a Cobros, Pagos manuales, Bancos y Reportes.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="submodulos-finanzas">
+      <h2>Qué incluye hoy el Módulo de Finanzas</h2>
+      
+            <p>Finanzas está organizado en submódulos que pueden habilitarse de manera gradual según el tamaño de tu operación:</p>
+            <div class="doc-table-wrap"><table class="doc-table">
+    <thead><tr><th>Sección</th><th>Qué puedes hacer ahí</th></tr></thead>
+    <tbody><tr><td><strong>Panel financiero</strong></td><td>Vista ejecutiva de ingresos cobrados, montos pendientes/vencidos, egresos del período y balance neto filtrado por fechas y moneda.</td></tr><tr><td><strong>Cobros y Cuentas por cobrar</strong></td><td>Seguimiento centralizado de todas las cuotas de tus Planes de pago, antigüedad de saldos (<em>Aging</em>) y marcado de cuotas recibidas o fallidas.</td></tr><tr><td><strong>Pagos manuales</strong></td><td>Bandeja única para verificar o rechazar transferencias, Zelle, Yappy, Binance o efectivo reportados desde el CRM o la tienda.</td></tr><tr><td><strong>Gastos recurrentes y Facturas de proveedor</strong></td><td>Registra alquiler, software, nómina o servicios fijos para ver tu rentabilidad real mes a mes.</td></tr><tr><td><strong>Cuentas bancarias y Movimientos</strong></td><td>Registra tus cuentas/cajas, importa extractos bancarios, aplica reglas de clasificación automática y concilia contra tus ventas.</td></tr><tr><td><strong>Cierres diarios</strong></td><td>Arqueo y cierre de caja diario para negocios con punto de venta o cobros presenciales.</td></tr><tr><td><strong>Perfiles de facturación y Reportes</strong></td><td>Administra razones sociales, datos fiscales y descarga reportes listos para tu contador.</td></tr></tbody>
+  </table></div>
+          
+    </section>
+<section class="docs-section" id="flujo-financiero">
+      <h2>Cómo registrar movimientos y conciliar cobros paso a paso</h2>
+      <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Cambia al espacio Finanzas en el selector inferior izquierdo</div>
+        <div class="doc-step-body">Haz clic en <strong>Finanzas</strong> debajo del menú lateral (junto a <em>CRM</em> e <em>Inventario</em>). El menú lateral cambia automáticamente a las secciones financieras.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Verifica pagos pendientes en Cobros / Pagos manuales</div>
+        <div class="doc-step-body">Cada pago aprobado alimenta automáticamente tus métricas de ingresos y actualiza el estado de la venta o paquete en el CRM.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Registra egresos o importa tu extracto bancario</div>
+        <div class="doc-step-body">Carga tus gastos fijos en <strong>Gastos recurrentes</strong> o sube un archivo CSV en <strong>Importar extractos</strong> para clasificar movimientos y conciliar con tus cuentas.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Descarga reportes por rango de fechas</div>
+        <div class="doc-step-body">Entra a <strong>Reportes</strong>, selecciona el período y la moneda, y exporta tus resúmenes de ingresos, impuestos y cobranza.</div>
+        
+      </div>
+    </li>
+  </ol>
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../pagos/">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← Cobros, cuotas y pagos manuales</span>
+      </a>
+    <a class="docs-pager-link docs-pager-link--next" href="../inventario/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">Inventario y consumo →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#vista-finanzas">Cuándo activar Finanzas y vista general</a></li><li><a class="docs-toc-link" href="#submodulos-finanzas">Qué incluye hoy el Módulo de Finanzas</a></li><li><a class="docs-toc-link" href="#flujo-financiero">Cómo registrar movimientos y conciliar cobros paso a paso</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>

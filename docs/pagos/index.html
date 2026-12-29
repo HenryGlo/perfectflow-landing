@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cobros, pasarelas, cuotas y pagos manuales — Documentación de PerfectFlow</title>
+  <meta name="description" content="Cómo conectar pasarelas de pago (Stripe, PagueloFacil, PayPal), aprobar pagos manuales (Zelle, Yappy, transferencia), crear un Plan de pagos y cuotas e Impuestos IVA/ITBMS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="../../assets/pf-logo.jpg" />
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body data-docs-base="../">
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <button type="button" id="docs-menu-btn" class="docs-menu-btn" aria-label="Abrir menú de documentación" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a class="docs-brand" href="../">
+        <img src="../../assets/pf-logo.jpg" alt="" width="28" height="28" style="border-radius:8px;height:28px;width:28px;object-fit:cover" />
+        <span>PerfectFlow</span>
+        <span class="docs-brand-pill">Docs</span>
+      </a>
+      <div class="docs-search-wrap">
+        <div class="docs-search-box">
+          <svg class="docs-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="docs-search" class="docs-search-input" type="search" placeholder="Buscar guías: kanban, reserva, relación, Google Sheets, cuotas…" autocomplete="off" />
+          <span class="docs-search-kbd">/</span>
+        </div>
+        <div id="docs-search-results" class="docs-search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+      </div>
+      <div class="docs-header-actions">
+        <a class="docs-btn-ghost" href="../../">Volver al sitio</a>
+        <a class="docs-btn-primary" href="../../#contacto">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="docs-scrim" class="docs-scrim" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Módulos de PerfectFlow">
+      <div class="docs-nav-group">
+      <div class="docs-nav-title">Empezar</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Base del CRM</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../modelos-dinamicos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Modelos dinámicos</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../vistas-y-datos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Vistas y Kanban</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../roles-y-equipo/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Roles y equipo</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Agenda y Ventas</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../reservas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Reservas y Calendario</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-disponibilidad/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi disponibilidad</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../mi-tienda/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Mi tienda</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link active" href="../pagos/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Pagos y cuotas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../finanzas/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Finanzas</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../inventario/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Inventario</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Canales y Crecimiento</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../comunicaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Comunicaciones</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../redes-sociales/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Redes sociales</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../landinghub/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>LandingHub</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../app-movil/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>App móvil</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../pf-intelligence/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>PF Intelligence</span>
+          </a>
+        </li>
+      </ul>
+    </div><div class="docs-nav-group">
+      <div class="docs-nav-title">Automatización y API</div>
+      <ul class="docs-nav-list">
+        <li>
+          <a class="docs-nav-link" href="../automatizaciones/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>Workflows (Activepieces)</span>
+          </a>
+        </li><li>
+          <a class="docs-nav-link" href="../api/">
+            <span class="docs-nav-dot" aria-hidden="true"></span>
+            <span>API e Integraciones</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    </aside>
+
+    <main class="docs-main">
+      <div class="docs-crumb">
+        <a href="../">Documentación</a>
+        <span>›</span><span>Agenda y Ventas</span><span>›</span><span>Cobros, pasarelas, cuotas y pagos manuales</span>
+      </div>
+      <h1>Cobros, pasarelas, cuotas y pagos manuales</h1>
+      <p class="docs-lead">PerfectFlow unifica todo lo que entra a tu negocio: <strong>cobros con tarjeta en línea</strong>, <strong>pagos manuales con comprobante</strong> (transferencia, Zelle, Yappy, Binance o efectivo), <strong>Planes de pago en cuotas</strong> dentro de cada ficha e <strong>impuestos de venta</strong>.</p>
+      <section class="docs-section" id="conectar-pasarelas">
+      <h2>Cómo conectar pasarelas de tarjeta y métodos manuales</h2>
+      
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Entra a <span class="ui-path">Configuración › Cobros</span></div>
+        <div class="doc-step-body">Verás tus pasarelas de cobro online disponibles (<strong>Stripe</strong>, <strong>PagueloFacil</strong>, <strong>PayPal</strong>) y la sección de <strong>Métodos de pago manuales</strong>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Conecta tu pasarela en Modo pruebas y luego pasa a Producción</div>
+        <div class="doc-step-body">Cada pasarela separa sus llaves de prueba (Test) de sus llaves reales (Live). Ingresa tus credenciales de prueba para simular una compra en <code>/store</code> o <code>/book</code> y, cuando confirmes que todo fluye, activa el interruptor de producción.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Configura tus Métodos de pago manuales (Transferencia, Zelle, Yappy, Binance)</div>
+        <div class="doc-step-body">Activa cada método local que aceptes, redacta las instrucciones exactas (número de cuenta, correo Zelle o alias Yappy) y marca si el cliente debe adjuntar captura del comprobante al reportar su pago.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/settings/payments</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Configuración de pasarelas y métodos de pago en PerfectFlow">
+      <img src="../screenshots/20-cobros-config.png" alt="Configuración de pasarelas y métodos de pago en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Configuración › Cobros: conecta pasarelas online con modo prueba/producción y configura tus métodos de pago manuales.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="aprobar-pagos-manuales">
+      <h2>Cómo aprobar o rechazar comprobantes de pagos manuales</h2>
+      
+            <p>Cuando un cliente paga por transferencia, Zelle o Yappy y sube su comprobante desde la tienda, reserva o enlace de pago de su ficha:</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Abre <span class="ui-path">CRM › Cobros</span> (o <span class="ui-path">Finanzas › Pagos manuales</span>)</div>
+        <div class="doc-step-body">Verás la bandeja de pagos reportados pendientes de verificación con el nombre del cliente, concepto, método, monto y fecha.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Revisa el comprobante y pulsa <span class="ui-btn">Verificar</span> (o Rechazar)</div>
+        <div class="doc-step-body">Abre el adjunto para confirmar que el dinero ingresó a tu cuenta y pulsa <strong>Verificar</strong>. Si el comprobante no corresponde, pulsa <strong>Rechazar</strong> indicando el motivo.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Activación y confirmación automática</div>
+        <div class="doc-step-body">Al verificar, la reserva queda confirmada, el paquete se activa (o avanza la próxima fecha de pago si el modelo tiene Cobro recurrente) y salen automáticamente tus correos o WhatsApp configurados en Comunicaciones.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/finance/manual_payments</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Bandeja de verificación de pagos manuales en PerfectFlow">
+      <img src="../screenshots/23-finanzas-pagos-manuales.png" alt="Bandeja de verificación de pagos manuales en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Bandeja real de Pagos manuales: revisa cada comprobante recibido, aprueba en 1 clic o rechaza con trazabilidad completa.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="plan-pagos-cuotas">
+      <h2>Cómo crear un Plan de pagos y cuotas en la ficha de un cliente</h2>
+      
+            <p>Ideal para ventas de alto valor, mentorías, programas o proyectos que el cliente paga en partes. Se configura directamente dentro de la ficha del cliente o venta:</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Abre la ficha del cliente y ubica la tarjeta «Plan de pagos y cuotas»</div>
+        <div class="doc-step-body">Elige la <strong>Moneda</strong> con el selector segmentado (<code>EUR · €</code> o <code>USD · $</code>), la <strong>Plataforma</strong> de cobro, el <strong>Setter</strong> y el <strong>Closer</strong> responsables de la venta, el nombre del <strong>Programa</strong> y opcionalmente el <strong>Link de pago</strong>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Agrega una Reserva inicial (opcional) y hasta 6 cuotas</div>
+        <div class="doc-step-body">Si hubo señal o reserva previa, ingresa su monto y fecha. Luego completa el monto y fecha de vencimiento de cada cuota (usa <strong>+ Agregar cuota</strong> hasta 6 pagos). El panel calcula automáticamente el <strong>Total del plan</strong> en tiempo real.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Pulsa <span class="ui-btn">Guardar plan de pagos</span> y sigue el estado de cada cuota</div>
+        <div class="doc-step-body">Una vez guardado, verás la barra de progreso cobrado vs pendiente y cada cuota con su estado claro: <strong>Pagada</strong>, <strong>Reportada</strong> (cuando el cliente sube comprobante por su enlace público), <strong>Pendiente</strong>, <strong>Vencida</strong> o <strong>Fallida</strong>. Desde ahí puedes marcar una cuota como recibida o abrir el panel global de cobranza.</div>
+        
+      </div>
+    </li>
+  </ol>
+            <div class="callout callout--info"><strong>Tip de automatización:</strong> puedes conectar el estado de las cuotas con <strong>Comunicaciones › Reglas</strong> o <strong>Activepieces</strong> para enviar recordatorios automáticos 2 días antes de cada vencimiento y avisar al closer cuando una cuota se reporta.</div>
+          
+    </section>
+<section class="docs-section" id="impuestos">
+      <h2>Cómo configurar Impuestos de venta (IVA, ITBMS u otros)</h2>
+      
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Abre <span class="ui-path">CRM › Impuestos</span> y pulsa <span class="ui-btn">Nuevo impuesto</span></div>
+        <div class="doc-step-body">Escribe el nombre (ej. <em>ITBMS</em> o <em>IVA</em>) y el porcentaje (ej. <code>7%</code> o <code>21%</code>).</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Define a qué aplica y su modalidad de cálculo</div>
+        <div class="doc-step-body">Elige si aplica a todo lo que vendes, solo a paquetes o a servicios puntuales, y selecciona entre <strong>Se suma al precio</strong> (sobre $25 + 7% el cliente paga $26.75) o <strong>Incluido en el precio</strong> (el cliente paga $25 exactos y PerfectFlow desglosa internamente el impuesto).</div>
+        <div class="doc-step-tip"><strong>Nota práctica:</strong> Los impuestos siempre se calculan automáticamente <strong>sobre el precio ya con descuento aplicado</strong> y aparecen desglosados antes de pagar.</div>
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/sales-taxes</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Configuración de impuestos de venta en PerfectFlow">
+      <img src="../screenshots/21-impuestos.png" alt="Configuración de impuestos de venta en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Pantalla real de Impuestos: crea tasas reutilizables, controla cuáles se cobran y elige si van incluidas o se suman al precio.</figcaption>
+  </figure>
+          
+    </section>
+      <nav class="docs-pager" aria-label="Navegación entre módulos">
+    <a class="docs-pager-link" href="../mi-tienda/">
+        <span class="docs-pager-dir">Anterior</span>
+        <span class="docs-pager-title">← Mi tienda, Paquetes y Descuentos</span>
+      </a>
+    <a class="docs-pager-link docs-pager-link--next" href="../finanzas/">
+        <span class="docs-pager-dir">Siguiente módulo</span>
+        <span class="docs-pager-title">Módulo de Finanzas →</span>
+      </a>
+  </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="En esta página">
+      <div class="docs-toc-title">En esta página</div>
+      <ul class="docs-toc-list">
+        <li><a class="docs-toc-link" href="#conectar-pasarelas">Cómo conectar pasarelas de tarjeta y métodos manuales</a></li><li><a class="docs-toc-link" href="#aprobar-pagos-manuales">Cómo aprobar o rechazar comprobantes de pagos manuales</a></li><li><a class="docs-toc-link" href="#plan-pagos-cuotas">Cómo crear un Plan de pagos y cuotas en la ficha de un cliente</a></li><li><a class="docs-toc-link" href="#impuestos">Cómo configurar Impuestos de venta (IVA, ITBMS u otros)</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div id="docs-lightbox" class="docs-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <div class="docs-lightbox-inner">
+      <div class="docs-lightbox-bar">
+        <span id="docs-lightbox-cap"></span>
+        <button type="button" id="docs-lightbox-close" class="docs-lightbox-close">Cerrar (Esc)</button>
+      </div>
+      <img id="docs-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="../search-index.js"></script>
+  <script src="../docs.js"></script>
+</body>
+</html>
