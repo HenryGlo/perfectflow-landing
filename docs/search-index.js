@@ -593,5 +593,19 @@ window.PF_DOCS_INDEX = [
     "desc": "Configura link de pago individual por cuota, adjunta comprobante desde Ya pagué, y consulta Cierres vs Reservas, cuotas anteriores y liquidación por moneda.",
     "keywords": "cuotas link de pago ya pague comprobante comisiones cierres reservas liquidar devolver a pendiente",
     "url": "pagos/#plan-pagos-cuotas"
+  },
+  {
+    "module": "Reservas y Calendario",
+    "title": "Resumen de sesiones por equipo, reglas de conteo e imagen de respaldo",
+    "desc": "Consulta semanal o mensual por instructora, closer o responsable con reglas configurables (ocupación o servicio), paginador e imagen PNG de respaldo para WhatsApp.",
+    "keywords": "resumen sesiones instructora closer full grupal privada reglas de conteo respaldo imagen png whatsapp excel paginador",
+    "url": "reservas/#resumen-equipo"
+  },
+  {
+    "module": "Modelos de datos, campos y relaciones",
+    "title": "Glosario del negocio: adapta el vocabulario del CRM a tu rubro",
+    "desc": "Personaliza hasta 60 términos por idioma en Configuración › Tu negocio › Glosario (clase, sesión, alumna, instructor) con vista previa en vivo.",
+    "keywords": "glosario vocabulario terminos idioma personalizar nombres modulos clase sesion visita closer",
+    "url": "modelos-dinamicos/#glosario-negocio"
   }
 ];
