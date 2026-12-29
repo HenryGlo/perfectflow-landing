@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mi disponibilidad (Equipo y responsables) — Documentación de PerfectFlow</title>
-  <meta name="description" content="Cómo cualquier miembro del equipo asignado a reservas configura su horario base, reglas independientes por tipo de cita, cupo máximo por día, descansos entre llamadas, bloqueos de vacaciones y sincronización con Google Calendar." />
+  <meta name="description" content="Cómo cualquier miembro del equipo asignado a reservas gestiona su calendario semanal estilo Google Calendar, bloquea días fijos recurrentes (como todos los lunes) en 1 clic, configura bloqueos de vacaciones, horario por tipo de cita, cupo diario y sincronización con Google Calendar." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -160,86 +160,125 @@
         <span>›</span><span>Agenda y Ventas</span><span>›</span><span>Mi disponibilidad (Equipo y responsables)</span>
       </div>
       <h1>Mi disponibilidad (Equipo y responsables)</h1>
-      <p class="docs-lead"><strong>Mi disponibilidad</strong> es el espacio personal estilo Calendly dentro de PerfectFlow para cualquier miembro de tu equipo asignado a citas o clases (asesores, closers, instructores, especialistas, coaches…): controla sus horarios por tipo de cita, cupo diario, bloqueos de vacaciones y sincronización con Google Calendar.</p>
+      <p class="docs-lead"><strong>Mi disponibilidad</strong> es tu agenda personal estilo Google Calendar dentro de PerfectFlow para cualquier miembro del equipo asignado a citas o clases (asesores, closers, instructores, especialistas, coaches…): bloquea días fijos recurrentes en 1 clic (por ejemplo, todos los lunes), cierra horas o vacaciones, define horarios y topes diarios por tipo de cita y sincroniza automáticamente tu Google Calendar.</p>
       <section class="docs-section" id="cuando-aparece">
-      <h2>Dónde vive Mi disponibilidad y cuándo aparece</h2>
+      <h2>Dónde vive Mi disponibilidad y cómo leer tu calendario</h2>
       
-            <p>La sección vive en <span class="ui-path">Sistema › Mi disponibilidad</span> (y también en el menú de tu avatar). <strong>Solo aparece automáticamente cuando tu usuario está asignado como responsable/closer de al menos un servicio o tiene citas asociadas</strong>, manteniendo limpio el menú para el resto del equipo.</p>
+            <p>La sección vive en <span class="ui-path">Sistema › Mi disponibilidad</span> (y también desde el menú de tu avatar). <strong>Solo aparece automáticamente cuando tu usuario está asignado como responsable de al menos un servicio o tiene citas asociadas</strong>, manteniendo limpio el menú para el resto del equipo.</p>
             <figure class="doc-shot">
     <div class="doc-shot-bar">
       <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
       <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/my-availability</span>
       <span class="doc-shot-zoom">Clic para ampliar</span>
     </div>
-    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Módulo Mi disponibilidad en PerfectFlow">
-      <img src="../screenshots/16-mi-disponibilidad.png" alt="Módulo Mi disponibilidad en PerfectFlow" loading="lazy" />
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Vista principal de calendario semanal en Mi disponibilidad">
+      <img src="../screenshots/16-mi-disponibilidad.png" alt="Vista principal de calendario semanal en Mi disponibilidad" loading="lazy" />
     </button>
-    <figcaption>Pantalla real de Mi disponibilidad: selector de Horario base y cada tipo de cita a la izquierda, calendario semanal interactivo, tope diario, descanso entre citas y creación de bloqueos.</figcaption>
+    <figcaption>Vista principal de Mi disponibilidad: calendario semanal con barra Todo el día, bloques disponibles en blanco, bloqueos manuales/recurrentes en rosa, eventos sincronizados de Google Calendar en azul, mini-calendario mensual, switches rápidos Mi semana y filtro de Capas.</figcaption>
   </figure>
-            <figure class="doc-video">
-    <div class="doc-video-bar">
-      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-      <span class="doc-shot-url">Recorrido interactivo · Mi disponibilidad y bloqueos</span>
-      <span class="doc-video-pill">Video en vivo</span>
-    </div>
-    <video autoplay loop muted playsinline controls preload="metadata" poster="../screenshots/16-mi-disponibilidad.png">
-      <source src="../videos/mi-disponibilidad-flow.mp4" type="video/mp4" />
-    </video>
-    <figcaption>Demostración real en video: alterna entre Pintar disponibilidad y Bloquear horario y abre el modal + Nuevo bloqueo para cerrar horas o vacaciones.</figcaption>
-  </figure>
+            <div class="doc-table-wrap"><table class="doc-table">
+    <thead><tr><th>Zona de la pantalla</th><th>Para qué sirve</th></tr></thead>
+    <tbody><tr><td><strong>Barra superior</strong></td><td>Navega entre semanas (<strong>Hoy</strong>, <strong>‹</strong>, <strong>›</strong>), elige si editas tu <strong>Horario general (todas mis citas)</strong> o un servicio puntual, alterna entre <strong>Calendario</strong> y <strong>Horario y reglas</strong>, o pulsa <strong>+ Crear bloqueo</strong>.</td></tr><tr><td><strong>Mini-calendario mensual</strong></td><td>Salta a cualquier semana del mes o del año. Los puntos rosas indican los días que tienen un bloqueo puntual o repetitivo activo.</td></tr><tr><td><strong>Panel Mi semana</strong></td><td>Muestra tus 7 días con switches rápidos de 1 clic para encender o apagar un día fijo todas las semanas (ej. <em>Cada lun</em>) y el enlace <strong>Editar horas</strong>.</td></tr><tr><td><strong>Panel Capas</strong></td><td>Activa o desactiva visualmente tus capas (<strong>Disponible</strong>, <strong>Mis bloqueos</strong> y <strong>Google Calendar</strong>) y confirma con la insignia <strong>GCAL ACTIVO</strong> que la sincronización está funcionando.</td></tr></tbody>
+  </table></div>
           
     </section>
-<section class="docs-section" id="configurar-disponibilidad">
-      <h2>Cómo configurar tu horario, tope diario y reglas por tipo de cita</h2>
-      <ol class="doc-steps">
+<section class="docs-section" id="bloquear-dias-recurrentes">
+      <h2>Cómo bloquear un día fijo cada semana (ej. todos los lunes)</h2>
+      
+            <p>Si nunca tomas llamadas los lunes, o si todos los miércoles de 1:00 p. m. a 2:00 p. m. tienes almuerzo o reunión de equipo, no necesitas bloquear fecha por fecha. Tienes <strong>2 formas instantáneas</strong> de crear un bloqueo repetitivo:</p>
+            <ol class="doc-steps">
     <li class="doc-step">
       <div>
-        <div class="doc-step-title">Define tu Horario base y tu tope diario global</div>
-        <div class="doc-step-body">En la columna izquierda selecciona <strong>Horario base</strong>. Configura tu <strong>Máximo total de citas por día</strong> (ej. máximo 4 llamadas diarias en total sin importar de qué tipo sean) y tu <strong>Descanso después de cada cita</strong> (ej. 15 o 30 minutos de buffer para que nunca te queden llamadas pegadas).</div>
+        <div class="doc-step-title">Opción 1 · Apagar el día en 1 clic desde <span class="ui-path">Mi semana</span></div>
+        <div class="doc-step-body">En la columna izquierda, busca el panel <strong>Mi semana</strong> y apaga el switch del día que quieres cerrar (por ejemplo, <strong>Lun</strong>). Al instante verás aparecer el chip <strong>↻ No disponible los lunes</strong> en la fila <em>Todo el día</em>, la columna sombreada en rosa y la etiqueta <em>Cada lun</em>: todos los lunes futuros quedarán bloqueados automáticamente en <code>/book</code>. Si más adelante quieres volver a abrir los lunes, simplemente enciende el switch de nuevo.</div>
         
       </div>
     </li><li class="doc-step">
       <div>
-        <div class="doc-step-title">Pinta tus franjas disponibles directamente sobre el calendario semanal</div>
-        <div class="doc-step-body">Con la herramienta <strong>Pintar disponibilidad</strong> activa, haz clic y arrastra sobre los días y horas en los que atiendes (ej. lunes a viernes de 9:00 a 13:00 y de 15:00 a 18:00). Puedes hacer clic en cualquier bloque para ajustarlo o quitarlo.</div>
+        <div class="doc-step-title">Opción 2 · Crear un evento repetitivo con <span class="ui-btn">+ Crear bloqueo</span> (día completo o franja horaria)</div>
+        <div class="doc-step-body">Pulsa <strong>+ Crear bloqueo</strong> arriba a la derecha (o haz clic en la fila <strong>Todo el día</strong> / arrastra sobre una hora del calendario). Escribe un título claro (ej. <em>No tomo llamadas los lunes</em> o <em>Almuerzo</em>), decide si aplica a <strong>Todo el día</strong> o a una franja horaria específica y abre el desplegable <strong>Repetición</strong> para elegir: <ul><li><strong>Cada semana, los [día]:</strong> repite el bloqueo todas las semanas en ese mismo día.</li><li><strong>Todos los días laborables (lun a vie):</strong> ideal para reservar tu hora de almuerzo o estudio diario.</li><li><strong>Elegir días de la semana…:</strong> marca exactamente qué días se repite (<strong>L · M · X · J · V · S · D</strong>) y decide si aplica a <strong>Todas mis citas</strong> o solo a un servicio puntual.</li></ul></div>
+        <div class="doc-step-tip"><strong>Importante:</strong> Los bloqueos recurrentes cierran horarios para <em>nuevas</em> reservas en <code>/book</code>, pero <strong>nunca cancelan ni mueven</strong> las citas que ya estaban confirmadas antes de crear el bloqueo.</div>
+      </div>
+    </li>
+  </ol>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/my-availability · Crear bloqueo</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Modal Bloqueo de agenda con repetición semanal">
+      <img src="../screenshots/16b-mi-disponibilidad-bloqueo.png" alt="Modal Bloqueo de agenda con repetición semanal en PerfectFlow" loading="lazy" />
+    </button>
+    <figcaption>Modal Bloqueo de agenda estilo Google Calendar: elige fecha, activa Todo el día o un rango horario, define la Repetición semanal (L–D) y decide si aplica a todas tus citas o a un solo servicio.</figcaption>
+  </figure>
+          
+    </section>
+<section class="docs-section" id="crear-bloqueos">
+      <h2>Cómo bloquear horas puntuales, días cerrados o vacaciones</h2>
+      
+            <p>¿Tienes una cita médica mañana a las 3:00 p. m., necesitas cerrar hoy o te vas de vacaciones dos semanas? Usa cualquiera de estos atajos directos sobre el calendario:</p>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Arrastra directamente sobre las horas en el calendario</div>
+        <div class="doc-step-body">Haz clic y arrastra sobre cualquier bloque horario de la semana visible (por ejemplo, miércoles de 2:00 p. m. a 3:30 p. m.). Se abrirá el modal con la fecha y las horas ya precargadas: escribe una nota opcional y pulsa <strong>Guardar bloqueo</strong>.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Haz clic en la fila <span class="ui-btn">Todo el día</span> bajo cualquier fecha</div>
+        <div class="doc-step-body">Cierra ese día completo en segundos sin tener que escribir horas. Es el camino más rápido para cerrar hoy o un día festivo puntual.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Bloquea un rango de vacaciones desde <span class="ui-btn">+ Crear bloqueo</span></div>
+        <div class="doc-step-body">Con <strong>Repetición</strong> en <em>No se repite</em> y <strong>Todo el día</strong> activo, indica una <strong>Fecha de inicio</strong> y una <strong>Fecha de fin</strong> (hasta 90 días seguidos), escribe el motivo (ej. <em>Vacaciones</em>) y guarda.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Inspecciona o elimina cualquier bloqueo con un clic</div>
+        <div class="doc-step-body">Haz clic sobre cualquier bloque rosa del calendario (puntual o recurrente) para ver su detalle y pulsar <strong>Eliminar bloqueo</strong>, o quítalo desde la lista <strong>Bloqueos activos</strong> en la pestaña <strong>Horario y reglas</strong>.</div>
+        
+      </div>
+    </li>
+  </ol>
+          
+    </section>
+<section class="docs-section" id="configurar-disponibilidad">
+      <h2>Cómo configurar tu horario semanal, tope diario y reglas por tipo de cita</h2>
+      
+            <p>Cuando necesites ajustar tus horas exactas de atención, tu cupo máximo diario o reglas distintas para cada servicio, cambia a la pestaña <strong>Horario y reglas</strong> (o pulsa <strong>Editar horas</strong> en el panel <em>Mi semana</em>):</p>
+            <figure class="doc-shot">
+    <div class="doc-shot-bar">
+      <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/my-availability · Horario y reglas</span>
+      <span class="doc-shot-zoom">Clic para ampliar</span>
+    </div>
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Pestaña Horario y reglas en Mi disponibilidad">
+      <img src="../screenshots/16c-mi-disponibilidad-horario.png" alt="Pestaña Horario y reglas en Mi disponibilidad" loading="lazy" />
+    </button>
+    <figcaption>Pestaña Horario y reglas: switches semanales, botón Personalizar horas, Tope diario total, Descanso entre citas y resumen de Bloqueos activos con eliminación en 1 clic.</figcaption>
+  </figure>
+            <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Personaliza tus franjas horarias por día</div>
+        <div class="doc-step-body">Por defecto tu agenda hereda el horario del servicio donde estás asignado. Si deseas restringir o personalizar tus franjas (ej. solo martes a viernes de 2:00 p. m. a 5:00 p. m., o dos bloques mañana/tarde), pulsa <strong>Personalizar horas</strong> o <strong>Editar</strong> en cualquier día y guarda tus franjas.</div>
+        
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Fija tu <span class="ui-path">Tope diario total</span> y tu <span class="ui-path">Descanso entre citas</span></div>
+        <div class="doc-step-body">Define cuántas citas máximo aceptas en un mismo día (por ejemplo, <strong>3 citas/día</strong>) y cuántos minutos de buffer necesitas después de cada sesión (por ejemplo, <strong>30 min</strong> para que una llamada de 30 minutos solo deje agendar una vez por hora: 2:00, 3:00 y 4:00 p. m.).</div>
         
       </div>
     </li><li class="doc-step">
       <div>
         <div class="doc-step-title">Personaliza o pausa cada tipo de cita por separado</div>
-        <div class="doc-step-body">Si manejas varios tipos de servicios o llamadas, elige cualquiera en la lista izquierda y selecciona uno de los 3 modos: <ul><li><strong>Heredar horario base:</strong> usa exactamente tus horas generales.</li><li><strong>Personalizar:</strong> pinta franjas exclusivas para esa cita, define su propio tope diario (ej. máximo 2 llamadas de diagnóstico al día) y su propio descanso.</li><li><strong>Pausar:</strong> deja de ofrecer turnos de ese servicio temporalmente sin borrar tu configuración.</li></ul></div>
-        
-      </div>
-    </li><li class="doc-step">
-      <div>
-        <div class="doc-step-title">Pulsa <span class="ui-btn">Guardar</span></div>
-        <div class="doc-step-body">Tu nueva disponibilidad se refleja al instante en tu página pública de reservas <code>/book</code>.</div>
-        
-      </div>
-    </li>
-  </ol>
-    </section>
-<section class="docs-section" id="crear-bloqueos">
-      <h2>Cómo bloquear horas puntuales, días cerrados o vacaciones</h2>
-      
-            <p>¿Tienes una cita médica mañana a las 3:00 p. m., necesitas cerrar hoy y mañana, o te vas de vacaciones la próxima semana? Tienes <strong>3 formas directas</strong> de bloquear tu agenda sin mover las citas que ya estaban agendadas:</p>
-            <ol class="doc-steps">
-    <li class="doc-step">
-      <div>
-        <div class="doc-step-title">Opción 1 · Botón <span class="ui-btn">+ Nuevo bloqueo</span> (ideal para días completos o vacaciones)</div>
-        <div class="doc-step-body">Pulsa <strong>+ Nuevo bloqueo</strong> arriba del calendario. Elige si el bloqueo es de <strong>Día completo</strong>, un <strong>Rango de fechas / Vacaciones</strong> (hasta 90 días) o una <strong>Franja horaria específica</strong> (hora inicio y hora fin), agrega una nota opcional (ej. <em>Vacaciones</em> o <em>Evento privado</em>) y guarda.</div>
-        
-      </div>
-    </li><li class="doc-step">
-      <div>
-        <div class="doc-step-title">Opción 2 · Modo «Bloquear horario» directo en el calendario</div>
-        <div class="doc-step-body">Cambia el selector superior de herramienta a <strong>Bloquear horario</strong> y arrastra directamente sobre las horas que quieres cerrar en la semana visible. Navega entre semanas con las flechas superiores para bloquear fechas futuras.</div>
-        
-      </div>
-    </li><li class="doc-step">
-      <div>
-        <div class="doc-step-title">Opción 3 · Botón «+ Bloquear» en el encabezado de cada día</div>
-        <div class="doc-step-body">Haz clic en <strong>+ Bloquear</strong> sobre cualquier columna del día para cerrarlo en un clic. Cualquier bloqueo manual que crees muestra una <strong>×</strong> para eliminarlo cuando quieras.</div>
+        <div class="doc-step-body">Usa el selector superior (<strong>Horario general (todas mis citas)</strong>) para elegir cualquier servicio donde atiendes y selecciona uno de sus 3 modos: <ul><li><strong>Heredar horario general:</strong> usa exactamente tus franjas y reglas generales.</li><li><strong>Personalizar horario:</strong> define horas exclusivas, tope diario propio y descanso propio para ese tipo de cita.</li><li><strong>Pausar este servicio:</strong> deja de ofrecer turnos de esa cita temporalmente sin borrar tu configuración ni afectar tus demás servicios.</li></ul></div>
         
       </div>
     </li>
@@ -252,7 +291,7 @@
             <p>Para garantizar que <strong>nunca se crucen dos llamadas</strong>, PerfectFlow evalúa cada turno antes de mostrarlo en <code>/book</code> cruzando estas tres capas en tiempo real:</p>
             <div class="doc-table-wrap"><table class="doc-table">
     <thead><tr><th>Capa</th><th>Qué controla</th><th>Efecto en /book</th></tr></thead>
-    <tbody><tr><td><strong>1. Horario del Servicio</strong></td><td>Franjas generales en las que el negocio ofrece ese servicio.</td><td>Si el servicio solo existe de 14:00 a 17:00, nunca se ofrece fuera de ese rango.</td></tr><tr><td><strong>2. Mi disponibilidad</strong></td><td>Tus franjas (base o personalizadas), tu tope diario global, tu tope por cita, tu buffer y tus bloqueos manuales.</td><td>Cierra el día al alcanzar tu tope diario y deja libre el descanso después de cada reserva.</td></tr><tr><td><strong>3. Google Calendar</strong></td><td>Eventos ocupados sincronizados automáticamente vía Activepieces (<code>/api/v1/automation/schedule_blocks/sync</code>).</td><td>Aparecen sombreados en tu calendario y bloquean al instante cualquier hora solapada, sin borrar tu horario base ni mover citas ya confirmadas.</td></tr></tbody>
+    <tbody><tr><td><strong>1. Horario del Servicio</strong></td><td>Franjas generales en las que el negocio ofrece ese servicio.</td><td>Si el servicio solo existe de 14:00 a 17:00, nunca se ofrece fuera de ese rango.</td></tr><tr><td><strong>2. Mi disponibilidad</strong></td><td>Tus franjas (generales o personalizadas), tus bloqueos recurrentes (ej. todos los lunes), bloqueos puntuales/vacaciones, tu tope diario y tu descanso entre citas.</td><td>Cierra los días apagados, bloquea rangos o días repetitivos, detiene reservas al llegar a tu tope diario y respeta el descanso después de cada cita.</td></tr><tr><td><strong>3. Google Calendar</strong></td><td>Eventos ocupados sincronizados automáticamente vía Activepieces (<code>/api/v1/automation/schedule_blocks/sync</code>).</td><td>Aparecen en azul dentro de tu calendario semanal (insignia <strong>GCAL ACTIVO</strong>) y bloquean al instante cualquier hora solapada, sin borrar tu horario ni mover citas ya confirmadas.</td></tr></tbody>
   </table></div>
             <p>¿Quieres ver cómo conectar tu Google Calendar paso a paso? Consulta el <a href="../automatizaciones/#tutorial-gcal">Tutorial de sincronización con Google Calendar en Activepieces →</a>.</p>
           
@@ -272,7 +311,7 @@
     <aside class="docs-toc" aria-label="En esta página">
       <div class="docs-toc-title">En esta página</div>
       <ul class="docs-toc-list">
-        <li><a class="docs-toc-link" href="#cuando-aparece">Dónde vive Mi disponibilidad y cuándo aparece</a></li><li><a class="docs-toc-link" href="#configurar-disponibilidad">Cómo configurar tu horario, tope diario y reglas por tipo de cita</a></li><li><a class="docs-toc-link" href="#crear-bloqueos">Cómo bloquear horas puntuales, días cerrados o vacaciones</a></li><li><a class="docs-toc-link" href="#cruce-google-calendar">Cómo se combinan las 3 capas (Servicio + Mi disponibilidad + Google Calendar)</a></li>
+        <li><a class="docs-toc-link" href="#cuando-aparece">Dónde vive Mi disponibilidad y cómo leer tu calendario</a></li><li><a class="docs-toc-link" href="#bloquear-dias-recurrentes">Cómo bloquear un día fijo cada semana (ej. todos los lunes)</a></li><li><a class="docs-toc-link" href="#crear-bloqueos">Cómo bloquear horas puntuales, días cerrados o vacaciones</a></li><li><a class="docs-toc-link" href="#configurar-disponibilidad">Cómo configurar tu horario semanal, tope diario y reglas por tipo de cita</a></li><li><a class="docs-toc-link" href="#cruce-google-calendar">Cómo se combinan las 3 capas (Servicio + Mi disponibilidad + Google Calendar)</a></li>
       </ul>
     </aside>
   </div>

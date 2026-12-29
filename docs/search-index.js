@@ -212,36 +212,43 @@ window.PF_DOCS_INDEX = [
   {
     "module": "Agenda y Ventas",
     "title": "Mi disponibilidad (Equipo y responsables)",
-    "desc": "Cómo cualquier miembro del equipo asignado a reservas configura su horario base, reglas independientes por tipo de cita, cupo máximo por día, descansos entre llamadas, bloqueos de vacaciones y sincronización con Google Calendar.",
-    "keywords": "mi disponibilidad sistema porque no veo mi disponibilidad closer responsable horario base tope diario cupo maximo por dia buffer descanso personalizar pausar cita bloquear horas nuevo bloqueo vacaciones cerrar dia excepciones quitar bloqueo google calendar sincronizacion capas disponibilidad bloques ocupados",
+    "desc": "Cómo cualquier miembro del equipo asignado a reservas gestiona su calendario semanal estilo Google Calendar, bloquea días fijos recurrentes (como todos los lunes) en 1 clic, programa vacaciones, ajusta su horario por tipo de cita, cupo diario y sincroniza Google Calendar.",
+    "keywords": "mi disponibilidad sistema porque no veo mi disponibilidad closer responsable calendario semanal mi semana bloquear lunes todos los lunes bloqueo recurrente repetitivo cada semana horario y reglas tope diario cupo maximo por dia buffer descanso personalizar pausar cita bloquear horas crear bloqueo vacaciones cerrar dia excepciones quitar bloqueo google calendar sincronizacion capas disponibilidad bloques ocupados",
     "url": "mi-disponibilidad/"
   },
   {
     "module": "Mi disponibilidad (Equipo y responsables)",
-    "title": "Dónde vive Mi disponibilidad y cuándo aparece",
-    "desc": "La sección vive en Sistema › Mi disponibilidad (y también en el menú de tu avatar). Solo aparece automáticamente cuando tu usuario está asignado como …",
-    "keywords": "mi disponibilidad sistema porque no veo mi disponibilidad closer responsable",
+    "title": "Dónde vive Mi disponibilidad y cómo leer tu calendario",
+    "desc": "La sección vive en Sistema › Mi disponibilidad (y también en el menú de tu avatar). Muestra un calendario semanal estilo Google Calendar con mini-mes, switches rápidos de Mi semana y capas de disponibilidad, bloqueos y Google Calendar.",
+    "keywords": "mi disponibilidad sistema porque no veo mi disponibilidad closer responsable calendario semanal mini calendario capas gcal activo",
     "url": "mi-disponibilidad/#cuando-aparece"
   },
   {
     "module": "Mi disponibilidad (Equipo y responsables)",
-    "title": "Cómo configurar tu horario, tope diario y reglas por tipo de cita",
-    "desc": "Define tu Horario base y tu tope diario global En la columna izquierda selecciona Horario base . Configura tu Máximo total de citas por día (ej. máxim…",
-    "keywords": "horario base tope diario cupo maximo por dia buffer descanso personalizar pausar cita",
-    "url": "mi-disponibilidad/#configurar-disponibilidad"
+    "title": "Cómo bloquear un día fijo cada semana (ej. todos los lunes)",
+    "desc": "Apaga cualquier día en 1 clic desde Mi semana o crea un evento repetitivo en + Crear bloqueo con Repetición semanal (todos los lunes, días laborables o días elegidos) para todo el día o una franja horaria fija.",
+    "keywords": "bloquear todos los lunes dia fijo recurrente repeticion cada semana mi semana switch apagar dia almuerzo recurrente",
+    "url": "mi-disponibilidad/#bloquear-dias-recurrentes"
   },
   {
     "module": "Mi disponibilidad (Equipo y responsables)",
     "title": "Cómo bloquear horas puntuales, días cerrados o vacaciones",
-    "desc": "¿Tienes una cita médica mañana a las 3:00 p. m., necesitas cerrar hoy y mañana, o te vas de vacaciones la próxima semana? Tienes 3 formas directas de …",
-    "keywords": "bloquear horas nuevo bloqueo vacaciones cerrar dia excepciones quitar bloqueo",
+    "desc": "Haz clic en Todo el día, arrastra directamente sobre las horas en el calendario o pulsa + Crear bloqueo para cerrar un día, un rango de vacaciones (hasta 90 días) o una franja específica sin mover citas ya confirmadas.",
+    "keywords": "bloquear horas crear bloqueo arrastrar calendario todo el dia vacaciones rango fechas cerrar dia excepciones quitar bloqueo",
     "url": "mi-disponibilidad/#crear-bloqueos"
   },
   {
     "module": "Mi disponibilidad (Equipo y responsables)",
+    "title": "Cómo configurar tu horario semanal, tope diario y reglas por tipo de cita",
+    "desc": "En la pestaña Horario y reglas define tus franjas personalizadas, tu Tope diario total, tu Descanso entre citas y reglas independientes para cada servicio (heredar, personalizar o pausar).",
+    "keywords": "horario y reglas horario semanal horario general tope diario cupo maximo por dia buffer descanso personalizar pausar cita",
+    "url": "mi-disponibilidad/#configurar-disponibilidad"
+  },
+  {
+    "module": "Mi disponibilidad (Equipo y responsables)",
     "title": "Cómo se combinan las 3 capas (Servicio + Mi disponibilidad + Google Calendar)",
-    "desc": "Para garantizar que nunca se crucen dos llamadas , PerfectFlow evalúa cada turno antes de mostrarlo en /book cruzando estas tres capas en tiempo real:…",
-    "keywords": "google calendar sincronizacion capas disponibilidad bloques ocupados",
+    "desc": "Para garantizar que nunca se crucen dos llamadas, PerfectFlow evalúa cada turno antes de mostrarlo en /book cruzando el horario del servicio, Mi disponibilidad y Google Calendar en tiempo real.",
+    "keywords": "google calendar sincronizacion capas disponibilidad bloques ocupados gcal activo",
     "url": "mi-disponibilidad/#cruce-google-calendar"
   },
   {
