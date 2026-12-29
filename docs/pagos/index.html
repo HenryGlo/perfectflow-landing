@@ -249,19 +249,19 @@
       </div>
     </li><li class="doc-step">
       <div>
-        <div class="doc-step-title">Agrega una Reserva inicial (opcional) y hasta 6 cuotas</div>
-        <div class="doc-step-body">Si hubo señal o reserva previa, ingresa su monto y fecha. Luego completa el monto y fecha de vencimiento de cada cuota (usa <strong>+ Agregar cuota</strong> hasta 6 pagos). El panel calcula automáticamente el <strong>Total del plan</strong> en tiempo real.</div>
+        <div class="doc-step-title">Agrega una Reserva inicial (opcional), hasta 6 cuotas y link de pago por cuota</div>
+        <div class="doc-step-body">Si hubo señal o reserva previa, ingresa su monto y fecha. Luego completa el monto, la fecha de vencimiento y —si cada cuota tiene un enlace distinto— el <strong>Link de pago individual de esa cuota</strong> (usa <strong>+ Agregar cuota</strong> hasta 6 pagos). El panel calcula automáticamente el <strong>Total del plan</strong> en tiempo real y te permite ver o editar los links de cada cuota en cualquier momento después de guardar.</div>
         
       </div>
     </li><li class="doc-step">
       <div>
-        <div class="doc-step-title">Pulsa <span class="ui-btn">Guardar plan de pagos</span> y sigue el estado de cada cuota</div>
-        <div class="doc-step-body">Una vez guardado, verás la barra de progreso cobrado vs pendiente y cada cuota con su estado claro: <strong>Pagada</strong>, <strong>Reportada</strong> (cuando el cliente sube comprobante por su enlace público), <strong>Pendiente</strong>, <strong>Vencida</strong> o <strong>Fallida</strong>. Desde ahí puedes marcar una cuota como recibida o abrir el panel global de cobranza.</div>
+        <div class="doc-step-title">Pulsa <span class="ui-btn">Guardar plan de pagos</span> y recibe comprobantes desde «Ya pagué»</div>
+        <div class="doc-step-body">Una vez guardado, verás la barra de progreso cobrado vs pendiente y cada cuota con su estado claro: <strong>Pagada</strong>, <strong>Reportada</strong>, <strong>Pendiente</strong>, <strong>Vencida</strong> o <strong>Fallida</strong>. Cuando la alumna o cliente pulsa el botón <strong>«Ya pagué»</strong> de su correo de cobro, puede <strong>adjuntar directamente su comprobante</strong> (obligatorio si el método manual tiene activado <em>Exigir comprobante</em>), y tu equipo lo abre en 1 clic desde <strong>Ver comprobante</strong> en la ficha o en el panel de Cobros.</div>
         
       </div>
     </li>
   </ol>
-            <div class="callout callout--info"><strong>Tip de automatización:</strong> puedes conectar el estado de las cuotas con <strong>Comunicaciones › Reglas</strong> o <strong>Activepieces</strong> para enviar recordatorios automáticos 2 días antes de cada vencimiento y avisar al closer cuando una cuota se reporta.</div>
+            <div class="callout callout--info"><strong>Tip de automatización:</strong> en tus correos de cobro tienes disponibles las variables de monto y moneda por cuota (<code>amount_formatted</code>, <code>amount</code>, <code>amount_currency</code>) además del enlace de pago y los datos del método manual (<code>manual_method_instructions</code>). Cuando una cuota pasa a <strong>Pagada</strong> o <strong>Pago reportado</strong>, los recordatorios posteriores se detienen automáticamente.</div>
           
     </section>
 <section class="docs-section" id="impuestos">

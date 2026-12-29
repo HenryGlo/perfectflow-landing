@@ -565,5 +565,33 @@ window.PF_DOCS_INDEX = [
     "desc": "Selecciona un caso de uso para ver la petición exacta lista para copiar o pegar en el paso HTTP Request de Activepieces: Listar registros Crear regist…",
     "keywords": "endpoints api records crear actualizar leer transiciones schedule_blocks manual_payments whatsapp curl",
     "url": "api/#endpoints-api"
+  },
+  {
+    "module": "PF Intelligence, ADN del negocio y Reseñas",
+    "title": "Consultas en vivo de registros (solo lectura con permisos)",
+    "desc": "PF Intelligence verifica en tiempo real si se envió un correo o regla a un cliente, qué clases le quedan, descuentos usados y próximas citas respetando los permisos de cada rol.",
+    "keywords": "pf intelligence consultas en vivo registros mensajes correos reglas descuentos paquetes permisos solo lectura",
+    "url": "pf-intelligence/#consultas-en-vivo"
+  },
+  {
+    "module": "Explorar datos, Tabla, Kanban e Inicio",
+    "title": "Vistas guardadas en Explorar datos y acceso directo a Ficha y WhatsApp",
+    "desc": "Guarda vistas reutilizables con fórmulas y relaciones (como Clientes situación y acción sugerida) y abre la Ficha 360° o WhatsApp directo desde cada fila.",
+    "keywords": "explorar datos vistas guardadas formulas relaciones whatsapp ficha accion sugerida segmento",
+    "url": "vistas-y-datos/#explorar-datos"
+  },
+  {
+    "module": "LandingHub (Sitio web, formularios, OTP y campañas)",
+    "title": "Formularios avanzados CRM (multi-paso, radio, checkbox, 100 campos y duplicados)",
+    "desc": "Crea formularios multi-paso con opción única, selección múltiple, hasta 100 campos personalizados, pantalla final configurable y política de duplicados.",
+    "keywords": "formularios multi-paso wizard radio checkbox duplicados sobrescribir 100 campos landinghub",
+    "url": "landinghub/#formularios-medidores-otp-campanas"
+  },
+  {
+    "module": "Cobros, cuotas y pagos manuales",
+    "title": "Link por cuota, comprobante en «Ya pagué» y Cobros y comisiones",
+    "desc": "Configura link de pago individual por cuota, adjunta comprobante desde Ya pagué, y consulta Cierres vs Reservas, cuotas anteriores y liquidación por moneda.",
+    "keywords": "cuotas link de pago ya pague comprobante comisiones cierres reservas liquidar devolver a pendiente",
+    "url": "pagos/#plan-pagos-cuotas"
   }
 ];
