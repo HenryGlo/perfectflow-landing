@@ -252,6 +252,13 @@ window.PF_DOCS_INDEX = [
     "url": "mi-disponibilidad/#cruce-google-calendar"
   },
   {
+    "title": "Privacidad de bloqueos y Google Calendar («Ocupado»)",
+    "section": "Mi disponibilidad",
+    "desc": "Tus eventos sincronizados de Google Calendar y bloqueos personales nacen en modo privado (el equipo solo ve «Ocupado» con la hora), con opción para mostrar el título en bloqueos puntuales.",
+    "keywords": "privacidad google calendar ocupado ocultar titulo bloqueos personales mostrar titulo al equipo administradores mi disponibilidad",
+    "url": "mi-disponibilidad/#privacidad-equipo"
+  },
+  {
     "module": "Agenda y Ventas",
     "title": "Mi tienda, Paquetes y Descuentos",
     "desc": "Cómo activar Mi tienda y usar sus dos modalidades (Paquetes de sesiones con vigencia o Escaparate /store de programas y experiencias), vender paquetes manuales, upgrades, campañas 2x1 y Gift Cards.",
@@ -600,6 +607,13 @@ window.PF_DOCS_INDEX = [
     "desc": "Consulta semanal o mensual por instructora, closer o responsable con reglas configurables (ocupación o servicio), paginador e imagen PNG de respaldo para WhatsApp.",
     "keywords": "resumen sesiones instructora closer full grupal privada reglas de conteo respaldo imagen png whatsapp excel paginador",
     "url": "reservas/#resumen-equipo"
+  },
+  {
+    "title": "Sincronización automática de reservas con Contactos (etapa, fecha y anti-duplicados)",
+    "section": "Reservas online y Calendario",
+    "desc": "Elige qué modelo recibe las reservas, avanza la etapa automáticamente al agendar (auto_on_booking), sincroniza la fecha de la llamada al reservar o reagendar y evita duplicados cruzando correo, teléfono e Instagram.",
+    "keywords": "sincronizacion contactos quien reserva queda como auto_on_booking avanzar etapa al reservar fecha de la llamada reagendar duplicados telefono instagram correo distinto",
+    "url": "reservas/#sincronizacion-contactos"
   },
   {
     "module": "Modelos de datos, campos y relaciones",

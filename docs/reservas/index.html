@@ -409,6 +409,33 @@
     </li>
   </ol>
     </section>
+<section class="docs-section" id="sincronizacion-contactos">
+      <h2>Sincronización automática con la ficha del contacto (etapa, fecha y anti-duplicados)</h2>
+      <p>Cuando un cliente o prospecto agenda desde <code>/book</code> (o reagenda su cita), PerfectFlow puede mantener actualizada automáticamente su ficha en tu embudo comercial sin trabajo manual:</p>
+      <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Elige qué modelo recibe las reservas en <span class="ui-path">Configuración › Servicios y clases</span></div>
+        <div class="doc-step-body">Si tu calendario tiene relación con más de una lista de personas (por ejemplo, una lista anterior y tu nueva lista de <strong>Contactos</strong>), usa el selector <strong>Quien reserva queda como</strong> en el tipo de servicio para dirigir todas las nuevas reservas a <strong>Contactos</strong> sin perder ni borrar las citas anteriores.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Avanza la etapa automáticamente al reservar (<span class="ui-path">Transiciones</span>)</div>
+        <div class="doc-step-body">Entra a <span class="ui-path">Sistema › Modelo de datos › [Tu modelo] › Transiciones</span>, edita o crea las transiciones hacia tu etapa de cita agendada (por ejemplo, <em>Contactada por setter → Agendadas</em> o <em>Aplicación recibida → Agendadas</em>) y marca <strong>Avanzar sola al reservar una cita</strong>. Las etapas posteriores que no tengan esa marca (como <em>Reservadas</em> o <em>Alumna</em>) nunca se retroceden.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Guarda y actualiza la fecha de la cita automáticamente</div>
+        <div class="doc-step-body">En <span class="ui-path">Configuración › Servicios y clases</span>, elige un campo en <strong>Al reservar o reagendar, guardar fecha en</strong> (por ejemplo, <code>Fecha de la llamada</code>). PerfectFlow llenará ese campo al crearse la reserva y lo actualizará automáticamente si la persona reagenda para otro día.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Detección inteligente por correo, teléfono o Instagram (sin duplicar)</div>
+        <div class="doc-step-body">Al reservar, PerfectFlow busca primero por <strong>correo</strong> y, si no encuentra coincidencia, busca por <strong>teléfono</strong> normalizado o por <strong>Instagram</strong>. Si encuentra una ficha existente con otro correo, la vincula <strong>sin crear duplicados ni sobrescribir el correo original</strong> y envía un aviso a la campanita del equipo para que puedan revisarlo.</div>
+      </div>
+    </li>
+  </ol>
+    </section>
 <section class="docs-section" id="faq-reservas">
       <h2>Preguntas frecuentes sobre reservas</h2>
       <div class="doc-faqs">
