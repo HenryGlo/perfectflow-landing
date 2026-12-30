@@ -242,6 +242,43 @@
   </figure>
           
     </section>
+<section class="docs-section" id="whatsapp-reglas">
+      <h2>Cómo crear plantillas de WhatsApp, enviarlas a Meta y usarlas en Reglas</h2>
+      <p>Desde PerfectFlow puedes automatizar mensajes por <strong>WhatsApp</strong> con la misma flexibilidad que el correo: para <strong>Cuotas</strong>, <strong>Citas</strong>, <strong>Paquetes</strong>, <strong>Contactos</strong> o cualquier modelo propio, eligiendo en cada regla si se envía <strong>solo WhatsApp</strong>, <strong>solo Correo</strong> o <strong>ambos canales</strong>.</p>
+      <ol class="doc-steps">
+    <li class="doc-step">
+      <div>
+        <div class="doc-step-title">Crea tu plantilla en <span class="ui-path">Comunicaciones › WhatsApp › Plantillas</span></div>
+        <div class="doc-step-body">Pulsa <strong>+ Nueva plantilla</strong>, escribe un nombre en minúsculas (sin espacios, ej. <code>recordatorio_cuota_1d</code>), elige la categoría <strong>Utilidad</strong> (para recordatorios de pago, confirmaciones o avisos) o <strong>Marketing</strong> (para promociones), y redacta el cuerpo usando variables numeradas como <code>{{1}}</code>, <code>{{2}}</code> y <code>{{3}}</code>.</div>
+        <div class="doc-step-tip"><strong>Regla de Meta:</strong> fuera de la ventana de 24 horas desde el último mensaje del cliente, WhatsApp Business exige siempre una plantilla aprobada por Meta. Recuerda llenar un <strong>ejemplo</strong> en cada variable y evitar empezar o terminar el texto directamente con una variable (termina siempre con al menos una palabra fija).</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Envíala a revisión en Meta directo desde PerfectFlow</div>
+        <div class="doc-step-body">Al guardar, pulsa <strong>Enviar a revisión</strong>. No necesitas entrar a WhatsApp Manager: las plantillas de categoría <strong>Utilidad</strong> suelen aprobarse en minutos (o pocas horas). Puedes pulsar <strong>Sincronizar con Meta</strong> para actualizar su estado a <em>Aprobada</em>.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Conéctala a una regla y mapea tus variables dinámicas</div>
+        <div class="doc-step-body">Ve a <span class="ui-path">Comunicaciones › Reglas › Nueva regla</span>, elige el modelo y cuándo sale (por ejemplo: <strong>Cuota › llega una fecha › Vence el</strong>, <code>1 día antes</code> o <code>0 días antes</code>), agrega condiciones si aplica (ej. en Cuota: <code>Estado no es paid</code> y <code>Estado no es reported</code>), apaga Correo si solo quieres WhatsApp, enciende <strong>WhatsApp</strong>, elige tu plantilla aprobada y asigna cada <code>{{1}}</code>, <code>{{2}}</code>, <code>{{3}}</code> a variables reales como <code>Primer nombre</code>, <code>Monto de la cuota</code> y <code>Fecha de vencimiento</code>.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">Revisa la burbuja de vista previa y prueba en Modo sombra</div>
+        <div class="doc-step-body">En el panel derecho elige un registro real para ver la <strong>burbuja verde de WhatsApp</strong> exactamente como llegará. Guarda la regla en <strong>Modo sombra (Solo registrar, sin enviar)</strong> primero para comprobar en <strong>Comunicaciones › Mensajes</strong> a qué teléfonos saldría, y cuando estés conforme cámbiala a <strong>Activa</strong>.</div>
+      </div>
+    </li>
+  </ol>
+      <div class="doc-faqs">
+    <details class="doc-faq">
+      <summary>¿Los envíos desde mi propio WhatsApp Business tienen límite mensual en PerfectFlow?</summary>
+      <div class="doc-faq-body">No. Cuando tienes tu propio número de WhatsApp Business conectado, PerfectFlow no aplica tope mensual ni cobra comisión adicional; únicamente aplica la tarifa normal de Meta por mensajes de plantilla (en categoría <strong>Utilidad</strong> suele ser de pocos centavos según el país del destinatario).</div>
+    </details><details class="doc-faq">
+      <summary>¿Puedo enviar una regla solo por WhatsApp sin mandar correo?</summary>
+      <div class="doc-faq-body">Sí. Cada canal (<strong>Correo</strong>, <strong>WhatsApp</strong> y <strong>Push</strong>) tiene su propio switch dentro de la regla. Solo apaga <strong>Correo</strong> y deja encendido <strong>WhatsApp</strong>.</div>
+    </details>
+  </div>
+    </section>
 <section class="docs-section" id="broadcasts-secuencias-bitacora">
       <h2>Envíos masivos (Broadcasts), Push, Secuencias, Bitácora y Bajas</h2>
       
@@ -278,7 +315,7 @@
     <aside class="docs-toc" aria-label="En esta página">
       <div class="docs-toc-title">En esta página</div>
       <ul class="docs-toc-list">
-        <li><a class="docs-toc-link" href="#plantillas-correo">Cómo crear, editar y PUBLICAR plantillas de correo con tu marca</a></li><li><a class="docs-toc-link" href="#reglas-automaticas">Cómo crear Reglas automáticas y probarlas sin riesgo (Modo Shadow)</a></li><li><a class="docs-toc-link" href="#broadcasts-secuencias-bitacora">Envíos masivos (Broadcasts), Push, Secuencias, Bitácora y Bajas</a></li>
+        <li><a class="docs-toc-link" href="#plantillas-correo">Cómo crear, editar y PUBLICAR plantillas de correo con tu marca</a></li><li><a class="docs-toc-link" href="#reglas-automaticas">Cómo crear Reglas automáticas y probarlas sin riesgo (Modo Shadow)</a></li><li><a class="docs-toc-link" href="#whatsapp-reglas">Plantillas de WhatsApp, aprobación en Meta y Reglas</a></li><li><a class="docs-toc-link" href="#broadcasts-secuencias-bitacora">Envíos masivos (Broadcasts), Push, Secuencias, Bitácora y Bajas</a></li>
       </ul>
     </aside>
   </div>
