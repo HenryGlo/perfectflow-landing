@@ -31,14 +31,14 @@ window.PF_DOCS_INDEX = [
     "module": "Base del CRM",
     "title": "Modelos de datos, campos y relaciones",
     "desc": "Guía paso a paso para crear un nuevo modelo de datos en PerfectFlow, configurar campos, estados, transiciones y asociar relaciones entre modelos.",
-    "keywords": "modelo de datos lienzo entidades personalizadas crear nuevo modelo entidad nueva data model como creo un modelo agregar campo crear campo custom field desplegable select fecha autonumero obligatorio secciones grupos campos vista 360 ficha ordenada organizacion custom_field_sections agrupar fields acciones rapidas vista 360 abrir instagram enviar correo whatsapp telefono enlace web webhook workflow mostrar solo si relacion relaciones asociar modelo belongs_to has_many many_to_many conectar tablas filtrar por rol estado estados etapas transiciones validaciones consulta publica acciones documento pdf faq modelo de datos eliminar entidad duplicados",
+    "keywords": "modelo de datos renombrar menu plural nombre singular entidades personalizadas crear nuevo modelo entidad nueva data model como creo un modelo agregar campo crear campo custom field desplegable select fecha autonumero obligatorio secciones grupos campos vista 360 ficha ordenada organizacion custom_field_sections agrupar fields acciones rapidas vista 360 abrir instagram enviar correo whatsapp telefono enlace web webhook workflow mostrar solo si relacion relaciones asociar modelo belongs_to has_many many_to_many conectar tablas filtrar por rol estado estados etapas transiciones validaciones consulta publica acciones documento pdf faq modelo de datos eliminar entidad duplicados",
     "url": "modelos-dinamicos/"
   },
   {
     "module": "Modelos de datos, campos y relaciones",
     "title": "Vista general del constructor de modelos",
-    "desc": "Para abrir el constructor, entra a Sistema › Modelo de datos en el menú lateral. Verás el Lienzo interactivo (donde puedes visualizar todas tus entida…",
-    "keywords": "modelo de datos lienzo entidades personalizadas",
+    "desc": "Para abrir el constructor, entra a Sistema › Modelo de datos en el menú lateral. Verás primero tus entidades propias con opción rápida para renombrarlas en el menú…",
+    "keywords": "modelo de datos renombrar menu plural entidades personalizadas",
     "url": "modelos-dinamicos/#vista-general"
   },
   {

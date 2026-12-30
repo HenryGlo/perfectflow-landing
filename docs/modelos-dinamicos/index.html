@@ -164,28 +164,28 @@
       <section class="docs-section" id="vista-general">
       <h2>Vista general del constructor de modelos</h2>
       
-            <p>Para abrir el constructor, entra a <span class="ui-path">Sistema › Modelo de datos</span> en el menú lateral. Verás el <strong>Lienzo</strong> interactivo (donde puedes visualizar todas tus entidades y sus líneas de conexión) y el botón <strong>Tabla</strong> arriba a la derecha si prefieres verlas en lista.</p>
+            <p>Para abrir el constructor, entra a <span class="ui-path">Sistema › Modelo de datos</span> en el menú lateral. Verás primero las tarjetas de <strong>tus entidades propias</strong> (con su nombre en el menú, cantidad de campos, estados y relaciones, y un campo rápido para renombrarlas en el menú) seguidas por las entidades base del sistema.</p>
             <figure class="doc-shot">
     <div class="doc-shot-bar">
       <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
       <span class="doc-shot-url">tu-negocio.perfectflow.cloud/es/crm/data_models</span>
       <span class="doc-shot-zoom">Clic para ampliar</span>
     </div>
-    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Constructor visual de Modelo de datos en PerfectFlow">
-      <img src="../screenshots/02-modelos-lista.png" alt="Constructor visual de Modelo de datos en PerfectFlow" loading="lazy" />
+    <button type="button" class="doc-shot-img-wrap" aria-label="Ampliar captura: Pantalla de Modelo de datos en PerfectFlow">
+      <img src="../screenshots/02-modelos-lista.png" alt="Pantalla de Modelo de datos en PerfectFlow" loading="lazy" />
     </button>
-    <figcaption>Pantalla de Modelo de datos: cambia entre Lienzo visual (arrastra el + de un modelo a otro para relacionarlos) y vista Tabla.</figcaption>
+    <figcaption>Pantalla de Modelo de datos: tus entidades propias al frente con acceso directo a Configurar, Ver registros, renombrar en el menú o activar/desactivar.</figcaption>
   </figure>
             <figure class="doc-video">
     <div class="doc-video-bar">
       <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-      <span class="doc-shot-url">Recorrido interactivo · Lienzo, Campos y Relaciones</span>
+      <span class="doc-shot-url">Recorrido interactivo · Modelos, Campos y Relaciones</span>
       <span class="doc-video-pill">Video en vivo</span>
     </div>
     <video autoplay loop muted playsinline controls preload="metadata" poster="../screenshots/02-modelos-lista.png">
       <source src="../videos/modelos-flow.mp4" type="video/mp4" />
     </video>
-    <figcaption>Demostración real en video: explora el Lienzo visual, abre un modelo, crea un campo con vista previa en vivo y abre el modal Nueva conexión.</figcaption>
+    <figcaption>Demostración real en video: abre un modelo, crea un campo con vista previa en vivo y configura una nueva conexión.</figcaption>
   </figure>
           
     </section>
@@ -196,14 +196,14 @@
             <ol class="doc-steps">
     <li class="doc-step">
       <div>
-        <div class="doc-step-title">Entra a <span class="ui-path">Sistema › Modelo de datos</span> y pulsa <span class="ui-btn">+ Nueva entidad</span></div>
-        <div class="doc-step-body">Si estás en la vista Lienzo o Tabla, haz clic en el botón principal para crear una nueva entidad en tu espacio.</div>
+        <div class="doc-step-title">Entra a <span class="ui-path">Sistema › Modelo de datos</span> y pulsa <span class="ui-btn">+ Crear entidad</span></div>
+        <div class="doc-step-body">En la sección del módulo correspondiente (por ejemplo CRM), haz clic en la tarjeta de crear nueva entidad para definirla desde cero.</div>
         
       </div>
     </li><li class="doc-step">
       <div>
-        <div class="doc-step-title">Completa la sección Identidad</div>
-        <div class="doc-step-body">Escribe el <strong>Nombre</strong> en singular (ej. <code>Prospecto</code> o <code>Propuesta</code>). El <strong>Código técnico</strong> y la <strong>Ruta en la API</strong> (<code>/api/v1/automation/prospectos</code>) se arman solos a partir del nombre; déjalos automáticos salvo que necesites un slug específico. Añade una <strong>Descripción</strong> corta para tu equipo.</div>
+        <div class="doc-step-title">Completa la sección Identidad (singular y plural en el menú)</div>
+        <div class="doc-step-body">Escribe el <strong>Nombre (singular)</strong> (ej. <code>Contacto</code> o <code>Prospecto</code>, usado en botones como <em>«Agregar contacto»</em>) y, si quieres personalizar cómo se muestra en el menú lateral y los títulos, el <strong>Nombre en plural (menú y títulos)</strong> (ej. <code>Contactos</code>; si lo dejas vacío se calcula solo). También puedes renombrar el texto del menú en cualquier momento directo desde la tarjeta del modelo en <span class="ui-path">Sistema › Modelo de datos</span>. El <strong>Código técnico</strong> y la <strong>Ruta en la API</strong> (<code>/api/v1/automation/prospectos</code>) se arman solos a partir del nombre.</div>
         <div class="doc-step-tip"><strong>Nota práctica:</strong> El código técnico no se puede cambiar después de crear la entidad, porque las automatizaciones y la API lo usan como identificador estable.</div>
       </div>
     </li><li class="doc-step">
@@ -367,7 +367,7 @@
     <li class="doc-step">
       <div>
         <div class="doc-step-title">Abre el modelo origen, entra a la pestaña <span class="ui-path">Relaciones</span> y pulsa <span class="ui-btn">+ Agregar relación</span></div>
-        <div class="doc-step-body">También puedes crear relaciones arrastrando el signo <strong>+</strong> de un modelo hacia otro directamente en el <strong>Lienzo</strong>.</div>
+        <div class="doc-step-body">Desde la ficha del modelo en <span class="ui-path">Sistema › Modelo de datos › [Tu modelo] › Configurar › Relaciones</span> podrás ver todas las conexiones salientes y entrantes de esa tabla.</div>
         
       </div>
     </li><li class="doc-step">
