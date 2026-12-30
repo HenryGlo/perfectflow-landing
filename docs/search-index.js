@@ -575,9 +575,9 @@ window.PF_DOCS_INDEX = [
   },
   {
     "module": "Explorar datos, Tabla, Kanban e Inicio",
-    "title": "Vistas guardadas en Explorar datos y acceso directo a Ficha y WhatsApp",
-    "desc": "Guarda vistas reutilizables con fórmulas y relaciones (como Clientes situación y acción sugerida) y abre la Ficha 360° o WhatsApp directo desde cada fila.",
-    "keywords": "explorar datos vistas guardadas formulas relaciones whatsapp ficha accion sugerida segmento",
+    "title": "Guía completa de Explorar datos: relaciones, fórmulas, vistas guardadas y envíos",
+    "desc": "Cruza clientes con paquetes, descuentos aplicados, comunicaciones enviadas y citas; crea fórmulas, guarda vistas y crea un Envío masivo o contacta por WhatsApp en 1 clic.",
+    "keywords": "explorar datos vistas guardadas formulas relaciones descuentos comunicaciones envio masivo broadcast whatsapp ficha accion sugerida segmento",
     "url": "vistas-y-datos/#explorar-datos"
   },
   {

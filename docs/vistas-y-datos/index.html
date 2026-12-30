@@ -228,40 +228,64 @@
           
     </section>
 <section class="docs-section" id="explorar-datos">
-      <h2>Explorar datos, filtros, vistas guardadas e importar/exportar CSV</h2>
+      <h2>Guía completa de Explorar datos: relaciones, fórmulas, vistas guardadas y envíos</h2>
       
-            <p>Cuando necesitas analizar grandes listas, cruzar columnas o limpiar datos en masa, tienes dos caminos: la vista <strong>Tabla</strong> dentro de cada modelo y la pantalla <span class="ui-path">CRM › Explorar datos</span> (vista estilo hoja de cálculo para saltar entre todas tus tablas desde un mismo lugar).</p>
+            <p><span class="ui-path">CRM › Explorar datos</span> es el motor de análisis y segmentación de PerfectFlow: te permite cruzar cualquier modelo de tu negocio con sus <strong>paquetes, descuentos, comunicaciones enviadas y sesiones</strong> (según los módulos que tengas activos), crear columnas calculadas con fórmulas como en Excel, guardar vistas reutilizables y actuar al instante sobre el resultado.</p>
             <ol class="doc-steps">
     <li class="doc-step">
       <div>
-        <div class="doc-step-title">Filtra y combina condiciones</div>
-        <div class="doc-step-body">Pulsa <strong>Filtros</strong> en la barra superior de la tabla para filtrar por estado, fecha, campos personalizados o relaciones (por ejemplo: <em>Membresía = Mensual</em> y <em>Estado = Activo</em>). Haz clic en cualquier encabezado de columna para ordenar ascendente o descendente.</div>
-        
+        <div class="doc-step-title">1. Elige tu tabla base en «Datos de»</div>
+        <div class="doc-step-body">Selecciona cualquier modelo de tu CRM (ej. <em>Alumnos</em>, <em>Contactos</em>, <em>Prospectos</em>) o una tabla del sistema (<em>Compras de paquetes</em>, <em>Citas</em>, <em>Comunicaciones</em>, <em>Descuentos aplicados</em>). Todas las filas respetan automáticamente los permisos de tu rol.</div>
       </div>
     </li><li class="doc-step">
       <div>
-        <div class="doc-step-title">Personaliza columnas, fórmulas desde relaciones y guarda tu vista</div>
-        <div class="doc-step-body">En <span class="ui-path">CRM › Explorar datos</span> puedes cruzar columnas de tablas relacionadas (por ejemplo, contar compras, sumar total gastado o leer el último paquete y clases restantes de cada cliente) y crear <strong>columnas con fórmulas</strong> (como <em>Situación</em>, <em>Segmento</em> y <em>Acción sugerida</em>). Pulsa <strong>Guardar vista</strong> para guardar toda la configuración (columnas, fórmulas, filtros y orden) y volver a abrirla en 1 clic desde el menú <strong>Vistas guardadas</strong>.</div>
+        <div class="doc-step-title">2. Agrega columnas desde relaciones (cruzar tablas sin código)</div>
+        <div class="doc-step-body">En la tarjeta <strong>3 · Columnas</strong> pulsa <strong>+ Agregar columna</strong> y elige la pestaña <strong>Desde una relación</strong>. Según los módulos activos en tu cuenta y tus permisos, puedes resumir por cada persona:
+          <ul>
+            <li><strong>Paquetes comprados:</strong> contar compras, sumar total gastado, ver su último paquete, estado, clases restantes o fecha de vencimiento.</li>
+            <li><strong>Descuentos aplicados</strong> <em>(si tienes el módulo Descuentos activo)</em>: contar cuántas veces usó un código específico filtrando en <em>Solo si → Código de descuento = FUNDADOR15</em> o por nombre de campaña.</li>
+            <li><strong>Comunicaciones enviadas</strong> <em>(si tienes el módulo Comunicaciones activo)</em>: verificar cuántos mensajes o reglas recibió cada persona (ej. <em>Solo si → Regla = Renovación</em> o por estado enviado/abierto).</li>
+            <li><strong>Sesiones (citas):</strong> contar cuántas clases o llamadas tomó o tiene agendadas.</li>
+          </ul>
+        </div>
+        <div class="doc-step-tip"><strong>Ejemplo práctico real:</strong> para encontrar a quién enviarle una promoción de renovación sin repetir envíos, agrega: 1) <em>Estado paquete</em> (último paquete), 2) <em>Usó Lanzamiento</em> (contar descuentos donde Código = LANZAMIENTO), 3) <em>Usó FUNDADOR15</em> (contar descuentos donde Código = FUNDADOR15) y 4) <em>Recibió correo</em> (contar comunicaciones de esa regla).</div>
       </div>
     </li><li class="doc-step">
       <div>
-        <div class="doc-step-title">Actúa directo desde cada fila (Ficha 360° y WhatsApp)</div>
-        <div class="doc-step-body">Cuando exploras cualquier modelo de personas o clientes, cada fila incluye enlace directo para abrir su <strong>Ficha 360°</strong> y un botón directo de <strong>WhatsApp</strong> (respetando los permisos de teléfono del rol) para contactar a cada cliente según su acción sugerida sin salir del reporte.</div>
+        <div class="doc-step-title">3. Crea columnas calculadas con fórmulas (como en Excel)</div>
+        <div class="doc-step-body">En la pestaña <strong>Una columna calculada</strong> escribe fórmulas en español usando tus columnas entre corchetes (se ejecutan directamente en la base de datos sobre todos los registros, no solo la página visible):
+          <ul>
+            <li><code>DIAS_ENTRE([Última compra]; HOY())</code> → días transcurridos desde la última compra.</li>
+            <li><code>[Sesiones] - [Usadas]</code> → clases restantes de su último paquete.</li>
+            <li><code>SI([Total gastado] >= 250; "VIP"; SI([Compras] >= 2; "Recurrente"; "Nuevo"))</code> → segmento automático del cliente.</li>
+            <li><code>SI([Estado paquete] = "Agotado"; "Renovar ya"; SI([Estado paquete] = "Sin estrenar"; "Invitar a 1.ª clase"; "Al día"))</code> → acción sugerida en tiempo real.</li>
+          </ul>
+        </div>
       </div>
     </li><li class="doc-step">
       <div>
-        <div class="doc-step-title">Importa desde Excel/CSV o exporta respetando tus filtros</div>
-        <div class="doc-step-body">Pulsa <strong>Importar CSV</strong> para cargar listas masivas mapeando cada columna del archivo a tus campos. Para descargar, usa el botón de exportación CSV: PerfectFlow exporta exactamente los registros filtrados y en el orden que estás viendo.</div>
-        
+        <div class="doc-step-title">4. Filtra, ordena y agrupa (Tabla o Gráficas)</div>
+        <div class="doc-step-body">En la tarjeta <strong>1 · Qué filas mostrar</strong> agrega condiciones sobre cualquier campo, columna relacionada o fórmula (por ejemplo: <em>Estado paquete = Agotado</em>, <em>Usó FUNDADOR15 = 0</em> y <em>Recibió correo = 0</em>). Haz clic en cualquier columna para ordenar, usa <strong>2 · Agrupar</strong> para resumir por segmento/acción y cambia a <strong>Barras</strong>, <strong>Líneas</strong> o <strong>Dona</strong> (o pulsa <strong>Agregar al inicio</strong> para fijarlo como widget en tu Dashboard).</div>
       </div>
     </li><li class="doc-step">
       <div>
-        <div class="doc-step-title">Acciones masivas con deshacer</div>
-        <div class="doc-step-body">Selecciona varias filas con las casillas de la izquierda para cambiar estado, etiquetar o eliminar en lote. Si te equivocas, la barra superior te ofrece <strong>Deshacer</strong> de inmediato.</div>
-        
+        <div class="doc-step-title">5. Guarda tu vista reutilizable en «Vistas guardadas»</div>
+        <div class="doc-step-body">Pulsa <strong>Guardar vista</strong> en la barra superior y ponle un nombre claro (ej. <em>«Clientes – situación y acción sugerida»</em> o <em>«Pendientes por renovar FUNDADOR15»</em>). Queda guardada para tu equipo en el selector <strong>Vistas guardadas</strong> para reabrirla en 1 clic cada semana con los datos actualizados en vivo.</div>
+      </div>
+    </li><li class="doc-step">
+      <div>
+        <div class="doc-step-title">6. Actúa directo desde el resultado: Ficha 360°, WhatsApp, Excel o Envío masivo</div>
+        <div class="doc-step-body">Con tu lista filtrada lista en pantalla, tienes 4 acciones inmediatas:
+          <ul>
+            <li><strong>Ficha 360° y WhatsApp por fila:</strong> cada persona tiene clic directo a su ficha y un botón de <strong>WhatsApp</strong> (si tu rol puede ver teléfonos) para contactarla 1 a 1.</li>
+            <li><strong>Crear envío masivo (en 1 clic):</strong> si tienes el módulo <strong>Comunicaciones</strong> activo y permiso de gestión, aparece el botón <strong>Crear envío masivo</strong> en la barra superior. Al pulsarlo, PerfectFlow abre un borrador en <span class="ui-path">Comunicaciones › Envíos</span> precargado con exactamente esas personas filtradas (aplicando automáticamente exclusiones de bajas/opt-out, sin correo y duplicados) para que solo elijas tu plantilla y envíes.</li>
+            <li><strong>Exportar Excel (.xlsx) o CSV:</strong> descarga el 100% de las filas filtradas respetando tus columnas, fórmulas y orden.</li>
+          </ul>
+        </div>
       </div>
     </li>
   </ol>
+            <div class="callout callout--info"><strong>¿Cuándo usar Explorar datos vs. la vista Tabla del modelo?</strong> Usa la vista <strong>Tabla</strong> dentro de cada modelo para editar rápido, importar CSV o hacer cambios masivos con <em>Deshacer</em>. Usa <strong>Explorar datos</strong> cuando quieras cruzar varias tablas (paquetes + descuentos + comunicaciones + citas), aplicar fórmulas y convertir ese segmento en contactos por WhatsApp, un Envío masivo o una gráfica del Inicio.</div>
             <figure class="doc-shot">
     <div class="doc-shot-bar">
       <span class="doc-shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -341,7 +365,7 @@
     <aside class="docs-toc" aria-label="En esta página">
       <div class="docs-toc-title">En esta página</div>
       <ul class="docs-toc-list">
-        <li><a class="docs-toc-link" href="#configurar-kanban">Cómo configurar una vista Kanban paso a paso</a></li><li><a class="docs-toc-link" href="#explorar-datos">Explorar datos, filtros, vistas guardadas e importar/exportar CSV</a></li><li><a class="docs-toc-link" href="#ficha-registro">La ficha completa de cada registro</a></li><li><a class="docs-toc-link" href="#personalizar-inicio">Cómo personalizar tu Inicio (Dashboard)</a></li>
+        <li><a class="docs-toc-link" href="#configurar-kanban">Cómo configurar una vista Kanban paso a paso</a></li><li><a class="docs-toc-link" href="#explorar-datos">Guía completa de Explorar datos: relaciones, fórmulas, vistas guardadas y envíos</a></li><li><a class="docs-toc-link" href="#ficha-registro">La ficha completa de cada registro</a></li><li><a class="docs-toc-link" href="#personalizar-inicio">Cómo personalizar tu Inicio (Dashboard)</a></li>
       </ul>
     </aside>
   </div>
